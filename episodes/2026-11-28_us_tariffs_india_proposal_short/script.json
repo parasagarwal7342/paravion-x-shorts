@@ -1,0 +1,82 @@
+{
+ "slug": "2026-11-28_us_tariffs_india_proposal_short",
+ "title": "US Tariffs on India Explained: Up to 25% Proposed, 17% With Deal",
+ "cta": "FOLLOW  ·  WE'LL TRACK THE JAN HEARINGS",
+ "segments": [
+  {
+   "id": "hook",
+   "kind": "photo",
+   "img": "ship_la",
+   "img2": "jnpt",
+   "big": "US TARIFFS ON INDIA",
+   "sub": "WHO ACTUALLY PAYS? · REAL OR FAKE?",
+   "text": "The US wants new tariffs on Indian goods. Who actually pays?"
+  },
+  {
+   "id": "intro",
+   "kind": "intro",
+   "text": "Welcome to Paravion X: daily updates on what's happening around the world, and whether the news is real or fake."
+  },
+  {
+   "id": "s1",
+   "kind": "photo",
+   "img": "capitol",
+   "img2": "port_ny",
+   "big": "14 ECONOMIES",
+   "sub": "PROPOSED 25 NOV 2026 · INCLUDING INDIA · USTR, CNBC",
+   "text": "On the twenty-fifth of November, the US proposed new tariffs on 14 economies, including India."
+  },
+  {
+   "id": "f1",
+   "kind": "photo",
+   "img": "jnpt",
+   "img2": "antwerp",
+   "big": "25% OR 17%",
+   "sub": "1/3 · 17% WITH A TRADE DEAL · NET OF EXISTING SEC. 301 DUTIES · USTR, REUTERS",
+   "text": "Fact one. For India: up to 25%, or 17% with a trade deal."
+  },
+  {
+   "id": "verdict",
+   "kind": "verdict",
+   "bg": "la_view",
+   "claim": "New US tariffs of up to 25% on Indian goods",
+   "verdict": "PROPOSED",
+   "why": "NOT IN FORCE · USTR NOTICE, MINT",
+   "text": "Real or fake? Real, but only proposed. It's not a tax yet."
+  },
+  {
+   "id": "f2",
+   "kind": "photo",
+   "img": "port_ny",
+   "img2": "capitol",
+   "big": "TWO SIDES",
+   "sub": "2/3 · US: EXCESS CAPACITY · INDIA: NONE, WANTS A DEAL · USTR, PIB",
+   "text": "Fact two. Washington cites excess factory capacity. India says it has none, and wants a deal."
+  },
+  {
+   "id": "f3",
+   "kind": "photo",
+   "img": "antwerp",
+   "img2": "la_view",
+   "big": "5 JAN · 25 JAN",
+   "sub": "3/3 · COMMENTS CLOSE · HEARINGS START · USTR NOTICE, CNBC",
+   "text": "Fact three. Comments close on the fifth of January, hearings start on the twenty-fifth, and the US says it's months away."
+  },
+  {
+   "id": "f4",
+   "kind": "photo",
+   "img": "shelves",
+   "img2": "ship_la",
+   "big": "WHO PAYS?",
+   "sub": "THE US IMPORTER, AT CUSTOMS · 2023 USITC STUDY · USITC, BLOOMBERG",
+   "text": "So who pays? By law, the US importer. A US government study found importers paid nearly the full cost of earlier China tariffs. Shoppers may feel it later."
+  },
+  {
+   "id": "outro",
+   "kind": "outro",
+   "photo": "ship_la",
+   "q": "Should the US and India finish their trade deal",
+   "text": "Should the US and India finish their trade deal? Yes or no? Comment below. Stay tuned for further updates, and follow Paravion X for more."
+  }
+ ]
+}
