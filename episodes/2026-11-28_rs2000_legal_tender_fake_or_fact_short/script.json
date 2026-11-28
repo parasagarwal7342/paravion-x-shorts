@@ -1,0 +1,73 @@
+{
+ "slug": "2026-11-28_rs2000_legal_tender_fake_or_fact_short",
+ "title": "Are India's ₹2,000 Notes Still Legal Tender? Fake or Fact 2026",
+ "cta": "FOLLOW  ·  DAILY FAKE OR FACT",
+ "segments": [
+  {
+   "id": "hook",
+   "kind": "photo",
+   "img": "note2000",
+   "img2": "notes_mix",
+   "big": "RS 2,000: STILL MONEY?",
+   "sub": "INDIA'S 2,000-RUPEE NOTE · FAKE OR FACT?",
+   "text": "India's 2,000-rupee note was withdrawn. Is it still real money?"
+  },
+  {
+   "id": "intro",
+   "kind": "intro",
+   "text": "Welcome to Paravion X: daily updates on what's happening around the world, and whether the news is real or fake."
+  },
+  {
+   "id": "s1",
+   "kind": "photo",
+   "img": "note_both",
+   "img2": "gpo_rbi",
+   "big": "LAUNCHED IN 2016",
+   "sub": "WITHDRAWAL FROM MAY 2023 · WORTH ~$21 AT 93 RUPEES/$ · RBI",
+   "text": "That note, worth about 21 US dollars, launched in 2016. India's central bank began withdrawing it in May 2023."
+  },
+  {
+   "id": "verdict",
+   "kind": "verdict",
+   "bg": "note2000",
+   "claim": "India's 2,000-rupee note is still legal tender",
+   "verdict": "REAL",
+   "why": "CONFIRMED · RBI CIRCULAR, 9 JUNE 2026",
+   "text": "Real or fake? Real. The Reserve Bank of India says it is still legal tender, in a June 2026 circular."
+  },
+  {
+   "id": "f1",
+   "kind": "photo",
+   "img": "notes_mix",
+   "img2": "note_gov",
+   "big": "98.45% RETURNED",
+   "sub": "1/2 · ~$590M STILL OUT (31 MAR 2026) · RBI, BUSINESS TODAY",
+   "text": "Fact one. 98.45% of the notes have come back. Roughly 590 million dollars' worth is still out there."
+  },
+  {
+   "id": "f2",
+   "kind": "photo",
+   "img": "gpo_rbi",
+   "img2": "post_office",
+   "big": "19 RBI OFFICES",
+   "sub": "2/2 · BANKS STOPPED IN OCT 2023 · OR SEND BY INDIA POST · RBI, BUSINESS TODAY",
+   "text": "Fact two. Banks stopped exchanging them in October 2023. Now only the central bank's 19 offices do, or you can post them in."
+  },
+  {
+   "id": "f3",
+   "kind": "photo",
+   "img": "man_post",
+   "img2": "note2000",
+   "big": "LEGAL TENDER, YES",
+   "sub": "BUT BANKS NO LONGER SWAP IT · RBI",
+   "text": "So: legal tender, yes. But the usual place to swap it is closed."
+  },
+  {
+   "id": "outro",
+   "kind": "outro",
+   "photo": "note2000",
+   "q": "Do you still have an old banknote at home",
+   "text": "Do you still have an old banknote at home? Yes or no? Comment below. Stay tuned for further updates, and follow Paravion X for more."
+  }
+ ]
+}
