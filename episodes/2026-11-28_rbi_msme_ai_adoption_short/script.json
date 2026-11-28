@@ -1,0 +1,82 @@
+{
+ "slug": "2026-11-28_rbi_msme_ai_adoption_short",
+ "title": "Only 15% of India's Small Businesses Use AI: RBI Governor Explained",
+ "cta": "FOLLOW  ·  WORLD BUSINESS, EXPLAINED",
+ "segments": [
+  {
+   "id": "hook",
+   "kind": "photo",
+   "img": "shopkeeper",
+   "img2": "datacenter",
+   "big": "ONLY ~15% USE AI",
+   "sub": "INDIA'S SMALL BUSINESSES · REAL OR FAKE?",
+   "text": "Only about 15% of India's small businesses use AI."
+  },
+  {
+   "id": "intro",
+   "kind": "intro",
+   "text": "Welcome to Paravion X: daily updates on what's happening around the world, and whether the news is real or fake."
+  },
+  {
+   "id": "s1",
+   "kind": "photo",
+   "img": "mumbai",
+   "img2": "malhotra",
+   "big": "RBI GOVERNOR",
+   "sub": "SANJAY MALHOTRA · SME SUMMIT, MUMBAI · 27 NOV 2026 · RBI",
+   "text": "On the twenty-seventh of November, the head of India's central bank, Governor Sanjay Malhotra, spoke at a Mumbai summit for small and medium businesses."
+  },
+  {
+   "id": "f1",
+   "kind": "photo",
+   "img": "cloth",
+   "img2": "mumbai",
+   "big": "ABOUT 15%",
+   "sub": "1/3 · BEHIND CHINA, THE US, GERMANY · ESTIMATE · RBI, THE HINDU",
+   "text": "Fact one. AI adoption in that sector is about 15%, behind China, the US and Germany."
+  },
+  {
+   "id": "f2",
+   "kind": "photo",
+   "img": "datacenter",
+   "img2": "gpo_rbi",
+   "big": "$490-685 BILLION",
+   "sub": "2/3 · VALUE AI COULD ADD · WEF ESTIMATE CITED BY RBI · THE HINDU",
+   "text": "Fact two. AI could add an estimated 490 to 685 billion US dollars of value to these firms."
+  },
+  {
+   "id": "verdict",
+   "kind": "verdict",
+   "bg": "mumbai",
+   "claim": "Only about 15% of India's small firms use AI",
+   "verdict": "REAL",
+   "why": "SAID BY THE RBI GOVERNOR · ESTIMATES",
+   "text": "Real or fake? Real: the numbers are from the Governor's speech, though they are estimates."
+  },
+  {
+   "id": "f3",
+   "kind": "photo",
+   "img": "teashop",
+   "img2": "datacenter",
+   "big": "76% VS 5%",
+   "sub": "3/3 · USE AI SOMEHOW VS MADE IT CORE · D&B SURVEY · RBI, INDIAN EXPRESS",
+   "text": "Fact three. One survey found 76% of small-business leaders use AI in some form. Only 5% made it central to their work."
+  },
+  {
+   "id": "f4",
+   "kind": "photo",
+   "img": "mumbai",
+   "img2": "cloth",
+   "big": "MAKE IT CORE",
+   "sub": "THE REAL GAP · RBI SPEECH, 27 NOV",
+   "text": "So the gap isn't trying AI. It's making it core."
+  },
+  {
+   "id": "outro",
+   "kind": "outro",
+   "photo": "shopkeeper",
+   "q": "Will AI help small firms compete with giants",
+   "text": "Will AI help small firms compete with giants? Yes or no? Comment below. Stay tuned for further updates, and follow Paravion X for more."
+  }
+ ]
+}
