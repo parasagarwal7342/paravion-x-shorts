@@ -1,0 +1,33 @@
+{
+ "slug": "2026-11-28_pakistan_first_astronaut_tiangong_short",
+ "title": "Pakistan's Zeeshan Ali: First Foreign Astronaut on Tiangong",
+ "cta": "FOLLOW  ·  WE'LL UPDATE WHEN HE LANDS",
+ "segments": [
+  {"id": "hook", "kind": "photo", "img": "crew", "img2": "tiangong",
+   "big": "A FIRST IN SPACE", "sub": "FOREIGN ASTRONAUT ON TIANGONG · REAL OR FAKE?",
+   "text": "A first in space: a foreign astronaut is aboard China's space station."},
+  {"id": "intro", "kind": "intro",
+   "text": "Welcome to Paravion X: daily updates on what's happening around the world, and whether the news is real or fake."},
+  {"id": "s1", "kind": "photo", "img": "crew", "img2": "earth_day",
+   "big": "MEET ZEESHAN ALI", "sub": "PAKISTAN'S FIRST ASTRONAUT · AGE 40 · EX-AIR FORCE PILOT · XINHUA, CCTV+",
+   "text": "Meet Muhammad Zeeshan Ali, Pakistan's first astronaut. He's 40, and a former air force pilot."},
+  {"id": "f1", "kind": "photo", "img": "launch24", "img2": "tiangong_rear",
+   "big": "25 NOV · LIFT-OFF", "sub": "1/3 · SHENZHOU-24 · FIRST FOREIGN VISITOR TO TIANGONG · CMSA, XINHUA",
+   "text": "Fact one. He launched on 25 November on Shenzhou 24, and reached China's Tiangong station that day: the first foreign astronaut ever to visit it."},
+  {"id": "f2", "kind": "photo", "img": "cyano", "img2": "cabinet",
+   "big": "4 EXPERIMENTS", "sub": "2/3 · BIOTECH + MATERIALS · SUNLIGHT-POWERED BACTERIA · XINHUA, CCTV+",
+   "text": "Fact two. He's a payload specialist, running four joint China-Pakistan experiments, including one on bacteria that turn sunlight into energy."},
+  {"id": "verdict", "kind": "verdict", "bg": "tiangong",
+   "claim": "A foreign astronaut is aboard China's Tiangong", "verdict": "REAL", "why": "CONFIRMED · CMSA, SUPARCO, XINHUA, BBC",
+   "text": "So, real or fake? Real. China's space agency and Pakistan's both confirm it."},
+  {"id": "f3", "kind": "photo", "img": "capsule", "img2": "earth_night",
+   "big": "ABOUT A WEEK", "sub": "3/3 · HOME ON SHENZHOU-23 · LANDING DATE NOT YET ANNOUNCED · XINHUA, CCTV+",
+   "text": "Fact three. His stay is short, about a week. He returns on Shenzhou 23, with experiment samples for scientists in Pakistan."},
+  {"id": "f4", "kind": "photo", "img": "launch22", "img2": "crew",
+   "big": "“A LAUNCHPAD”", "sub": "ZEESHAN ALI, 24 NOV · AS QUOTED BY XINHUA",
+   "text": "Before launch, he said, as quoted by Xinhua: this mission is not a finish line; it is a launchpad."},
+  {"id": "outro", "kind": "outro", "photo": "crew",
+   "q": "Should more countries fly astronauts on each other's stations",
+   "text": "Should more countries fly astronauts on each other's stations? Yes or no? Comment below. Stay tuned for further updates, and follow Paravion X for more."}
+ ]
+}

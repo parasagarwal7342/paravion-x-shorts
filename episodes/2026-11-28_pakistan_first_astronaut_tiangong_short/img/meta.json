@@ -1,0 +1,62 @@
+{
+ "crew": {
+  "title": "File:中外航天员“太空握手”.png",
+  "artist": "中国新闻社",
+  "license": "CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:%E4%B8%AD%E5%A4%96%E8%88%AA%E5%A4%A9%E5%91%98%E2%80%9C%E5%A4%AA%E7%A9%BA%E6%8F%A1%E6%89%8B%E2%80%9D.png"
+ },
+ "launch24": {
+  "title": "File:Shenzhou-24 Manned Spacecraft Launch a Complete Success, Two Astronaut Crews Meet in Space.png",
+  "artist": "中国新闻社",
+  "license": "CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Shenzhou-24_Manned_Spacecraft_Launch_a_Complete_Success,_Two_Astronaut_Crews_Meet_in_Space.png"
+ },
+ "launch22": {
+  "title": "File:Shenzhou 22 CZ-2F Y22 launch 10.png",
+  "artist": "中国新闻社",
+  "license": "CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Shenzhou_22_CZ-2F_Y22_launch_10.png"
+ },
+ "tiangong": {
+  "title": "File:Chinese Tiangong Space Station.jpg",
+  "artist": "Shujianyang",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Chinese_Tiangong_Space_Station.jpg"
+ },
+ "tiangong_rear": {
+  "title": "File:Rear view of Tiangong Space Station.jpg",
+  "artist": "China Manned Space Engineering Office",
+  "license": "CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Rear_view_of_Tiangong_Space_Station.jpg"
+ },
+ "cabinet": {
+  "title": "File:Basic space experiment cabinet of Tiangong space station.jpg",
+  "artist": "Wang Xiang, Zhang Qiao, Wang Wei",
+  "license": "CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Basic_space_experiment_cabinet_of_Tiangong_space_station.jpg"
+ },
+ "cyano": {
+  "title": "File:Cyanobacteria Under Light Microscope 40x Mag.jpg",
+  "artist": "Iceclanl",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Cyanobacteria_Under_Light_Microscope_40x_Mag.jpg"
+ },
+ "capsule": {
+  "title": "File:Shenzhou 20 return capsule after landing.png",
+  "artist": "中国新闻社",
+  "license": "CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Shenzhou_20_return_capsule_after_landing.png"
+ },
+ "earth_night": {
+  "title": "File:ISS-43 Night Earth observation.jpg",
+  "artist": "NASA/Terry Virts",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:ISS-43_Night_Earth_observation.jpg"
+ },
+ "earth_day": {
+  "title": "File:ISS-38 Hawaiian Island chain.jpg",
+  "artist": "NASA",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:ISS-38_Hawaiian_Island_chain.jpg"
+ }
+}
