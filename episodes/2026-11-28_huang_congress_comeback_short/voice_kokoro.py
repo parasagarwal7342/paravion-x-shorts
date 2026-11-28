@@ -7,9 +7,11 @@ from kokoro_onnx import Kokoro
 EP = Path(__file__).parent; K = "/workspace/tts/kokoro/"
 voice = sys.argv[1] if len(sys.argv) > 1 else "bm_george"; speed = float(sys.argv[2]) if len(sys.argv) > 2 else 1.0
 k = Kokoro(K + "kokoro-v1.0.onnx", K + "voices-v1.0.bin")
-SAY = {"Paravion": "Para-vee-on", "CEO": "C-E-O", "Nvidia's": "En-vidia's", "Nvidia": "En-vidia", "US": "U.S."}
+SAY = {"Paravion X": "Para-veeon Ex", "CEO": "C-E-O", "Nvidia's": "En-vidia's", "Nvidia": "En-vidia", "US": "U.S."}
 S = json.loads((EP / "script.json").read_text())["segments"]; (EP / "vo").mkdir(exist_ok=True); SR = 44100; tot = 0
+ONLY = set(sys.argv[3].split(",")) if len(sys.argv) > 3 else None  # e.g. intro,outro to re-voice just those
 for s in S:
+    if ONLY and s["id"] not in ONLY: continue
     t = s["text"]
     for a, b in SAY.items(): t = re.sub(r"(?<![\w-])%s(?![\w])" % re.escape(a), b, t)
     a, sr = k.create(t, voice=voice, speed=speed, lang="en-gb" if voice.startswith("b") else "en-us")

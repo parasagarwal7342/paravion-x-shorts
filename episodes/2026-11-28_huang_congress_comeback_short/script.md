@@ -1,6 +1,6 @@
 # Jensen Huang Congress Testimony Explained: Nvidia CEO Dec 1 & 3
 
-**STATUS: BUILT (final_video.mp4), NOT SCHEDULED, NOT POSTED.** Built 28 Nov 2026. VO change vs script: dates are spoken as words ('the first of December', 'the tenth') so the free TTS reads them correctly; meaning unchanged. 'Faces' kept (posts before 1 Dec).
+**STATUS: BUILT (final_video.mp4), NOT SCHEDULED, NOT POSTED.** Built 28 Nov 2026. VO change vs script: dates are spoken as words ('the first of December', 'the tenth') so the free TTS reads them correctly; meaning unchanged. Brand fix (re-render, 28 Nov): intro and end-card lines re-voiced with "Para-veeon Ex" so the TTS says PARAVION X. 'Faces' kept (posts before 1 Dec).
 
 - Priority: 1
 - Spoken length: 159 words ≈ 53 s at ~180 wpm (Paras's 50-60 s brief; the retention checklist's 25-45 s Short cap is deliberately exceeded, so cut Fact 2 first if a tighter cut is wanted)
