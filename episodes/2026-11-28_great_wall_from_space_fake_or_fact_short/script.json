@@ -1,0 +1,73 @@
+{
+ "slug": "2026-11-28_great_wall_from_space_fake_or_fact_short",
+ "title": "Can You See the Great Wall of China From Space? Fake or Fact",
+ "cta": "FOLLOW  ·  DAILY FAKE OR FACT",
+ "segments": [
+  {
+   "id": "hook",
+   "kind": "photo",
+   "img": "gw_mutianyu",
+   "img2": "earth_china",
+   "big": "SEEN FROM SPACE?",
+   "sub": "THE GREAT WALL OF CHINA · FAKE OR FACT?",
+   "text": "Can you really see the Great Wall of China from space?"
+  },
+  {
+   "id": "intro",
+   "kind": "intro",
+   "text": "Welcome to Paravion X: daily updates on what's happening around the world, and whether the news is real or fake."
+  },
+  {
+   "id": "s1",
+   "kind": "photo",
+   "img": "earth_china",
+   "img2": "nasa_gw",
+   "big": "THE CLAIM",
+   "sub": "ONLY MAN-MADE THING SEEN FROM SPACE? EVEN FROM THE MOON?",
+   "text": "The claim: it's the only man-made structure visible from space, even from the Moon."
+  },
+  {
+   "id": "verdict",
+   "kind": "verdict",
+   "bg": "nasa_gw",
+   "claim": "You can see the Great Wall of China from space",
+   "verdict": "FAKE",
+   "why": "NASA · NOT FROM THE MOON · HARD FROM ORBIT",
+   "text": "Verdict: fake. NASA says it isn't visible from the Moon, and from Earth orbit it's difficult or impossible to see without a powerful camera lens."
+  },
+  {
+   "id": "f1",
+   "kind": "photo",
+   "img": "yang",
+   "img2": "sz5_orbit",
+   "big": "“I DIDN'T SEE IT”",
+   "sub": "1/3 · YANG LIWEI, CHINA'S FIRST ASTRONAUT, 2003 · AL JAZEERA, NASA",
+   "text": "Fact one. China's first astronaut, Yang Liwei, said after his 2003 flight: I didn't see the Great Wall."
+  },
+  {
+   "id": "f2",
+   "kind": "photo",
+   "img": "gw_jin",
+   "img2": "gw_wide",
+   "big": "A FEW METRES WIDE",
+   "sub": "2/3 · BUILT FROM MATERIAL THAT MATCHES THE LAND · AL JAZEERA, SCI. AMERICAN",
+   "text": "Fact two. The wall is huge in length, but only a few metres wide, and built from materials that match the surrounding land."
+  },
+  {
+   "id": "f3",
+   "kind": "photo",
+   "img": "airport",
+   "img2": "citylights",
+   "big": "RUNWAYS, CITIES",
+   "sub": "3/3 · WHAT ASTRONAUTS CAN SPOT · NASA, AL JAZEERA",
+   "text": "Fact three. What astronauts can spot: cities, roads, and even airport runways."
+  },
+  {
+   "id": "outro",
+   "kind": "outro",
+   "photo": "gw_mutianyu",
+   "q": "Did you believe this one",
+   "text": "Did you believe this one? Yes or no? Comment below. Stay tuned for further updates, and follow Paravion X for more."
+  }
+ ]
+}
