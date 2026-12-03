@@ -1,5 +1,5 @@
 # PACKAGE - Is Nvidia Sending a Supercomputer Into Space? (Fake or Fact Short) - 3 Dec 2026 (3 PM IST run)
-Status: BUILT; auto-scheduled in Buffer under Paras's 3 Dec auto-schedule-with-heads-up rule (see report for slot + post IDs).
+Status: SCHEDULED in Buffer (auto-schedule-with-heads-up, 3 Dec). X 6b1140fbc5c8f57f7ed708d9 at 3 Dec 9:30 PM IST (16:00Z). YouTube 6b114106c5c8f57f7ed70b2d at 5 Dec 7:30 PM IST (14:00Z): YouTube already had 2 posts on 3 Dec and 2 on 4 Dec (2/day limit).
 
 Video: final_video.mp4 - 1080x1920, H.264 + AAC 48 kHz, 30 fps, 54.6 s, 52.9 MB, -14.0 LUFS, peak -1.4 dBFS. Voice: Kokoro bm_george ("Para-veeon Ex", "Kai-ber"), tempo 1.15 + pause trim. No ElevenLabs. Cover: cover.png (= frame 0).
 Verdict: FACT (announced 1 Dec 2026) - caveat: not launched yet; 2027 is Nvidia's target.
