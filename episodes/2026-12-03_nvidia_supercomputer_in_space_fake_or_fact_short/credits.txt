@@ -1,0 +1,11 @@
+Photo credits (Wikimedia Commons; all PD/CC, attribution as required):
+- rack: Rear of rack at NERSC data center - closeup.jpg - Derrick Coetzee from Berkeley, CA, USA - CC0 - https://commons.wikimedia.org/wiki/File:Rear_of_rack_at_NERSC_data_center_-_closeup.jpg
+- dcenter: Datacenter Server Racks (22370909788).jpg - Carl Lender from Sunrise, USA - CC BY 2.0 - https://commons.wikimedia.org/wiki/File:Datacenter_Server_Racks_(22370909788).jpg
+- earth: ISS-43 Sunrise from orbit.jpg - NASA - Public domain - https://commons.wikimedia.org/wiki/File:ISS-43_Sunrise_from_orbit.jpg
+- falcon: Falcon 9 Dragon Night Before Launch.jpg - SpaceX - CC0 - https://commons.wikimedia.org/wiki/File:Falcon_9_Dragon_Night_Before_Launch.jpg
+- arrays: ISS-54 ELC-1, main solar arrays and radiators seen from the Cupola.jpg - NASA - Public domain - https://commons.wikimedia.org/wiki/File:ISS-54_ELC-1,_main_solar_arrays_and_radiators_seen_from_the_Cupola.jpg
+- iss: International Space Station after undocking of STS-132.jpg - NASA/Crew of STS-132 - Public domain - https://commons.wikimedia.org/wiki/File:International_Space_Station_after_undocking_of_STS-132.jpg
+- nvhq: NVIDIA Headquarters.jpg - Coolcaesar - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:NVIDIA_Headquarters.jpg
+- starship: Starship & Moonset.jpg - Hotel Pika - CC BY-SA 2.0 - https://commons.wikimedia.org/wiki/File:Starship_%26_Moonset.jpg
+- night: Melbourne at night from the International Space Station.jpg - European Space Agency - CC0 - https://commons.wikimedia.org/wiki/File:Melbourne_at_night_from_the_International_Space_Station.jpg
+- crew2: SpaceX Crew 2 Launch (NHQ202104230024).jpg - Aubrey Gemignani - Public domain - https://commons.wikimedia.org/wiki/File:SpaceX_Crew_2_Launch_(NHQ202104230024).jpg

@@ -1,0 +1,62 @@
+{
+ "rack": {
+  "title": "File:Rear of rack at NERSC data center - closeup.jpg",
+  "artist": "Derrick Coetzee from Berkeley, CA, USA",
+  "license": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Rear_of_rack_at_NERSC_data_center_-_closeup.jpg"
+ },
+ "dcenter": {
+  "title": "File:Datacenter Server Racks (22370909788).jpg",
+  "artist": "Carl Lender from Sunrise, USA",
+  "license": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Datacenter_Server_Racks_(22370909788).jpg"
+ },
+ "earth": {
+  "title": "File:ISS-43 Sunrise from orbit.jpg",
+  "artist": "NASA",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:ISS-43_Sunrise_from_orbit.jpg"
+ },
+ "falcon": {
+  "title": "File:Falcon 9 Dragon Night Before Launch.jpg",
+  "artist": "SpaceX",
+  "license": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Falcon_9_Dragon_Night_Before_Launch.jpg"
+ },
+ "arrays": {
+  "title": "File:ISS-54 ELC-1, main solar arrays and radiators seen from the Cupola.jpg",
+  "artist": "NASA",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:ISS-54_ELC-1,_main_solar_arrays_and_radiators_seen_from_the_Cupola.jpg"
+ },
+ "iss": {
+  "title": "File:International Space Station after undocking of STS-132.jpg",
+  "artist": "NASA/Crew of STS-132",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:International_Space_Station_after_undocking_of_STS-132.jpg"
+ },
+ "nvhq": {
+  "title": "File:NVIDIA Headquarters.jpg",
+  "artist": "Coolcaesar",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:NVIDIA_Headquarters.jpg"
+ },
+ "starship": {
+  "title": "File:Starship & Moonset.jpg",
+  "artist": "Hotel Pika",
+  "license": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Starship_%26_Moonset.jpg"
+ },
+ "night": {
+  "title": "File:Melbourne at night from the International Space Station.jpg",
+  "artist": "European Space Agency",
+  "license": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Melbourne_at_night_from_the_International_Space_Station.jpg"
+ },
+ "crew2": {
+  "title": "File:SpaceX Crew 2 Launch (NHQ202104230024).jpg",
+  "artist": "Aubrey Gemignani",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:SpaceX_Crew_2_Launch_(NHQ202104230024).jpg"
+ }
+}

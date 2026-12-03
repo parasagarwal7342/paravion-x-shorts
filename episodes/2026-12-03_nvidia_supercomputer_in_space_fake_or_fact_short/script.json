@@ -1,0 +1,73 @@
+{
+ "slug": "2026-12-03_nvidia_supercomputer_in_space_fake_or_fact_short",
+ "title": "Is Nvidia Sending a Supercomputer Into Space? Fake or Fact",
+ "cta": "FOLLOW  ·  DAILY FAKE OR FACT",
+ "segments": [
+  {
+   "id": "hook",
+   "kind": "photo",
+   "img": "iss",
+   "img2": "falcon",
+   "big": "SUPERCOMPUTER IN SPACE?",
+   "sub": "NVIDIA + SPACEX · FAKE OR FACT?",
+   "text": "Nvidia says it's sending an AI supercomputer into space. Fake or fact?"
+  },
+  {
+   "id": "intro",
+   "kind": "intro",
+   "text": "Welcome to Paravion X. Daily updates on what's happening around the world, and whether the news is real or fake."
+  },
+  {
+   "id": "s1",
+   "kind": "photo",
+   "img": "dcenter",
+   "img2": "night",
+   "big": "THE CLAIM",
+   "sub": "AN AI DATA CENTER · IN ORBIT · BUILT WITH SPACEX",
+   "text": "The viral claim: Nvidia and SpaceX are putting an AI data center in orbit."
+  },
+  {
+   "id": "verdict",
+   "kind": "verdict",
+   "bg": "night",
+   "claim": "Nvidia is sending an AI supercomputer to space",
+   "verdict": "FACT",
+   "why": "ANNOUNCED 1 DEC · BUT NOT LAUNCHED YET",
+   "text": "Verdict: fact. Nvidia announced it on December first. But it hasn't launched yet."
+  },
+  {
+   "id": "f1",
+   "kind": "photo",
+   "img": "rack",
+   "img2": "nvhq",
+   "big": "72 GPUS, ONE-THIRD SIZE",
+   "sub": "1/3 · KYBER GALAXY · CONFIRMED BY NVIDIA · REUTERS, CNBC",
+   "text": "Fact one. It's called Kyber Galaxy: seventy-two Rubin AI chips, in a box about one third the size of the version on Earth."
+  },
+  {
+   "id": "f2",
+   "kind": "photo",
+   "img": "arrays",
+   "img2": "starship",
+   "big": "SOLAR POWER. LAUNCH: 2027",
+   "sub": "2/3 · RADIATORS DUMP HEAT INTO SPACE · NVIDIA, THE REGISTER, REUTERS",
+   "text": "Fact two. It runs on solar power, sheds heat through radiators, and Nvidia says it launches with SpaceX in 2027. But here's the catch."
+  },
+  {
+   "id": "f3",
+   "kind": "photo",
+   "img": "crew2",
+   "img2": "earth",
+   "big": "EXPERTS: CHEAPER ON EARTH",
+   "sub": "3/3 · GARTNER ANALYST TO THE REGISTER · REUTERS: ECONOMICS UNCLEAR",
+   "text": "Fact three, the twist. Experts doubt it pays off. A Gartner analyst told The Register it's much cheaper to build them on Earth."
+  },
+  {
+   "id": "outro",
+   "kind": "outro",
+   "photo": "starship",
+   "q": "Are data centers in space a good idea",
+   "text": "Are data centers in space a good idea? Yes or no? Comment below. Stay tuned for further updates, and subscribe and follow Paravion X for more."
+  }
+ ]
+}

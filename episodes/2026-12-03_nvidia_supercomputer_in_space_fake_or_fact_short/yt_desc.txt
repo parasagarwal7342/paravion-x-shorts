@@ -1,0 +1,19 @@
+Nvidia's supercomputer in space, Kyber Galaxy, explained in 60 seconds. Fake or fact?
+
+Verdict: FACT, but it hasn't launched yet. On 1 Dec 2026 at GTC Washington, Nvidia announced Kyber Galaxy, a space version of its Vera Rubin NVL72 AI system designed with SpaceX. It links 72 Rubin GPUs and is about one-third the size and weight of the rack used on Earth. It is meant for solar-powered satellites that shed heat through radiators, and Nvidia says the first one launches with SpaceX in 2027 (Nvidia told The Register: second half of 2027). Experts doubt the economics: a Gartner analyst told The Register "It is much cheaper to build them on Earth, literally anywhere."
+
+Sources:
+NVIDIA Newsroom, 1 Dec 2026: https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex
+Reuters (via Investing.com), 1 Dec 2026: https://www.investing.com/news/stock-market-news/nvidia-debuts-supercomputer-for-space-data-centers-amid-lawmakers-scrutiny-of-ceo-5057842
+CNBC, 1 Dec 2026: https://www.cnbc.com/2026/12/01/nvidia-kyber-galaxy-spacex-space.html
+The Register, 1 Dec 2026: https://www.theregister.com/off-prem/2026/12/01/nvidia-signs-on-to-elon-musks-space-datacenter-pipe-dream/5313789
+NVIDIA Technical Blog: https://developer.nvidia.com/blog/nvidia-space-computing-platform-expands-computing-in-orbit-and-accelerates-geospatial-agents/
+
+Are data centers in space a good idea? Yes or no? Comment below 👇
+Subscribe to PARAVION X for more. Follow for daily world updates: the world, explained in 60 seconds.
+
+Photos: Wikimedia Commons (NASA/Crew of STS-132 PD, SpaceX CC0, NASA PD, ESA CC0, Derrick Coetzee CC0, Carl Lender CC BY 2.0, Coolcaesar CC BY-SA 4.0, Hotel Pika CC BY-SA 2.0, NASA/Aubrey Gemignani PD). Independent explainer, not affiliated with Nvidia, SpaceX or any company shown.
+
+nvidia supercomputer in space, nvidia kyber galaxy explained, nvidia spacex orbital data center, data centers in space, vera rubin nvl72 space, nvidia news today, spacex news today, fake or fact, world news explained
+
+#Nvidia #SpaceX #KyberGalaxy #FakeOrFact #shorts
