@@ -1,0 +1,73 @@
+{
+ "slug": "2026-12-03_ai_broke_rsa_encryption_fake_or_fact_short",
+ "title": "Did AI Break Internet Encryption? Fake or Fact",
+ "cta": "FOLLOW  ·  DAILY FAKE OR FACT",
+ "segments": [
+  {
+   "id": "hook",
+   "kind": "photo",
+   "img": "padlock",
+   "img2": "earth",
+   "big": "DID AI BREAK ENCRYPTION?",
+   "sub": "THE NSA JUST SOUNDED AN ALARM · FAKE OR FACT?",
+   "text": "The NSA just warned about AI and encryption. Is the internet broken?"
+  },
+  {
+   "id": "intro",
+   "kind": "intro",
+   "text": "Welcome to Paravion X. Daily updates on what's happening around the world, and whether the news is real or fake."
+  },
+  {
+   "id": "s1",
+   "kind": "photo",
+   "img": "rack",
+   "img2": "dcenter",
+   "big": "THE CLAIM",
+   "sub": "VIRAL POSTS SAY AI CRACKED RSA ENCRYPTION",
+   "text": "The viral claim: A.I. just cracked RSA, the lock on the internet."
+  },
+  {
+   "id": "verdict",
+   "kind": "verdict",
+   "bg": "nsa13",
+   "claim": "AI broke the internet's encryption",
+   "verdict": "FAKE",
+   "why": "NOTHING PUBLICLY BROKEN · BUT THE WARNING IS REAL",
+   "text": "Verdict: fake. Nothing has been publicly broken. But the warning is real."
+  },
+  {
+   "id": "f1",
+   "kind": "photo",
+   "img": "ibm",
+   "img2": "ibm2",
+   "big": "NOT RSA. THEORY ONLY",
+   "sub": "1/3 · NEEDS A HUGE QUANTUM COMPUTER · NPR, NATURE",
+   "text": "Fact one. Anthropic's papers target a newer lock called lattice encryption, not RSA, and need a quantum computer that doesn't exist."
+  },
+  {
+   "id": "f2",
+   "kind": "photo",
+   "img": "nsa_hq",
+   "img2": "nsa13",
+   "big": "NO IMMEDIATE THREAT",
+   "sub": "2/3 · U.S. AGENCIES, 2 DEC · UK NCSC",
+   "text": "Fact two. On December second, U.S. agencies said there's no immediate, widespread threat. Britain's cyber agency says the same."
+  },
+  {
+   "id": "f3",
+   "kind": "photo",
+   "img": "utah",
+   "img2": "enigma",
+   "big": "NSA: UPGRADE NOW",
+   "sub": "3/3 · HARVEST NOW, DECRYPT LATER · AFFECTED CODES NOT NAMED · NSA, THE RECORD",
+   "text": "Fact three, the twist. The NSA still says upgrade now, because adversaries are already collecting encrypted data to unlock later."
+  },
+  {
+   "id": "outro",
+   "kind": "outro",
+   "photo": "padlock",
+   "q": "Should we upgrade encryption now",
+   "text": "Should we upgrade encryption now? Yes or no? Comment below. Stay tuned for further updates, and subscribe and follow Paravion X for more."
+  }
+ ]
+}

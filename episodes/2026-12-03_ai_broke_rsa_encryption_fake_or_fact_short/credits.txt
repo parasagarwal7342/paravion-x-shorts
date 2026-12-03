@@ -1,0 +1,11 @@
+Photo credits (Wikimedia Commons; all PD/CC, attribution as required):
+- earth: City Lights of Asia and Middle East 2016.png - NASA Earth Observatory - Public domain - https://commons.wikimedia.org/wiki/File:City_Lights_of_Asia_and_Middle_East_2016.png
+- padlock: Padlock with chain.jpg - Lacz02 - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:Padlock_with_chain.jpg
+- rack: Rear of rack at NERSC data center - closeup.jpg - Derrick Coetzee from Berkeley, CA, USA - CC0 - https://commons.wikimedia.org/wiki/File:Rear_of_rack_at_NERSC_data_center_-_closeup.jpg
+- dcenter: Datacenter Server Racks (22370909788).jpg - Carl Lender from Sunrise, USA - CC BY 2.0 - https://commons.wikimedia.org/wiki/File:Datacenter_Server_Racks_(22370909788).jpg
+- ibm: IBM Q System One (Fraunhofer) installation.jpg - IBM Research - CC BY 2.0 - https://commons.wikimedia.org/wiki/File:IBM_Q_System_One_(Fraunhofer)_installation.jpg
+- ibm2: IBM Quantum System One on display at O'Hare International Airport.jpg - Brainandforce - CC BY 4.0 - https://commons.wikimedia.org/wiki/File:IBM_Quantum_System_One_on_display_at_O%27Hare_International_Airport.jpg
+- nsa_hq: National Security Agency headquarters, Fort Meade, Maryland.jpg - National Security Agency - Public domain - https://commons.wikimedia.org/wiki/File:National_Security_Agency_headquarters,_Fort_Meade,_Maryland.jpg
+- nsa13: National Security Agency, 2013.jpg - Trevor Paglen - CC0 - https://commons.wikimedia.org/wiki/File:National_Security_Agency,_2013.jpg
+- utah: NSA Utah Data Center, February 2019.jpg - Steven Baltakatei Sandoval - CC BY-SA 4.0 - https://commons.wikimedia.org/wiki/File:NSA_Utah_Data_Center,_February_2019.jpg
+- enigma: Enigma Machine at NSA.jpg - unknown / US government - Public domain - https://commons.wikimedia.org/wiki/File:Enigma_Machine_at_NSA.jpg

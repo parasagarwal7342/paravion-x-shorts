@@ -1,0 +1,62 @@
+{
+ "earth": {
+  "title": "File:City Lights of Asia and Middle East 2016.png",
+  "artist": "NASA Earth Observatory",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:City_Lights_of_Asia_and_Middle_East_2016.png"
+ },
+ "padlock": {
+  "title": "File:Padlock with chain.jpg",
+  "artist": "Lacz02",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Padlock_with_chain.jpg"
+ },
+ "rack": {
+  "title": "File:Rear of rack at NERSC data center - closeup.jpg",
+  "artist": "Derrick Coetzee from Berkeley, CA, USA",
+  "license": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Rear_of_rack_at_NERSC_data_center_-_closeup.jpg"
+ },
+ "dcenter": {
+  "title": "File:Datacenter Server Racks (22370909788).jpg",
+  "artist": "Carl Lender from Sunrise, USA",
+  "license": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Datacenter_Server_Racks_(22370909788).jpg"
+ },
+ "ibm": {
+  "title": "File:IBM Q System One (Fraunhofer) installation.jpg",
+  "artist": "IBM Research",
+  "license": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:IBM_Q_System_One_(Fraunhofer)_installation.jpg"
+ },
+ "ibm2": {
+  "title": "File:IBM Quantum System One on display at O'Hare International Airport.jpg",
+  "artist": "Brainandforce",
+  "license": "CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:IBM_Quantum_System_One_on_display_at_O%27Hare_International_Airport.jpg"
+ },
+ "nsa_hq": {
+  "title": "File:National Security Agency headquarters, Fort Meade, Maryland.jpg",
+  "artist": "National Security Agency",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:National_Security_Agency_headquarters,_Fort_Meade,_Maryland.jpg"
+ },
+ "nsa13": {
+  "title": "File:National Security Agency, 2013.jpg",
+  "artist": "Trevor Paglen",
+  "license": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:National_Security_Agency,_2013.jpg"
+ },
+ "utah": {
+  "title": "File:NSA Utah Data Center, February 2019.jpg",
+  "artist": "Steven Baltakatei Sandoval",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:NSA_Utah_Data_Center,_February_2019.jpg"
+ },
+ "enigma": {
+  "title": "File:Enigma Machine at NSA.jpg",
+  "artist": "",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Enigma_Machine_at_NSA.jpg"
+ }
+}

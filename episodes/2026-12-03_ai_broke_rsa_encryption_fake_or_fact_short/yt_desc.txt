@@ -1,0 +1,20 @@
+Did AI break the internet's encryption? The NSA warning and the RSA rumours, explained in 60 seconds.
+
+Verdict: FAKE. Rumours said an AI had cracked RSA, the lock behind much of the internet. Nothing like that has been shown. Anthropic's 30 Nov papers describe a theoretical quantum attack on newer lattice-based schemes, not RSA, and it needs a quantum computer far beyond anything that exists. US agencies say recent AI discoveries are not an immediate and widespread threat. But the NSA told national security systems on 2 Dec to speed up their move to post-quantum cryptography, because adversaries are already collecting encrypted data to decrypt later. It has not said which algorithms are affected.
+
+Sources:
+NPR, 30 Nov 2026: https://www.npr.org/2026/11/30/nx-s1-6058206/anthropic-ai-lattice-advanced-encryption
+Nature, 1 Dec 2026: https://www.nature.com/articles/d41586-026-03913-3
+UK NCSC statement, 1 Dec 2026: https://www.ncsc.gov.uk/news/ncsc-statement-on-recent-post-quantum-cryptography-research
+CISA/NSA/ONCD joint statement, 2 Dec 2026: https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities
+NSA press release, 2 Dec 2026: https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/
+The Record, 2 Dec 2026: https://therecord.media/cisa-oncd-nsa-cryptography-warnings-quantum-resistance-guidance
+
+Should we upgrade encryption now? Yes or no? Comment below 👇
+Follow PARAVION X for more. Subscribe to PARAVION X for daily world updates: the world, explained in 60 seconds.
+
+Photos: Wikimedia Commons / NASA (NASA Earth Observatory PD, Lacz02 CC BY-SA 4.0, Derrick Coetzee CC0, Carl Lender CC BY 2.0, IBM Research CC BY 2.0, Brainandforce CC BY 4.0, National Security Agency PD, Trevor Paglen CC0, Steven Baltakatei Sandoval CC BY-SA 4.0, NSA PD). Independent explainer, not affiliated with any government or company shown.
+
+did AI break encryption, did AI break RSA, RSA-2048 explained, NSA post-quantum warning, post-quantum cryptography explained, Anthropic lattice cryptography, is encryption broken, encryption news today, fake or fact, world news explained
+
+#Encryption #NSA #AI #FakeOrFact #shorts
