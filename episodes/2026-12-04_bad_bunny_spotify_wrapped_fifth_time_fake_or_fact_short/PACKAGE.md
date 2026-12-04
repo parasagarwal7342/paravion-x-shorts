@@ -1,5 +1,5 @@
 # PACKAGE - Is Bad Bunny the First Artist to Top Spotify Five Times? (Fake or Fact Short) - 4 Dec 2026 (3 PM IST run)
-Status: built; Buffer scheduling pending (see below once recorded).
+Status: SCHEDULED in Buffer (auto-schedule-with-heads-up, 4 Dec 3 PM IST run). X 6b12918cd2344030d8ca1903 at Fri 4 Dec 10:30 PM IST (17:00Z; 7:30 PM IST slot taken by the ozone X post, 8:30 PM and 9:30 PM IST also taken). YouTube 6b12919c12ffb28ae138b513 at Sat 5 Dec 7:30 PM IST (14:00Z): YouTube already has 2 posts on 4 Dec (ozone 7:30 PM, Great Wall 11:30 PM IST). Both read back: scheduled, raw GitHub mp4 attached (55.967 s), YouTube Not made for kids, category Music.
 
 Video: final_video.mp4 - 1080x1920, H.264 + AAC 48 kHz, 30 fps, 56.0 s, 54.1 MB, -14.4 LUFS, peak -1.4 dBFS. Voice: Kokoro bm_george ("Para-veeon Ex", "Djo" -> "Joe"), tempo 1.15 + pause trim. No ElevenLabs (free Kokoro default; key previously returned "invalid API key"). Cover: cover.png (= frame 0).
 Verdict: FACT (Spotify Newsroom 2 Dec 2026; Variety, THR, Guinness World Records, Official Charts). Twist: the global No. 1 song was Djo's "End of Beginning", not a Bad Bunny track.
