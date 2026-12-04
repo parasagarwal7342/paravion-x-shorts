@@ -1,0 +1,20 @@
+import sys; sys.path.insert(0, "/workspace/paravion/factcheck")
+import longform as L
+from PIL import Image, ImageDraw, ImageFilter
+W, H = 1280, 720
+im = Image.open("img/europa_galileo.jpg").convert("RGB")
+s = max(W / im.width, H / im.height) * 1.15; im = im.resize((int(im.width * s), int(im.height * s)), Image.LANCZOS)
+l, t = (im.width - W) // 2 + 60, (im.height - H) // 2 + 40; im = L.grade(im.crop((l, t, l + W, t + H)))
+dk = Image.new("RGB", (W, H), (0, 0, 0)); import numpy as np; mask = Image.fromarray((np.tile(np.clip(np.linspace(95, 255, W) , 0, 255), (H, 1))).astype("uint8"))
+im = Image.composite(im, dk, mask)
+d = ImageDraw.Draw(im, "RGBA")
+d.text((66, 126), "ALIEN", font=L.F(190), fill=(0, 0, 0, 160), anchor="lm"); d.text((60, 120), "ALIEN", font=L.F(190), fill=(255, 255, 255), anchor="lm")
+d.text((66, 306), "HUNTER?", font=L.F(150), fill=(0, 0, 0, 170), anchor="lm"); d.text((60, 300), "HUNTER?", font=L.F(150), fill=(255, 196, 0), anchor="lm")
+f = L.F(64); t = "REAL OR FAKE"; tw = f.getlength(t)
+d.rounded_rectangle([60, 420, 60 + tw + 60, 520], radius=14, fill=(255, 255, 255))
+d.text((90, 470), t, font=f, fill=L.INK, anchor="lm")
+f2 = L.F(58); t2 = "NASA EUROPA CLIPPER"; w2 = f2.getlength(t2)
+d.rounded_rectangle([60, 550, 60 + w2 + 50, 640], radius=14, fill=L.RED)
+d.text((85, 595), t2, font=f2, fill=(255, 255, 255), anchor="lm")
+lg = L.logo_img(150); im.paste(lg, (W - 190, H - 190), lg)
+im.save("pub/thumbnail.png"); print("ok")

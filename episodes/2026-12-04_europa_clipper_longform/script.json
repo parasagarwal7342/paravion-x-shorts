@@ -1,0 +1,393 @@
+{
+ "timeline": [
+  [
+   "3 DEC 2026",
+   "Earth flyby"
+  ],
+  [
+   "APR 2030",
+   "Clipper reaches Jupiter"
+  ],
+  [
+   "JUL 2031",
+   "ESA's Juice arrives"
+  ],
+  [
+   "JUL 2032",
+   "Juice flies past Europa"
+  ]
+ ],
+ "segments": [
+  {
+   "id": "hook",
+   "kind": "photo",
+   "img": "flyby2",
+   "big": "ALIEN HUNTER?",
+   "sub": "A NASA SHIP JUST BUZZED EARTH · REAL OR FAKE?",
+   "text": "A NASA spacecraft just buzzed Earth. Is it hunting for alien life?",
+   "src": "Image: NASA/JPL-Caltech (artist's concept)",
+   "hook": true
+  },
+  {
+   "id": "i01",
+   "kind": "intro",
+   "text": "Welcome to PARAVION X: daily updates on what's happening around the world, and whether the news is real or fake."
+  },
+  {
+   "id": "h02",
+   "kind": "photo",
+   "img": "atlantic",
+   "img2": "flyby",
+   "big": "5 CLAIMS · 1 TWIST",
+   "sub": "CHECKED AGAINST NASA · AP · BBC · ESA",
+   "text": "On Thursday, a spacecraft as long as a basketball court swung past our planet, on its way to an ocean hidden under the ice of one of Jupiter's moons. Today, we'll unpack what happened, why NASA flew it past Earth, and what it's really looking for. Then we'll check five big claims, Fake or Fact. And the last one answers the question you came here for.",
+   "src": "Image: NASA (ISS) · NASA/JPL-Caltech"
+  },
+  {
+   "id": "c1",
+   "kind": "chapter",
+   "n": "01",
+   "label": "THE FLYBY",
+   "img": "earth",
+   "text": "Chapter 1. The flyby."
+  },
+  {
+   "id": "a01",
+   "kind": "photo",
+   "img": "flyby",
+   "img2": "atlantic",
+   "big": "3,228 KM",
+   "sub": "CLOSEST APPROACH · 3 DEC 2026 · WEST OF AFRICA",
+   "text": "At three fourteen p.m. Eastern time on Thursday, December the third, that's twenty fourteen G M T, NASA's Europa Clipper flew just two thousand and six miles, or three thousand two hundred and twenty-eight kilometres, above Earth. Its closest point was over the Atlantic Ocean, west of Africa.",
+   "src": "Source: NASA, 3 Dec 2026 · AP · BBC Sky at Night"
+  },
+  {
+   "id": "a02",
+   "kind": "photo",
+   "img": "tvac",
+   "img2": "clipper_court",
+   "big": "HEALTHY · ON TRACK",
+   "sub": "ALL 9 INSTRUMENTS SWITCHED ON",
+   "text": "NASA says the spacecraft is in good shape and operating normally. All nine of its science instruments were switched on during the pass, so the team could calibrate them against a planet we already know really well. Our own. And the scientists say they'll share what it saw in the coming days.",
+   "src": "Source: NASA, 3 Dec 2026 · NASA JPL, 25 Nov 2026 · BBC Sky at Night"
+  },
+  {
+   "id": "a03",
+   "kind": "photo",
+   "img": "telescope",
+   "img2": "earth",
+   "big": "TELESCOPES ONLY",
+   "sub": "BEST SEEN FROM SOUTHERN EUROPE & AFRICA",
+   "text": "So, could you have seen it? Only with a fairly large hobby telescope, and only if you were near its path, mainly in southern Europe and Africa. Hold that thought. It comes back in our Fake or Fact round.",
+   "src": "Source: NASA JPL, 25 Nov 2026 · BBC Sky at Night, 3 Dec 2026"
+  },
+  {
+   "id": "c2",
+   "kind": "chapter",
+   "n": "02",
+   "label": "WHY FLY PAST EARTH?",
+   "img": "launch1",
+   "text": "Chapter 2. Why fly past Earth?."
+  },
+  {
+   "id": "b01",
+   "kind": "photo",
+   "img": "launch2",
+   "img2": "launch3",
+   "big": "OCT 14, 2024",
+   "sub": "LAUNCHED ON A SPACEX FALCON HEAVY · FLORIDA",
+   "text": "Europa Clipper launched on October the fourteenth, twenty twenty-four, on a SpaceX Falcon Heavy rocket from NASA's Kennedy Space Center in Florida. Its trip to Jupiter covers about one point eight billion miles. That's two point nine billion kilometres.",
+   "src": "Source: NASA · Reuters · BBC, 14 Oct 2024"
+  },
+  {
+   "id": "b02",
+   "kind": "photo",
+   "img": "mars_ir",
+   "img2": "earth",
+   "big": "GRAVITY ASSISTS",
+   "sub": "MARS: MARCH 2025 · EARTH: DECEMBER 2026",
+   "text": "Even a giant rocket can't throw it straight there. So it borrows energy from planets. In March twenty twenty-five, it flew five hundred and fifty miles above Mars, using Mars's gravity to reshape its orbit around the Sun. On Thursday, Earth's gravity sped it up and bent its path again. Each assist saves precious fuel.",
+   "src": "Source: NASA JPL, 25 Nov 2026 · BBC Sky at Night · Image: Mars by Clipper's thermal imager, NASA"
+  },
+  {
+   "id": "q01",
+   "kind": "quote",
+   "bg": "flyby2",
+   "quote": "We're coming down into the gravity well of Earth, following its curve, and shooting out again.",
+   "who": "ROBERT PAPPALARDO · EUROPA CLIPPER PROJECT SCIENTIST · NASA JPL",
+   "text": "Project scientist Robert Pappalardo put it like this. We're coming down into the gravity well of Earth, following its curve, and shooting out again."
+  },
+  {
+   "id": "b03",
+   "kind": "photo",
+   "img": "jup_europa",
+   "img2": "ganymede",
+   "big": "APRIL 2030",
+   "sub": "ARRIVAL AT JUPITER · GANYMEDE HELPS IT BRAKE",
+   "text": "Next stop, Jupiter, in April twenty thirty. There, it'll use another moon, Ganymede, to slow down and get captured into orbit. But why go all that way for one small icy moon? This is where it gets interesting.",
+   "src": "Source: NASA JPL · BBC Sky at Night · Reuters"
+  },
+  {
+   "id": "c3",
+   "kind": "chapter",
+   "n": "03",
+   "label": "THE OCEAN MOON",
+   "img": "europa_galileo",
+   "text": "Chapter 3. The ocean moon."
+  },
+  {
+   "id": "o01",
+   "kind": "photo",
+   "img": "galilei",
+   "img2": "europa_twin",
+   "big": "1610",
+   "sub": "DISCOVERED BY GALILEO GALILEI",
+   "text": "Europa was discovered by Galileo Galilei in sixteen ten. It's roughly the size of our own Moon. But it's wrapped in a bright shell of ice, criss-crossed by cracks and ridges.",
+   "src": "Source: NASA · BBC · Wikipedia"
+  },
+  {
+   "id": "o02",
+   "kind": "photo",
+   "img": "europa_chaos",
+   "img2": "ice_rafts",
+   "big": "15–25 KM OF ICE",
+   "sub": "OVER A SALTY OCEAN, 60–150 KM DEEP (NASA ESTIMATE)",
+   "text": "Scientists think that ice shell is about fifteen to twenty-five kilometres thick, or ten to fifteen miles. And under it, NASA estimates, is an ocean of salty water, sixty to a hundred and fifty kilometres deep.",
+   "src": "Source: NASA Europa Clipper FAQ · BBC, 14 Oct 2024"
+  },
+  {
+   "id": "o03",
+   "kind": "photo",
+   "img": "europa_galileo",
+   "img2": "earth",
+   "big": "2× EARTH'S OCEANS",
+   "sub": "ESTIMATED LIQUID WATER ON EUROPA",
+   "text": "Here's the wild part. That hidden ocean may hold more than twice as much water as all of Earth's oceans combined. On a moon about the size of ours.",
+   "src": "Source: NASA · BBC · SpaceX mission page"
+  },
+  {
+   "id": "o04",
+   "kind": "photo",
+   "img": "galileo_art",
+   "img2": "europa_twin",
+   "big": "THE MAGNETIC CLUE",
+   "sub": "NASA'S GALILEO PROBE · 2000",
+   "text": "So how do we know? Around the year two thousand, NASA's Galileo spacecraft measured Europa's magnetic field. It behaved as if there was a salty, electrically conducting layer under the ice. Most likely, a liquid ocean.",
+   "src": "Source: Kivelson et al., Science, 2000 · NASA JPL"
+  },
+  {
+   "id": "o05",
+   "kind": "photo",
+   "img": "europa_juno",
+   "img2": "europa_chaos",
+   "big": "CARBON ON THE ICE",
+   "sub": "JAMES WEBB SPACE TELESCOPE · 2023",
+   "text": "Then in twenty twenty-three, the James Webb Space Telescope found carbon dioxide ice on Europa's surface, concentrated in a region called Tara Regio. Scientists think that carbon most likely came from inside the moon. Water, and carbon. Two of the key ingredients scientists look for when they ask whether a place could support life.",
+   "src": "Source: NASA, Sep 2023 · Villanueva et al., Science, 2023 · Physics World"
+  },
+  {
+   "id": "c4",
+   "kind": "chapter",
+   "n": "04",
+   "label": "THE MACHINE",
+   "img": "core",
+   "text": "Chapter 4. The machine."
+  },
+  {
+   "id": "m01",
+   "kind": "photo",
+   "img": "clipper_court",
+   "img2": "array",
+   "big": "30 METRES WIDE",
+   "sub": "LARGEST NASA PLANETARY SPACECRAFT EVER",
+   "text": "Europa Clipper is the largest spacecraft NASA has ever built for a planetary mission. With its solar arrays unfolded, it spans about thirty metres, or a hundred feet. Roughly the length of a basketball court. It needs those giant wings because sunlight out at Jupiter is so faint.",
+   "src": "Source: NASA · SpaceX · BBC"
+  },
+  {
+   "id": "m02",
+   "kind": "photo",
+   "img": "vault",
+   "img2": "tvac",
+   "big": "~6,000 KG",
+   "sub": "9 SCIENCE INSTRUMENTS · SOLAR POWERED",
+   "text": "It weighs about six thousand kilograms, around thirteen thousand pounds. And it carries nine science instruments. Cameras, a thermal imager, an ultraviolet spectrograph, an ice-penetrating radar, a magnetometer, a dust analyser and more.",
+   "src": "Source: NASA · SpaceX · BBC Sky at Night",
+   "cta": true
+  },
+  {
+   "id": "m03",
+   "kind": "photo",
+   "img": "europa_chaos",
+   "img2": "ice_rafts",
+   "big": "49 FLYBYS",
+   "sub": "AS LOW AS 25 KM ABOVE THE ICE",
+   "text": "Once it gets there, it won't orbit Europa itself. The radiation near Jupiter is brutal. So it'll loop around Jupiter instead, and dive past Europa forty-nine times. Some passes will be as low as twenty-five kilometres, about sixteen miles, above the ice.",
+   "src": "Source: NASA press kit, 2024 · NASA, 14 Oct 2024 · SpaceX"
+  },
+  {
+   "id": "m04",
+   "kind": "photo",
+   "img": "europa_galileo",
+   "img2": "clipper_desk",
+   "big": "RADAR: 29 KM DEEP",
+   "sub": "LOOKING INSIDE THE ICE SHELL",
+   "text": "Its radar is designed to peer up to twenty-nine kilometres, about eighteen miles, into the ice. And its magnetometer aims to confirm the ocean is really there, and measure how deep and salty it is.",
+   "src": "Source: NASA, Oct 2024 · NASA JPL, 25 Nov 2026 · BBC Sky at Night"
+  },
+  {
+   "id": "c5",
+   "kind": "chapter",
+   "n": "05",
+   "label": "YOUR NAME IS ON BOARD",
+   "img": "plate",
+   "text": "Chapter 5. Your name is on board."
+  },
+  {
+   "id": "n01",
+   "kind": "photo",
+   "img": "plate",
+   "img2": "plate2",
+   "big": "2.6 MILLION NAMES",
+   "sub": "ETCHED ON A FINGERNAIL-SIZED CHIP",
+   "text": "There's something very human riding along, too. More than two point six million people around the world signed up to send their names to Europa. The names are etched on a tiny silicon chip, about the size of a fingernail, attached to a metal plate on the spacecraft.",
+   "src": "Source: NASA Message in a Bottle · Library of Congress"
+  },
+  {
+   "id": "n02",
+   "kind": "photo",
+   "img": "limon",
+   "img2": "plate",
+   "big": "A POEM FOR EUROPA",
+   "sub": "BY ADA LIMÓN, THEN US POET LAUREATE",
+   "text": "That plate is engraved with a poem by Ada Limón, written while she was the United States Poet Laureate. It's called In Praise of Mystery. It connects two water worlds. One yearning to reach out. And one still keeping its secrets.",
+   "src": "Source: NASA · Library of Congress · Photo: Library of Congress (CC0)"
+  },
+  {
+   "id": "n03",
+   "kind": "photo",
+   "img": "europa_juno",
+   "img2": "jup_europa",
+   "big": "MESSAGE IN A BOTTLE",
+   "sub": "NASA'S NAME CAMPAIGN · 2023",
+   "text": "NASA called it Message in a Bottle. If you signed up back in twenty twenty-three, your name just flew past your own planet. Pretty cool. Now, let's clear up what's real, and what's not.",
+   "src": "Source: NASA · Library of Congress"
+  },
+  {
+   "id": "c6",
+   "kind": "chapter",
+   "n": "06",
+   "label": "FAKE OR FACT?",
+   "img": "flyby2",
+   "text": "Chapter 6. Fake or fact?."
+  },
+  {
+   "id": "v1",
+   "kind": "verdict",
+   "claim": "A NASA spacecraft just skimmed past Earth",
+   "verdict": "FACT",
+   "why": "About 3,228 km up on 3 Dec 2026 · NASA, AP, BBC Sky at Night",
+   "bg": "atlantic",
+   "counter": "1/5",
+   "text": "Claim one. A NASA spacecraft just skimmed past Earth. Fact. About three thousand two hundred kilometres up. Confirmed by NASA, and reported by AP."
+  },
+  {
+   "id": "v2",
+   "kind": "verdict",
+   "claim": "You could see it with the naked eye",
+   "verdict": "FAKE",
+   "why": "Large hobby telescopes, near its path only · NASA JPL, BBC Sky at Night",
+   "bg": "telescope",
+   "counter": "2/5",
+   "text": "Claim two. You could see it with the naked eye. Fake. NASA said you'd need a relatively large hobby telescope, and you had to be near its path."
+  },
+  {
+   "id": "v3",
+   "kind": "verdict",
+   "claim": "Europa holds more water than all of Earth's oceans",
+   "verdict": "LIKELY",
+   "why": "About 2x Earth's oceans · strong evidence, still an estimate · NASA, BBC",
+   "bg": "europa_galileo",
+   "counter": "3/5",
+   "text": "Claim three. Europa holds more water than all of Earth's oceans. Likely. The evidence is strong, and the estimate is about twice as much. But it's still an estimate, and confirming it is one of Clipper's jobs."
+  },
+  {
+   "id": "v4",
+   "kind": "verdict",
+   "claim": "Giant water plumes are erupting from Europa",
+   "verdict": "UNCONFIRMED",
+   "why": "Hubble: tentative hints · Webb saw none in 2022 · NASA, Science",
+   "bg": "plume_hubble",
+   "counter": "4/5",
+   "text": "Claim four. Giant water plumes are erupting from Europa. Unconfirmed. Hubble reported possible plumes in studies published in twenty thirteen, twenty sixteen and twenty seventeen. But when Webb looked in twenty twenty-two, it saw none. Scientists stress that doesn't rule plumes out. They may come and go."
+  },
+  {
+   "id": "v5",
+   "kind": "verdict",
+   "claim": "Europa Clipper is hunting for alien life",
+   "verdict": "MISLEADING",
+   "why": "NASA: not a life-detection mission · it checks if life is possible",
+   "bg": "europa_juno",
+   "counter": "5/5",
+   "text": "And claim five. The one you came for. Europa Clipper is hunting for alien life. Misleading. NASA says plainly, it is not a life-detection mission. It isn't built to detect living things. Its job is to find out whether Europa has the right conditions for life. If it does, Europa becomes the top place to look next."
+  },
+  {
+   "id": "c7",
+   "kind": "chapter",
+   "n": "07",
+   "label": "WHAT HAPPENS NEXT",
+   "img": "jup_europa",
+   "text": "Chapter 7. What happens next."
+  },
+  {
+   "id": "t1",
+   "kind": "timeline",
+   "step": 0,
+   "img": "flyby",
+   "text": "So, what's next? The Earth flyby is done, and NASA says the first data is coming soon.",
+   "src": "Source: NASA, 3 Dec 2026"
+  },
+  {
+   "id": "t2",
+   "kind": "timeline",
+   "step": 1,
+   "img": "jup_europa",
+   "text": "In April twenty thirty, Clipper reaches Jupiter, and begins looping in for close passes over Europa.",
+   "src": "Source: NASA JPL · Reuters"
+  },
+  {
+   "id": "t3",
+   "kind": "timeline",
+   "step": 2,
+   "img": "juice_launch",
+   "text": "In July twenty thirty-one, Europe's own Jupiter explorer, Juice, arrives too. It launched in twenty twenty-three, a year before Clipper. But Clipper's faster route gets it there first.",
+   "src": "Source: ESA · BBC, 14 Oct 2024 · Photo: B. Seignovert (CC0)"
+  },
+  {
+   "id": "t4",
+   "kind": "timeline",
+   "step": 3,
+   "img": "europa_chaos",
+   "text": "And in July twenty thirty-two, Juice makes two flybys of Europa as well. Two spacecraft. One ocean moon.",
+   "src": "Source: ESA Juice mission calendar · Space Science Reviews, 2026"
+  },
+  {
+   "id": "end1",
+   "kind": "photo",
+   "img": "europa_juno",
+   "img2": "earth",
+   "big": "NOT ALIENS. AN OCEAN.",
+   "sub": "THE REAL MISSION: IS EUROPA HABITABLE?",
+   "text": "So, is Europa Clipper hunting aliens? Not exactly. It's hunting for a habitable world. But if it finds one, the next question gets a whole lot more exciting.",
+   "src": "Source: NASA Europa Clipper FAQ · BBC"
+  },
+  {
+   "id": "out",
+   "kind": "outro",
+   "photo": "europa_galileo",
+   "name": "EUROPA",
+   "role": "Jupiter's ocean moon · Clipper arrives 2030",
+   "q": "Do you think there's life in Europa's hidden ocean",
+   "text": "Do you think there's life in Europa's hidden ocean? Yes or no? Comment below. Stay tuned for further updates. Subscribe to PARAVION X for more."
+  }
+ ]
+}

@@ -1,0 +1,12 @@
+# Upload settings (owner uploads manually in YouTube Studio; nothing was uploaded to YouTube)
+- File: best quality = full master on the box: /workspace/paravion/longform_europa/final_video.mp4 (1920x1080, 30 fps, H.264 CRF 19 + AAC, 769 MB). Repo copy final_video.mp4 is the same edit at ~1.35 Mbps (89.8 MB) for download/backup.
+- Title: yt_title.txt (66 chars)
+- Description: yt_desc.txt (chapters start at 0:00; timestamps match the rendered audio)
+- Tags: tags.txt (10 phrases)
+- Thumbnail: thumbnail.png (1280x720)
+- Audience: **No, it's not made for kids**; Comments: ON; pin pinned_comment.txt (question + photo credits)
+- Category: Science & Technology (alt: Education)
+- Language: English; captions are burned in
+- Altered/synthetic content: voice-over is AI text-to-speech (Kokoro); artist's concepts are NASA's own and labelled. Owner's call on the disclosure toggle.
+- Playlist: "World News, Explained"; end screen: subscribe element + latest long video (last ~12 s is the outro card)
+- X teaser (teaser_x_vertical.mp4) is for X only (scheduled via Buffer); no YouTube Short was made.
