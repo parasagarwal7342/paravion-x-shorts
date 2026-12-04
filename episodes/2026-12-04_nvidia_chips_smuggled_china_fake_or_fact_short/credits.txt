@@ -1,0 +1,15 @@
+Photos (Wikimedia Commons; colour-graded and cropped)
+• Jensen huang stanford 2026-04-30 005.jpg by Anders Eidesvik (CC BY 4.0): https://commons.wikimedia.org/wiki/File:Jensen_huang_stanford_2026-04-30_005.jpg
+• Jensen Huang - RTX Blackwell - Nvidia Keynote - CES 2025 Las Vegas (2).jpg by Pronoia (CC0): https://commons.wikimedia.org/wiki/File:Jensen_Huang_-_RTX_Blackwell_-_Nvidia_Keynote_-_CES_2025_Las_Vegas_(2).jpg
+• Stacked Turing Chips TU104 TU106 TU116 DSC08577-DSC08577 (50891015413).jpg by Fritzchens Fritz from Berlin (CC0): https://commons.wikimedia.org/wiki/File:Stacked_Turing_Chips_TU104_TU106_TU116_DSC08577-DSC08577_(50891015413).jpg
+• Capitol at Dusk 2.jpg by Martin Falbisoner (CC BY-SA 3.0): https://commons.wikimedia.org/wiki/File:Capitol_at_Dusk_2.jpg
+• US Capitol west side.JPG by Martin Falbisoner (CC BY-SA 3.0): https://commons.wikimedia.org/wiki/File:US_Capitol_west_side.JPG
+• Capitol Building Full View.jpg by Noclip (Public domain): https://commons.wikimedia.org/wiki/File:Capitol_Building_Full_View.jpg
+• Hearing Room in the Hart Building.jpg by Architect of the Capitol (Public domain): https://commons.wikimedia.org/wiki/File:Hearing_Room_in_the_Hart_Building.jpg
+• Dirksen Senate Building Ceiling (4444987756).jpg by Mrs. Gemstone (CC BY-SA 2.0): https://commons.wikimedia.org/wiki/File:Dirksen_Senate_Building_Ceiling_(4444987756).jpg
+• Nvidia DGX-B200-HGX.jpg by Pokiiri (CC BY-SA 4.0): https://commons.wikimedia.org/wiki/File:Nvidia_DGX-B200-HGX.jpg
+• Datacenter Server Racks (22370909788).jpg by Carl Lender from Sunrise, USA (CC BY 2.0): https://commons.wikimedia.org/wiki/File:Datacenter_Server_Racks_(22370909788).jpg
+• NVIDIA Headquarters.jpg by Coolcaesar (CC BY-SA 4.0): https://commons.wikimedia.org/wiki/File:NVIDIA_Headquarters.jpg
+• Rear of rack at NERSC data center - closeup.jpg by Derrick Coetzee (CC0): https://commons.wikimedia.org/wiki/File:Rear_of_rack_at_NERSC_data_center_-_closeup.jpg
+The hearing-room photo (Hart Building) is illustrative; the 3 Dec hearing was a Senate Banking Committee hearing. The chip close-up shows older Nvidia Turing dies, as illustration only.
+No congressional, news-agency or Nvidia press footage. Graphics, music and sound effects made by PARAVION X. Narration: Kokoro (free open-source TTS, voice bm_george); ElevenLabs not used (key returned "invalid API key" on the quota check).
