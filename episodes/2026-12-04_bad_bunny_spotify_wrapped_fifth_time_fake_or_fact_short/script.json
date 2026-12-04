@@ -1,0 +1,73 @@
+{
+ "slug": "2026-12-04_bad_bunny_spotify_wrapped_fifth_time_fake_or_fact_short",
+ "title": "Bad Bunny Spotify Wrapped Record: Fake or Fact?",
+ "cta": "FOLLOW  ·  DAILY FAKE OR FACT",
+ "segments": [
+  {
+   "id": "hook",
+   "kind": "photo",
+   "img": "bb_perf",
+   "img2": "halftime",
+   "big": "5 TIMES No. 1?",
+   "sub": "BAD BUNNY · SPOTIFY WRAPPED 2026 · FAKE OR FACT?",
+   "text": "Is Bad Bunny the first artist ever to top Spotify five times?"
+  },
+  {
+   "id": "intro",
+   "kind": "intro",
+   "text": "Welcome to Paravion X. Daily updates on what's happening around the world, and whether the news is real or fake."
+  },
+  {
+   "id": "s1",
+   "kind": "photo",
+   "img": "headphones",
+   "img2": "spotify_hq",
+   "big": "THE CLAIM",
+   "sub": "VIRAL POSTS: A SPOTIFY RECORD NOBODY HAS EVER HIT",
+   "text": "Spotify Wrapped dropped on December second, and posts everywhere say Bad Bunny just made history."
+  },
+  {
+   "id": "verdict",
+   "kind": "verdict",
+   "bg": "crowd",
+   "claim": "Bad Bunny is the first artist to be Spotify's top artist five times",
+   "verdict": "FACT",
+   "why": "SPOTIFY CONFIRMED IT · BUT THERE'S A TWIST",
+   "text": "Verdict: fact. Spotify confirmed it. But there's a twist."
+  },
+  {
+   "id": "f1",
+   "kind": "photo",
+   "img": "halftime",
+   "img2": "bb_2025",
+   "big": "FIVE CROWNS",
+   "sub": "1/3 · 2020, 2021, 2022, 2025, 2026 · SPOTIFY, VARIETY",
+   "text": "Fact one. Spotify's top artist in 2020, 2021, 2022, 2025, and now 2026. Nobody has ever hit five."
+  },
+  {
+   "id": "f2",
+   "kind": "photo",
+   "img": "azteca",
+   "img2": "spotify_sthlm",
+   "big": "19.5 BILLION STREAMS",
+   "sub": "2/3 · TOP ALBUM AGAIN · SPOTIFY, HOLLYWOOD REPORTER",
+   "text": "Fact two. Over nineteen and a half billion streams this year, plus the world's most streamed album, again."
+  },
+  {
+   "id": "f3",
+   "kind": "photo",
+   "img": "keery",
+   "img2": "keery2",
+   "big": "BUT NOT THE TOP SONG",
+   "sub": "3/3 · 'END OF BEGINNING' BY DJO · SPOTIFY, GUINNESS, ABC NEWS",
+   "text": "Fact three, the twist. The world's top song wasn't his. It was End of Beginning by Djo, a 2022 song by Stranger Things star Joe Keery."
+  },
+  {
+   "id": "outro",
+   "kind": "outro",
+   "photo": "bb_perf",
+   "q": "Is Bad Bunny the biggest artist in the world",
+   "text": "Is Bad Bunny the biggest artist in the world right now? Yes or no? Comment below. Stay tuned for further updates, and subscribe and follow Paravion X for more."
+  }
+ ]
+}
