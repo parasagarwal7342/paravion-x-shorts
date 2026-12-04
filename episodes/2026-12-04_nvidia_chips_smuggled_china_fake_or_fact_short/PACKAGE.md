@@ -1,5 +1,5 @@
 # PACKAGE - Did Nvidia's CEO Admit Its Chips Are Smuggled Into China? (Fake or Fact Short) - 4 Dec 2026 (9 AM IST run)
-Status: BUILT; auto-scheduled in Buffer under Paras's 3 Dec auto-schedule-with-heads-up rule (see report for slots + post IDs).
+Status: SCHEDULED in Buffer (auto-schedule-with-heads-up, 4 Dec). X 6b123b182171fcbd6b0a4a8c at 4 Dec 1:00 PM IST (07:30Z) - WARNING: Buffer reports the X channel as disconnected; reconnect before 1 PM or it will error like the 3 Dec X posts. YouTube 6b123b222171fcbd6b0a5299 at 5 Dec 1:00 PM IST (07:30Z): YouTube already had 2 posts on 4 Dec (2/day limit).
 
 Video: final_video.mp4 - 1080x1920, H.264 + AAC 48 kHz, 30 fps, 49.5 s, 46.7 MB, -14.4 LUFS, peak -1.3 dBFS. Voice: Kokoro bm_george ("Para-veeon Ex", "Hwahng"), tempo 1.15 + pause trim. No ElevenLabs (quota check returned "invalid API key"). Cover: cover.png (= frame 0).
 Verdict: FACT (Huang's own words, 3 Dec 2026 Senate Banking hearing) - catch: he blames leaks further down the supply chain, not Nvidia's own sales.
