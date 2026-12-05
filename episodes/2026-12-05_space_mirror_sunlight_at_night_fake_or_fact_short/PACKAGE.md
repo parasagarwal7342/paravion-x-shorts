@@ -1,5 +1,5 @@
 # PACKAGE - Space Mirror Sunlight at Night: Reflect Orbital Fake or Fact? (Fake or Fact Short) - 5 Dec 2026 (9 AM IST run)
-Status: built, pending Buffer schedule (auto-schedule-with-heads-up mode).
+Status: SCHEDULED in Buffer (auto-schedule-with-heads-up, 5 Dec 9 AM IST run). X 6b138d9a7dfe7571aa285238 at Sat 5 Dec 1:00 PM IST (07:30Z). YouTube 6b138da9440ea314295c31ca at Sun 6 Dec 1:00 PM IST (07:30Z): YouTube already had 2 posts on 5 Dec (Nvidia chips 1 PM, Bad Bunny 7:30 PM IST). Both read back: scheduled, raw GitHub mp4 attached (58.233 s), YouTube Not made for kids, category 28 Science & Technology.
 
 Video: final_video.mp4 - 1080x1920, H.264 + AAC 48 kHz, 30 fps, 58.2 s, 58.2 MB, -14.3 LUFS, peak -1.4 dBFS. Voice: Kokoro bm_george ("Para-veeon Ex", "Eärendil" -> "Ay-ren-dil"), tempo 1.18 + pause trim. No ElevenLabs (925 characters left, under the 1,000 threshold). Cover: cover.png (= frame 0).
 Why trending: CNN feature on the space-mirror backlash (4 Dec 2026) plus X trending story "Reflect Orbital Plans Orbital Mirrors for Nighttime Sunlight" (updated 4 Dec, 22:23 UTC).
