@@ -1,0 +1,62 @@
+{
+ "sky": {
+  "title": "File:Milky Way above Paranal observatory (eucys-525).jpg",
+  "artist": "ESO",
+  "license": "CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Milky_Way_above_Paranal_observatory_(eucys-525).jpg"
+ },
+ "laser": {
+  "title": "File:Laser Towards Milky Ways Centre.jpg",
+  "artist": "ESO/Yuri Beletsky (ybialets at eso.org)",
+  "license": "CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Laser_Towards_Milky_Ways_Centre.jpg"
+ },
+ "moon": {
+  "title": "File:Full moon.jpeg",
+  "artist": "NASA/JPL/USGS",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Full_moon.jpeg"
+ },
+ "trails": {
+  "title": "File:Trails made by Starlink satellites (iau-ann19035a).jpg",
+  "artist": "Victoria Girgis/Lowell Observatory",
+  "license": "CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Trails_made_by_Starlink_satellites_(iau-ann19035a).jpg"
+ },
+ "ctio": {
+  "title": "File:Starlink Satellites Imaged from CTIO.jpg",
+  "artist": "NSF’s National Optical-Infrared Astronomy Research Laboratory/CTIO/AURA/DELVE",
+  "license": "CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Starlink_Satellites_Imaged_from_CTIO.jpg"
+ },
+ "carson": {
+  "title": "File:Starlink Satellites over Carson National Forest, New Mexico (noirlab2206b).jpg",
+  "artist": "M. Lewinsky/Creative Commons Attribution",
+  "license": "CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Starlink_Satellites_over_Carson_National_Forest,_New_Mexico_(noirlab2206b).jpg"
+ },
+ "fcc": {
+  "title": "File:FCC HQ.jpg",
+  "artist": "The original uploader was Ser Amantio di Nicolao at English Wikipedia.",
+  "license": "CC BY 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:FCC_HQ.jpg"
+ },
+ "tennis": {
+  "title": "File:Aerial view of tennis courts in Cologne, Germany (50390585946).jpg",
+  "artist": "dronepicr",
+  "license": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_tennis_courts_in_Cologne,_Germany_(50390585946).jpg"
+ },
+ "rubin": {
+  "title": "File:Rubin Observatory at Night (rubin DSC1138-CC).jpg",
+  "artist": "Rubin Observatory/NSF/AURA/ B. Quint",
+  "license": "CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Rubin_Observatory_at_Night_(rubin_DSC1138-CC).jpg"
+ },
+ "solar": {
+  "title": "File:Solar farm at Krishnapuram Tatipudi Water Works aerial view 01.jpg",
+  "artist": "Saiphani02",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Solar_farm_at_Krishnapuram_Tatipudi_Water_Works_aerial_view_01.jpg"
+ }
+}

@@ -1,0 +1,73 @@
+{
+ "slug": "2026-12-05_space_mirror_sunlight_at_night_fake_or_fact_short",
+ "title": "Space Mirror Sunlight at Night: Fake or Fact?",
+ "cta": "FOLLOW  ·  DAILY FAKE OR FACT",
+ "segments": [
+  {
+   "id": "hook",
+   "kind": "photo",
+   "img": "laser",
+   "img2": "moon",
+   "big": "SUNLIGHT AT NIGHT?",
+   "sub": "A MIRROR IN SPACE · FAKE OR FACT?",
+   "text": "A giant mirror in space that turns night into day. Real or fake?"
+  },
+  {
+   "id": "intro",
+   "kind": "intro",
+   "text": "Welcome to Paravion X. Daily updates on what's happening around the world, and whether the news is real or fake."
+  },
+  {
+   "id": "s1",
+   "kind": "photo",
+   "img": "carson",
+   "img2": "solar",
+   "big": "THE CLAIM",
+   "sub": "A US STARTUP CAN BEAM SUNLIGHT AT NIGHT · CNN, 4 DEC",
+   "text": "Posts this week say a U.S. startup, Reflect Orbital, has the green light to launch a mirror that beams sunlight down after dark."
+  },
+  {
+   "id": "verdict",
+   "kind": "verdict",
+   "bg": "sky",
+   "claim": "A US startup got approval to launch a mirror that lights up the night",
+   "verdict": "FACT",
+   "why": "TEST SATELLITE · LAUNCH EXPECTED 2027 · BUT THERE'S A TWIST",
+   "text": "Verdict: fact. It's approved, and launch is expected in 2027. But there's a twist."
+  },
+  {
+   "id": "f1",
+   "kind": "photo",
+   "img": "tennis",
+   "img2": "ctio",
+   "big": "18-METRE MIRROR",
+   "sub": "1/3 · EÄRENDIL-1 · ABOUT A TENNIS COURT · CNN, ASTRONOMY.COM",
+   "text": "Fact one. The test satellite, Eärendil-1, unfolds a mirror eighteen metres wide, roughly a tennis court. The long-term plan: up to fifty thousand mirrors."
+  },
+  {
+   "id": "f2",
+   "kind": "photo",
+   "img": "moon",
+   "img2": "trails",
+   "big": "4 FULL MOONS",
+   "sub": "2/3 · A 5 KM PATCH OF LIGHT · CNN, SCIENTIFIC AMERICAN",
+   "text": "Fact two. Its beam could light a patch five kilometres wide, about as bright as four full moons. Astronomers warn of eye damage and lost dark skies."
+  },
+  {
+   "id": "f3",
+   "kind": "photo",
+   "img": "fcc",
+   "img2": "rubin",
+   "big": "NOBODY RULES THE LIGHT",
+   "sub": "3/3 · FCC LICENSED THE RADIO ONLY · CNN, ASTRONOMY.COM",
+   "text": "Fact three, the twist. The F.C.C. only licensed the satellite's radio, not its sunlight. And no U.S. agency has clear power to stop it over the light."
+  },
+  {
+   "id": "outro",
+   "kind": "outro",
+   "photo": "laser",
+   "q": "Should space mirrors be allowed to light up the night",
+   "text": "Should space mirrors be allowed to light up the night? Yes or no? Comment below. Stay tuned for further updates, and subscribe and follow Paravion X for more."
+  }
+ ]
+}
