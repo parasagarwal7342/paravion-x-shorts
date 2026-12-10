@@ -1,0 +1,22 @@
+AI found a new dwarf planet in under 5 hours? Fake or fact, explained in 60 seconds.
+Subscribe to PARAVION X for daily world news: https://www.youtube.com/@PARAVION_X?sub_confirmation=1
+
+Verdict: MOSTLY TRUE. On 8 Dec 2026, Anthropic published a post by Nolan Koblischke, a University of Toronto PhD student who studies galaxies. He asked its AI model Claude to find Planet Nine. It didn't, but in just under five hours it flagged a bright new dwarf planet candidate in NASA TESS telescope images from 2019, seen again in 2022 and 2023. It is estimated at 700 to 900 km across (about a third of Pluto's width), and at its farthest point it is nearly twice as far from the Sun as Pluto. It is still a candidate, not a confirmed dwarf planet: the size depends on how reflective its surface is, and the results are not yet peer-reviewed. The twist: an MIT team led by Te Han found the same object independently and named it TESS TNO-2. Koblischke has joined their paper as a co-author.
+
+Sources:
+Anthropic, 8 Dec 2026: https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data
+Reuters, 9 Dec 2026: https://www.reuters.com/science/claude-helped-find-dwarf-planet-candidate-anthropic-says-2026-12-09/
+Scientific American, 8 Dec 2026: https://tech.yahoo.com/ai/claude/articles/astronomer-discovers-dwarf-planet-anthropic-190000445.html
+Business Insider, 8 Dec 2026: https://www.businessinsider.com/phd-student-anthropic-claude-disovery-new-dwarf-planet-candidate-2026-12
+The Next Web, 9 Dec 2026: https://thenextweb.com/news/claude-dwarf-planet-candidate-tess-anthropic
+Fstoppers, 9 Dec 2026: https://fstoppers.com/astrophotography/telescopes-photographed-possible-dwarf-planet-16-years-ai-noticed-it-905870
+
+Should AI get credit for finding new worlds? Yes or no? Comment below 👇
+Subscribe to PARAVION X for more: https://www.youtube.com/@PARAVION_X?sub_confirmation=1
+Follow for daily world updates: the world, explained in 60 seconds.
+
+Photos: Wikimedia Commons (NASA/JHUAPL/SwRI public domain, Orbital ATK/NASA public domain, NASA Scientific Visualization Studio public domain, ESO CC BY 4.0, International Gemini Observatory/NOIRLab/NSF/AURA/T. Slovinský CC BY 4.0, Daderot public domain, BeautifulWaters CC BY-SA 4.0, R. Ratkowski public domain). Pluto, telescope and campus photos are illustrative; no photo shows TESS TNO-2. Independent explainer, not affiliated with Anthropic, MIT or the University of Toronto.
+
+ai dwarf planet discovery, claude dwarf planet, tess tno-2, new dwarf planet 2026, anthropic claude discovery, planet nine search, dwarf planet explained, space news today, fake or fact, world news explained
+
+#DwarfPlanet #AI #Space #FakeOrFact #shorts

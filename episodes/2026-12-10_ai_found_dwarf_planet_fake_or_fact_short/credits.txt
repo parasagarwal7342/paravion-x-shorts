@@ -1,0 +1,12 @@
+Photo credits (Wikimedia Commons, all CC or public domain):
+• Pluto in True Color - High-Res.jpg by NASA/Johns Hopkins University Applied Physics Laboratory/Southwest Research Institute/Alex (Public domain): https://commons.wikimedia.org/wiki/File:Pluto_in_True_Color_-_High-Res.jpg
+• PIA21590 – Blue Rays, New Horizons' High-Res Farewell to Pluto.jpg by NASA/Johns Hopkins University Applied Physics Laboratory/Southwest Research Institute (Public domain): https://commons.wikimedia.org/wiki/File:PIA21590_%E2%80%93_Blue_Rays,_New_Horizons%27_High-Res_Farewell_to_Pluto.jpg
+• TESS alone high res.jpg by Orbital ATK / NASA (Public domain): https://commons.wikimedia.org/wiki/File:TESS_alone_high_res.jpg
+• TESS Reveals Dazzling Night Sky (SVS14985 - TESS pc bin4 noplanets).jpg by NASA's Scientific Visualization Studio - University of Maryland College Park/Jeanette Kazm (Public domain): https://commons.wikimedia.org/wiki/File:TESS_Reveals_Dazzling_Night_Sky_(SVS14985_-_TESS_pc_bin4_noplanets).jpg
+• Milky Way above Paranal observatory (eucys-525).jpg by ESO (CC BY 4.0): https://commons.wikimedia.org/wiki/File:Milky_Way_above_Paranal_observatory_(eucys-525).jpg
+• Subaru Telescope (6V7A4864-CC).jpg by International Gemini Observatory/NOIRLab/NSF/AURA/ T. Slovinský (CC BY 4.0): https://commons.wikimedia.org/wiki/File:Subaru_Telescope_(6V7A4864-CC).jpg
+• Great Dome, MIT - IMG 8390.JPG by Daderot (Public domain): https://commons.wikimedia.org/wiki/File:Great_Dome,_MIT_-_IMG_8390.JPG
+• University College, University of Toronto, Canada.jpg by BeautifulWaters (CC BY-SA 4.0): https://commons.wikimedia.org/wiki/File:University_College,_University_of_Toronto,_Canada.jpg
+• Pan-STARRS Observatory (2019-12-4315).jpg by R. Ratkowski (Public domain): https://commons.wikimedia.org/wiki/File:Pan-STARRS_Observatory_(2019-12-4315).jpg
+All photos are illustrative: none shows TESS TNO-2 (no rights-cleared image of the object exists). Pluto photos are NASA New Horizons images; telescope and campus photos illustrate the places/instruments mentioned.
+No Anthropic, news or broadcast footage. Graphics, music and sound effects made by PARAVION X. Narration: Kokoro (free open-source TTS, voice bm_george); ElevenLabs not used (925 characters left, under the 1,000 threshold).

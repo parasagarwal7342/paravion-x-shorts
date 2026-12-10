@@ -1,0 +1,73 @@
+{
+ "slug": "2026-12-10_ai_found_dwarf_planet_fake_or_fact_short",
+ "title": "AI Found a New Dwarf Planet? Fake or Fact",
+ "cta": "SUBSCRIBE  ·  DAILY FAKE OR FACT",
+ "segments": [
+  {
+   "id": "hook",
+   "kind": "photo",
+   "img": "rays",
+   "img2": "sky",
+   "big": "AI FOUND A NEW WORLD?",
+   "sub": "IN UNDER 5 HOURS · FAKE OR FACT?",
+   "text": "An A.I. found a new dwarf planet in under five hours. Real or fake?"
+  },
+  {
+   "id": "intro",
+   "kind": "intro",
+   "text": "Welcome to Paravion X. Daily updates on what's happening around the world, and whether the news is real or fake."
+  },
+  {
+   "id": "s1",
+   "kind": "photo",
+   "img": "tess",
+   "img2": "tesssky",
+   "big": "THE CLAIM",
+   "sub": "AI SPOTS A WORLD IN OLD NASA DATA · REUTERS, 9 DEC",
+   "text": "This week, Anthropic said its A.I., Claude, found a new dwarf planet hiding in old NASA telescope images. Three facts."
+  },
+  {
+   "id": "verdict",
+   "kind": "verdict",
+   "bg": "sky",
+   "claim": "An AI found a new dwarf planet in 5 hours",
+   "verdict": "MOSTLY TRUE",
+   "why": "A REAL CANDIDATE · NOT CONFIRMED YET",
+   "text": "Verdict: mostly true. It's a strong candidate, not confirmed yet. And the last fact changes everything."
+  },
+  {
+   "id": "f1",
+   "kind": "photo",
+   "img": "uoft",
+   "img2": "tesssky",
+   "big": "ONE PROMPT, 5 HOURS",
+   "sub": "1/3 · TORONTO PHD STUDENT · ANTHROPIC, REUTERS",
+   "text": "Fact one. A Toronto PhD student who studies galaxies asked Claude to find Planet Nine. It didn't. But in under five hours, it flagged a bright moving dot in NASA's TESS images."
+  },
+  {
+   "id": "f2",
+   "kind": "photo",
+   "img": "pluto",
+   "img2": "subaru",
+   "big": "A THIRD OF PLUTO",
+   "sub": "2/3 · ABOUT 700-900 KM WIDE · REUTERS, SCIENTIFIC AMERICAN",
+   "text": "Fact two. It's about seven hundred to nine hundred kilometres wide, a third of Pluto. At its farthest, it's nearly twice as far from the Sun as Pluto."
+  },
+  {
+   "id": "f3",
+   "kind": "photo",
+   "img": "mit",
+   "img2": "panstarrs",
+   "big": "MIT FOUND IT TOO",
+   "sub": "3/3 · NAMED TESS TNO-2 · BUSINESS INSIDER, THE NEXT WEB",
+   "text": "Fact three, the twist. A team at M.I.T. found the very same object on its own, and named it TESS T.N.O. 2. The student has now joined their paper."
+  },
+  {
+   "id": "outro",
+   "kind": "outro",
+   "photo": "pluto",
+   "q": "Should AI get credit for finding new worlds",
+   "text": "Should A.I. get credit for finding new worlds? Yes or no? Comment below. Stay tuned for further updates. Subscribe to Paravion X, and follow Paravion X for more."
+  }
+ ]
+}
