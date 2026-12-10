@@ -1,0 +1,73 @@
+{
+ "slug": "2026-12-10_nobel_prize_125_longform/teaser",
+ "title": "Nobel Prize at 125: Are the Medals Solid Gold? Fake or Fact",
+ "cta": "FOLLOW  ·  DAILY FAKE OR FACT",
+ "segments": [
+  {
+   "id": "hook",
+   "kind": "photo",
+   "img": "medal",
+   "img2": "nobel",
+   "big": "SOLID GOLD?",
+   "sub": "THE NOBEL PRIZE TURNS 125 TODAY · FAKE OR FACT?",
+   "text": "The Nobel Prize turns a hundred and twenty-five today. But are its medals really solid gold?"
+  },
+  {
+   "id": "intro",
+   "kind": "intro",
+   "text": "Welcome to PARAVION X. Daily updates on what's happening around the world, and whether the news is real or fake."
+  },
+  {
+   "id": "s1",
+   "kind": "photo",
+   "img": "concert",
+   "img2": "oslo",
+   "big": "10 DECEMBER",
+   "sub": "STOCKHOLM · OSLO · NOBELPRIZE.ORG, REUTERS",
+   "text": "Today, the twenty twenty-six prizes are handed out in Stockholm and Oslo. Each one is worth twelve million Swedish kronor."
+  },
+  {
+   "id": "verdict",
+   "kind": "verdict",
+   "bg": "medal2",
+   "claim": "Nobel Prize medals are solid gold",
+   "verdict": "MISLEADING",
+   "why": "18-CARAT RECYCLED GOLD SINCE 1980 · NOBELPRIZE.ORG",
+   "text": "Solid gold medals? Misleading. Since nineteen eighty, they've been made of eighteen carat recycled gold. Real gold, but not pure."
+  },
+  {
+   "id": "f1",
+   "kind": "photo",
+   "img": "nobel",
+   "img2": "mittag",
+   "big": "HE NEVER MARRIED",
+   "sub": "1/3 · NO MATHS PRIZE · NOBELPRIZE.ORG, HISTORY.COM",
+   "text": "Fact one. No maths prize because Nobel's wife cheated with a mathematician? Fake. Nobel never married."
+  },
+  {
+   "id": "f2",
+   "kind": "photo",
+   "img": "riksbank",
+   "img2": "cityhall",
+   "big": "ADDED IN 1968",
+   "sub": "2/3 · ECONOMICS PRIZE · NOBELPRIZE.ORG, REUTERS",
+   "text": "Fact two. The economics prize wasn't in Nobel's will. Sweden's central bank created it in nineteen sixty-eight."
+  },
+  {
+   "id": "f3",
+   "kind": "photo",
+   "img": "oslo",
+   "img2": "concert",
+   "big": "PEACE PRIZE: NORWAY",
+   "sub": "3/3 · NOBEL'S WILL · REASON UNKNOWN",
+   "text": "Fact three, the twist. The Peace Prize is awarded in Norway, not Sweden. And nobody knows exactly why Nobel chose Norway."
+  },
+  {
+   "id": "outro",
+   "kind": "outro",
+   "photo": "medal",
+   "q": "Should there be a Nobel Prize for maths",
+   "text": "Should there be a Nobel Prize for maths? Yes or no? Comment below. Stay tuned for further updates, and follow PARAVION X for more."
+  }
+ ]
+}

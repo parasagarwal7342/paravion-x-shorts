@@ -1,0 +1,13 @@
+# Upload settings (owner uploads manually in YouTube Studio; nothing was uploaded to YouTube)
+- File: best quality = full master on the box: /workspace/paravion/longform_nobel/nudge/final_spliced.mp4 (1920x1080, 30 fps, H.264 CRF 19 + AAC, 789 MB, 7:56). Repo copy final_video.mp4 is the same edit at ~1.35 Mbps (86.6 MB).
+- Subscribe nudge: spoken + on-screen "If you're enjoying this, subscribe to PARAVION X, it's free" inserted at 2:08 (lasts ~5.3 s). Also small on-screen SUBSCRIBE pop-up at ~1:50.
+- Title: yt_title.txt (62 chars)
+- Description: yt_desc.txt (subscribe link in line 1 and at the end; chapters start at 0:00; timestamps match the spliced audio)
+- Tags: tags.txt (10 phrases)
+- Thumbnail: thumbnail.png (1280x720)
+- Audience: **No, it's not made for kids**; Comments: ON; pin pinned_comment.txt (subscribe line + link, question, photo credits)
+- Category: Science & Technology (alt: Education)
+- Language: English; captions are burned in
+- Altered/synthetic content: voice-over is AI text-to-speech (Kokoro bm_george). Owner's call on the disclosure toggle.
+- Playlist: "World News, Explained"; end screen: subscribe element + latest long video (last ~12 s is the outro card)
+- X teaser (teaser_x_vertical.mp4, 57.8 s) is for X only; no YouTube Short was made.

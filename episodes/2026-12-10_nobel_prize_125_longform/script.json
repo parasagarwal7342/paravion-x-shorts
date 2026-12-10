@@ -1,0 +1,354 @@
+{
+ "timeline": [
+  [
+   "1895",
+   "Nobel signs his will"
+  ],
+  [
+   "1901",
+   "First prizes awarded"
+  ],
+  [
+   "1968",
+   "Economics prize created"
+  ],
+  [
+   "2026",
+   "125 years"
+  ]
+ ],
+ "segments": [
+  {
+   "id": "hook",
+   "kind": "photo",
+   "img": "medal",
+   "big": "REAL OR FAKE?",
+   "sub": "THE NOBEL PRIZE TURNS 125 TODAY · 5 MYTHS CHECKED",
+   "text": "The Nobel Prize turns a hundred and twenty-five today. But some of its most famous stories are fake.",
+   "src": "Photo: O. S. M. Amin (CC BY-SA 4.0)",
+   "hook": true
+  },
+  {
+   "id": "i01",
+   "kind": "intro",
+   "text": "Welcome to PARAVION X: daily updates on what's happening around the world, and whether the news is real or fake."
+  },
+  {
+   "id": "h02",
+   "kind": "photo",
+   "img": "concert",
+   "img2": "oslo",
+   "big": "10 DECEMBER",
+   "sub": "STOCKHOLM · OSLO · 125 YEARS OF NOBEL PRIZES",
+   "text": "Today, December the tenth, the world's most famous awards are handed out at two ceremonies. One in Stockholm, Sweden, and one in Oslo, Norway. In the next few minutes, we'll meet the man behind the prize, and the twenty twenty-six winners. From ghost particles at the South Pole, to a light switch for the brain. Then we'll check five famous Nobel claims. Fake or Fact.",
+   "src": "Source: NobelPrize.org · Nobel Peace Prize · Reuters"
+  },
+  {
+   "id": "c1",
+   "kind": "chapter",
+   "n": "01",
+   "label": "NOBEL DAY",
+   "img": "concert",
+   "text": "Chapter 1. Nobel Day."
+  },
+  {
+   "id": "a01",
+   "kind": "photo",
+   "img": "concert",
+   "img2": "cityhall",
+   "big": "4 PM IN STOCKHOLM",
+   "sub": "STOCKHOLM CONCERT HALL · MEDALS FROM THE KING OF SWEDEN",
+   "text": "In Stockholm, the ceremony starts at four p.m. local time, in the Stockholm Concert Hall. In front of more than fifteen hundred guests, the laureates in physics, chemistry, medicine, literature and economics receive their medals and diplomas from the hand of King Carl Gustaf of Sweden.",
+   "src": "Source: NobelPrize.org ceremony page · Reuters, 6 Oct 2026"
+  },
+  {
+   "id": "a02",
+   "kind": "photo",
+   "img": "oslo",
+   "img2": "banquet",
+   "big": "1 PM IN OSLO",
+   "sub": "THE PEACE PRIZE · OSLO CITY HALL, NORWAY",
+   "text": "Three hours earlier, at one p.m., the Nobel Peace Prize is presented in Oslo City Hall, in Norway. And tonight comes the Nobel banquet at Stockholm City Hall. One of the most famous dinners in the world.",
+   "src": "Source: Norwegian Nobel Institute · NobelPrize.org · Reuters"
+  },
+  {
+   "id": "a03",
+   "kind": "photo",
+   "img": "medal2",
+   "img2": "medal",
+   "big": "12 MILLION KRONOR",
+   "sub": "PER PRIZE · ABOUT $1.2 MILLION · UP SEK 1 MILLION FOR THE 125TH YEAR",
+   "text": "Each prize is worth twelve million Swedish kronor this year. That's about one point two million US dollars, and one million kronor more than last year. When two or three people share a prize, they share the money too.",
+   "src": "Source: Nobel Foundation, 18 Sep 2026 · Reuters · The Guardian"
+  },
+  {
+   "id": "c2",
+   "kind": "chapter",
+   "n": "02",
+   "label": "THE MAN BEHIND THE PRIZE",
+   "img": "nobel",
+   "text": "Chapter 2. The man behind the prize."
+  },
+  {
+   "id": "b01",
+   "kind": "photo",
+   "img": "nobel",
+   "img2": "dynamite",
+   "big": "355 PATENTS",
+   "sub": "ALFRED NOBEL · 1833–1896 · CHEMIST & INVENTOR",
+   "text": "Alfred Nobel was born in Stockholm, in eighteen thirty-three. He grew up to be a chemist, an inventor, and a businessman, with three hundred and fifty-five patents to his name. His most famous invention? Dynamite. He patented it in eighteen sixty-seven.",
+   "src": "Source: NobelPrize.org · History.com · Photo: G. Florman (public domain)"
+  },
+  {
+   "id": "b02",
+   "kind": "photo",
+   "img": "dynamite",
+   "img2": "suttner",
+   "big": "A FORTUNE IN EXPLOSIVES",
+   "sub": "16 FACTORIES IN 14 COUNTRIES WITHIN 10 YEARS",
+   "text": "Dynamite was widely used in construction, and in warfare too. Within ten years, sixteen explosives factories had been founded in fourteen countries, and Nobel became extremely rich. He also kept up a long friendship by letter with the peace campaigner Bertha von Suttner.",
+   "src": "Source: NobelPrize.org · History.com · Photos: public domain",
+   "cta": true
+  },
+  {
+   "id": "q01",
+   "kind": "quote",
+   "bg": "will",
+   "quote": "…to those who, during the preceding year, shall have conferred the greatest benefit to humankind.",
+   "who": "ALFRED NOBEL'S WILL · SIGNED IN PARIS, 27 NOVEMBER 1895",
+   "text": "Then, in eighteen ninety-five, he signed his final will in Paris. It left most of his fortune to prizes, for those who, during the preceding year, shall have conferred the greatest benefit to humankind."
+  },
+  {
+   "id": "b03",
+   "kind": "photo",
+   "img": "sanremo",
+   "img2": "nobel",
+   "big": "10 DECEMBER 1896",
+   "sub": "NOBEL DIES AT HIS VILLA IN SANREMO, ITALY · AGED 63",
+   "text": "A year later, on December the tenth, eighteen ninety-six, Alfred Nobel died at his villa in Sanremo, Italy. He was sixty-three. And that's why the prizes are handed out on this exact date, every year.",
+   "src": "Source: NobelPrize.org · Reuters · Photo: public domain"
+  },
+  {
+   "id": "t1",
+   "kind": "timeline",
+   "step": 0,
+   "img": "will2",
+   "text": "So here's the timeline. Eighteen ninety-five. The will is signed.",
+   "src": "Source: NobelPrize.org · History.com"
+  },
+  {
+   "id": "t2",
+   "kind": "timeline",
+   "step": 1,
+   "img": "museum",
+   "text": "December the tenth, nineteen oh one. The first Nobel Prizes are awarded, five years to the day after his death.",
+   "src": "Source: NobelPrize.org"
+  },
+  {
+   "id": "t3",
+   "kind": "timeline",
+   "step": 2,
+   "img": "riksbank",
+   "text": "Nineteen sixty-eight. Sweden's central bank creates a prize in economics, in his memory. Hold that thought.",
+   "src": "Source: NobelPrize.org · Reuters"
+  },
+  {
+   "id": "t4",
+   "kind": "timeline",
+   "step": 3,
+   "img": "concert",
+   "text": "And twenty twenty-six. A hundred and twenty-five years of Nobel Prizes.",
+   "src": "Source: Nobel Foundation"
+  },
+  {
+   "id": "c3",
+   "kind": "chapter",
+   "n": "03",
+   "label": "THE 2026 SCIENCE WINNERS",
+   "img": "icecube",
+   "text": "Chapter 3. The twenty twenty-six science winners."
+  },
+  {
+   "id": "p01",
+   "kind": "photo",
+   "img": "icecube",
+   "img2": "antarctica",
+   "big": "PHYSICS: GHOST PARTICLES",
+   "sub": "FRANCIS HALZEN · ICECUBE · SOUTH POLE",
+   "text": "Physics goes to Francis Halzen, a Belgian-born scientist at the University of Wisconsin-Madison. He realised the ice at the South Pole could be used to catch neutrinos. They're often called ghost particles, because they pass through almost everything without a trace.",
+   "src": "Source: NobelPrize.org · Reuters · AP · BBC · Photo: C. Michel (CC BY-SA 4.0)"
+  },
+  {
+   "id": "p02",
+   "kind": "photo",
+   "img": "dom",
+   "img2": "icl_night",
+   "big": "1 CUBIC KM OF ICE",
+   "sub": "THOUSANDS OF LIGHT SENSORS FROZEN DEEP INSIDE",
+   "text": "His vision became the IceCube Neutrino Observatory. A cubic kilometre of Antarctic ice, fitted with thousands of light sensors on long cables, frozen deep inside. And in twenty thirteen, IceCube announced it had found high-energy neutrinos from far beyond our solar system.",
+   "src": "Source: NobelPrize.org · BBC · IceCube/UW–Madison · NYT"
+  },
+  {
+   "id": "q02",
+   "kind": "quote",
+   "bg": "icl_night",
+   "quote": "No window on the universe has ever been a disappointment.",
+   "who": "FRANCIS HALZEN · 2026 PHYSICS LAUREATE · TO THE ASSOCIATED PRESS",
+   "text": "As Halzen told the Associated Press, no window on the universe has ever been a disappointment."
+  },
+  {
+   "id": "p03",
+   "kind": "photo",
+   "img": "chiral",
+   "img2": "soai",
+   "big": "CHEMISTRY: MIRROR MOLECULES",
+   "sub": "HENRI KAGAN (FRANCE) · KENSO SOAI (JAPAN)",
+   "text": "Chemistry goes to Henri Kagan of France, and Kenso Soai of Japan. Many molecules come in two mirror-image forms, like your left and right hands. And in medicines, one hand can help, while the other does nothing, or can even be harmful.",
+   "src": "Source: NobelPrize.org · New Scientist · The Guardian · Images: NASA (PD), Cabinet Public Affairs Office of Japan (CC BY 4.0)"
+  },
+  {
+   "id": "p04",
+   "kind": "photo",
+   "img": "chiral",
+   "img2": "medal",
+   "big": "THE SOAI REACTION",
+   "sub": "1986: KAGAN'S DISCOVERY · 2003: SOAI'S SELF-COPYING REACTION",
+   "text": "In nineteen eighty-six, Kagan found a way to tilt reactions toward one hand. Then in two thousand and three, Soai showed a reaction that makes almost only one form, which then copies itself. That may even help explain why life uses just one hand of its molecules.",
+   "src": "Source: NobelPrize.org · New Scientist · The Guardian"
+  },
+  {
+   "id": "p05",
+   "kind": "photo",
+   "img": "chlamy",
+   "img2": "channel",
+   "big": "MEDICINE: A LIGHT SWITCH",
+   "sub": "KARL DEISSEROTH (US) · PETER HEGEMANN & GEORG NAGEL (GERMANY)",
+   "text": "The medicine prize goes to Karl Deisseroth of the US, and Peter Hegemann and Georg Nagel of Germany. It started with a tiny green alga that swims toward light. Hegemann and Nagel found the light-sensitive protein behind it, called channelrhodopsin, and published it in two thousand and three.",
+   "src": "Source: NobelPrize.org · Reuters · Karolinska Institutet · Images: Dartmouth (PD), Guido4 (CC BY-SA 4.0)"
+  },
+  {
+   "id": "p06",
+   "kind": "photo",
+   "img": "neurons",
+   "img2": "opto_lab",
+   "big": "OPTOGENETICS",
+   "sub": "SWITCHING BRAIN CELLS ON AND OFF WITH LIGHT",
+   "text": "In two thousand and five, Deisseroth's team put that protein into nerve cells, and blue light made them fire. Today, this method, called optogenetics, lets labs around the world switch specific brain cells on or off, to study memory, behaviour and brain disorders.",
+   "src": "Source: NobelPrize.org · Scientific American · Karolinska Institutet"
+  },
+  {
+   "id": "c4",
+   "kind": "chapter",
+   "n": "04",
+   "label": "WORDS, PEACE & MONEY",
+   "img": "carson",
+   "text": "Chapter 4. Words, peace, and money."
+  },
+  {
+   "id": "l01",
+   "kind": "photo",
+   "img": "carson",
+   "big": "LITERATURE: ANNE CARSON",
+   "sub": "CANADIAN POET & ESSAYIST",
+   "text": "Literature goes to Canadian poet and essayist Anne Carson, for bold and inventive work that plays with the classics of the ancient world, to create new forms of writing.",
+   "src": "Source: NobelPrize.org · Reuters · AP · Photo: Jay Dixit (CC BY-SA 4.0)"
+  },
+  {
+   "id": "l02",
+   "kind": "photo",
+   "img": "pillay",
+   "img2": "oslo",
+   "big": "PEACE: NAVI PILLAY",
+   "sub": "SOUTH AFRICAN JUDGE · FORMER UN HUMAN RIGHTS CHIEF",
+   "text": "The Peace Prize goes to South African judge Navi Pillay, for her efforts to promote peace and international law. She grew up under apartheid, defended anti-apartheid activists, served as a judge on international courts, and was the UN's human rights chief. Fittingly, December the tenth is also Human Rights Day.",
+   "src": "Source: Norwegian Nobel Committee · BBC · Reuters · UN · Photo: Wayamo Foundation (CC BY-SA 2.0)"
+  },
+  {
+   "id": "l03",
+   "kind": "photo",
+   "img": "riksbank",
+   "img2": "cityhall",
+   "big": "ECONOMICS: HALL & WOODFORD",
+   "sub": "THE MODELS CENTRAL BANKS USE",
+   "text": "And economics goes to American-born economists Robert Hall and Michael Woodford. Their research built the New Keynesian models that central banks and finance ministries use to decide when to speed up, or cool down, the economy.",
+   "src": "Source: NobelPrize.org · Reuters · AP · The Guardian"
+  },
+  {
+   "id": "c5",
+   "kind": "chapter",
+   "n": "05",
+   "label": "FAKE OR FACT?",
+   "img": "medal",
+   "text": "Chapter 5. Fake or Fact."
+  },
+  {
+   "id": "v1",
+   "kind": "verdict",
+   "claim": "No Nobel for maths, because Nobel's wife cheated with a mathematician",
+   "verdict": "FAKE",
+   "why": "Alfred Nobel never married · NobelPrize.org, History.com",
+   "bg": "mittag",
+   "counter": "1/5",
+   "text": "Claim one. There's no Nobel Prize for maths, because Nobel's wife had an affair with a mathematician. Fake. Alfred Nobel never married. His will simply named five fields, and maths wasn't one of them."
+  },
+  {
+   "id": "v2",
+   "kind": "verdict",
+   "claim": "The economics prize is one of Nobel's original prizes",
+   "verdict": "FAKE",
+   "why": "Created in 1968 by Sweden's central bank · NobelPrize.org, Reuters",
+   "bg": "riksbank",
+   "counter": "2/5",
+   "text": "Claim two. The economics prize is one of Nobel's original prizes. Fake. It was created in nineteen sixty-eight by Sweden's central bank, in Nobel's memory. That's why it's officially called a prize in memory of Alfred Nobel."
+  },
+  {
+   "id": "v3",
+   "kind": "verdict",
+   "claim": "Nobel Prize medals are solid gold",
+   "verdict": "MISLEADING",
+   "why": "23-carat gold until 1980 · 18-carat recycled gold since · NobelPrize.org",
+   "bg": "medal",
+   "counter": "3/5",
+   "text": "Claim three. Nobel medals are solid gold. Misleading. Until nineteen eighty, they were twenty-three carat gold. Since then, they've been made of eighteen carat recycled gold. Real gold, but not pure gold."
+  },
+  {
+   "id": "v4",
+   "kind": "verdict",
+   "claim": "A 'merchant of death' obituary inspired the prizes",
+   "verdict": "UNCONFIRMED",
+   "why": "Famous story · no original copy found · History.com, Britannica",
+   "bg": "nobel",
+   "counter": "4/5",
+   "text": "Claim four. Alfred Nobel set up the prizes after a newspaper mistakenly printed his obituary, calling him the merchant of death. Unconfirmed. His brother Ludvig died in eighteen eighty-eight, and at least one French paper reportedly mixed the two up. But historians have yet to find an original copy of that obituary. And Nobel never explained his reasons publicly."
+  },
+  {
+   "id": "v5",
+   "kind": "verdict",
+   "claim": "The Peace Prize is awarded in Norway, not Sweden",
+   "verdict": "FACT",
+   "why": "Nobel's will gave it to a Norwegian committee · Nobel Prize, Britannica",
+   "bg": "oslo",
+   "counter": "5/5",
+   "text": "And claim five. The Peace Prize is awarded in Norway, not Sweden. Fact. Nobel's will gave it to a committee chosen by Norway's parliament. Sweden and Norway were in a union back then. But nobody knows exactly why he picked Norway."
+  },
+  {
+   "id": "end1",
+   "kind": "photo",
+   "img": "banquet",
+   "img2": "cityhall",
+   "big": "125 YEARS ON",
+   "sub": "STILL FOLLOWING A WILL WRITTEN IN 1895",
+   "text": "So tonight, the laureates head to the banquet at Stockholm City Hall. A hundred and twenty-five years on, the prizes still follow a will written in eighteen ninety-five. And maths is still not on the list.",
+   "src": "Source: NobelPrize.org"
+  },
+  {
+   "id": "out",
+   "kind": "outro",
+   "photo": "medal",
+   "name": "NOBEL PRIZE",
+   "role": "125 years · awarded every 10 December",
+   "q": "Should there be a Nobel Prize for maths",
+   "text": "Should there be a Nobel Prize for maths? Yes or no? Comment below. Stay tuned for further updates. Subscribe to PARAVION X for more."
+  }
+ ]
+}
