@@ -1,5 +1,5 @@
 # PACKAGE - AI Found a New Dwarf Planet? (Claude / TESS TNO-2) Fake or Fact Short - 10 Dec 2026 (3 PM IST run)
-Status: built; Buffer slots recorded below after scheduling.
+Status: SCHEDULED in Buffer (auto-schedule-with-heads-up, 10 Dec 3 PM IST run). X 6b1a7a5376a667c5365e2723 at Thu 10 Dec 7:30 PM IST (14:00Z). YouTube 6b1a7a5efb85ab57543c427b at Thu 10 Dec 7:30 PM IST (14:00Z). Both read back: scheduled, Buffer video asset 6b1a7a4acc6a8550cef6d1ea (uploaded from the raw GitHub mp4, 59.6 s, 1080x1920), YouTube type short, Not made for kids, category 28 Science & Technology, public. Same day on X: Nobel long-form teaser 9:30 PM IST (another run).
 
 Video: final_video.mp4 - 1080x1920, H.264 + AAC 48 kHz, 30 fps, 59.6 s, -14.7 LUFS, true peak -1.5 dBTP. Voice: Kokoro bm_george ("Para-veeon Ex"), tempo 1.2 + pause trim. No ElevenLabs (925 characters left, under the 1,000 threshold). Cover: cover.png (= frame 0).
 Why trending: X trending story "PhD Student and Claude AI Uncover Dwarf Planet Candidate in Old Telescope Data" (10 Dec, 10:40 AM IST) + Reuters / Scientific American / Business Insider / TNW coverage of Anthropic's 8 Dec post.
