@@ -1,0 +1,73 @@
+{
+ "slug": "2026-12-11_bioshock_returns_game_awards_short",
+ "title": "BioShock Is Back: New Game and Remake Explained",
+ "cta": "SUBSCRIBE  ·  DAILY WORLD NEWS",
+ "segments": [
+  {
+   "id": "hook",
+   "kind": "photo",
+   "img": "lh_ice",
+   "img2": "lh_night",
+   "big": "BIOSHOCK IS BACK",
+   "sub": "13 YEARS LATER · BUT WHICH GAME COMES FIRST?",
+   "text": "BioShock is back, thirteen years later. But which game comes first?"
+  },
+  {
+   "id": "intro",
+   "kind": "intro",
+   "text": "Welcome to Paravion X. Daily updates on what's happening around the world, and whether the news is real or fake."
+  },
+  {
+   "id": "s1",
+   "kind": "photo",
+   "img": "peacock",
+   "img2": "theater_int",
+   "big": "TWO BIOSHOCK GAMES",
+   "sub": "REVEALED AT THE GAME AWARDS · VGC, XBOX WIRE",
+   "text": "At The Game Awards in Los Angeles, 2K revealed not one, but two BioShock games. Three facts."
+  },
+  {
+   "id": "verdict",
+   "kind": "verdict",
+   "bg": "lh_night",
+   "claim": "BioShock is officially back",
+   "verdict": "FACT",
+   "why": "A NEW GAME + A FULL REMAKE · CONFIRMED BY 2K",
+   "text": "Verdict: fact. BioShock is officially back. And the last fact is the twist."
+  },
+  {
+   "id": "f1",
+   "kind": "photo",
+   "img": "lh_hatteras",
+   "img2": "lh_winter",
+   "big": "MEMENTO MORI",
+   "sub": "1/3 · A BRAND-NEW, IMPOSSIBLE CITY · XBOX WIRE, VGC",
+   "text": "Fact one. The new game is BioShock Memento Mori, set in a brand-new, impossible city. Its teaser shows a lighthouse in the snow."
+  },
+  {
+   "id": "f2",
+   "kind": "photo",
+   "img": "deco",
+   "img2": "deco2",
+   "big": "REMAKE IN EARLY 2028",
+   "sub": "2/3 · ORIGINAL BIOSHOCK, GROUND UP · PC GAMER, XBOX WIRE",
+   "text": "Fact two. There's also a complete, ground-up remake of the original BioShock, the underwater city of Rapture. It's due in early twenty twenty-eight."
+  },
+  {
+   "id": "f3",
+   "kind": "photo",
+   "img": "controller",
+   "img2": "gamer",
+   "big": "THE REMAKE COMES FIRST",
+   "sub": "3/3 · MEMENTO MORI HAS NO DATE YET · GAMESPOT, PC GAMER",
+   "text": "Fact three, the twist. The remake comes out first. Memento Mori has no release date yet, and it's set to follow the remake."
+  },
+  {
+   "id": "outro",
+   "kind": "outro",
+   "photo": "lh_ice",
+   "q": "Will you play the BioShock remake",
+   "text": "Will you play the BioShock remake? Yes or no? Comment below. Stay tuned for further updates. Subscribe to Paravion X, and follow Paravion X for more."
+  }
+ ]
+}
