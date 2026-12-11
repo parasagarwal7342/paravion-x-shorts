@@ -1,0 +1,73 @@
+{
+ "slug": "2026-12-11_changi_airport_passenger_data_breach_short",
+ "title": "Changi Airport Data Breach: 1.7 Million Passengers Explained",
+ "cta": "SUBSCRIBE  ·  DAILY WORLD NEWS",
+ "segments": [
+  {
+   "id": "hook",
+   "kind": "photo",
+   "img": "jewel",
+   "img2": "jewel2",
+   "big": "CHANGI AIRPORT HACKED",
+   "sub": "1.7 MILLION PASSENGERS · WHAT DID THE HACKERS TAKE?",
+   "text": "Hackers hit Singapore's Changi Airport. What did they take from passengers?"
+  },
+  {
+   "id": "intro",
+   "kind": "intro",
+   "text": "Welcome to Paravion X. Daily updates on what's happening around the world, and whether the news is real or fake."
+  },
+  {
+   "id": "s1",
+   "kind": "photo",
+   "img": "t3",
+   "img2": "t4",
+   "big": "CHANGI DATA BREACH",
+   "sub": "ANNOUNCED 10 DEC 2026 · BBC, CNA, AP",
+   "text": "Changi is one of the world's busiest airports. On Thursday, its operator revealed a cyber attack. Three facts."
+  },
+  {
+   "id": "verdict",
+   "kind": "verdict",
+   "bg": "servers",
+   "claim": "Passport data of 1.7 million Changi passengers was stolen",
+   "verdict": "FACT",
+   "why": "CONFIRMED BY CHANGI AIRPORT GROUP · BBC, CNA, AP",
+   "text": "Verdict: fact. Passport data of about one point seven million passengers was stolen. The last fact matters most to travellers."
+  },
+  {
+   "id": "f1",
+   "kind": "photo",
+   "img": "passports",
+   "img2": "passports2",
+   "big": "BOOKING + PASSPORT DATA",
+   "sub": "1/3 · DETECTED 6 DEC · CLOUD SUPPORT SYSTEM · CNA, AP",
+   "text": "Fact one. The breach was detected on December sixth, in a cloud system hosting support services. The stolen booking data included passport information."
+  },
+  {
+   "id": "f2",
+   "kind": "photo",
+   "img": "flap",
+   "img2": "plane_gate",
+   "big": "FLIGHTS UNAFFECTED",
+   "sub": "2/3 · NO CARD OR BANK DETAILS TAKEN · BBC, CNA",
+   "text": "Fact two. No credit card or banking details were compromised, and no critical airport systems were hit. Flights ran as normal."
+  },
+  {
+   "id": "f3",
+   "kind": "photo",
+   "img": "phone",
+   "img2": "keyboard",
+   "big": "WATCH FOR SCAM MESSAGES",
+   "sub": "3/3 · FAKE AIRLINE OR AIRPORT MESSAGES · AP, CNA, BBC",
+   "text": "Fact three. Changi warns passengers to watch for identity fraud and phishing: unexpected emails, calls or messages, especially ones claiming to be from airlines, airports or government agencies."
+  },
+  {
+   "id": "outro",
+   "kind": "outro",
+   "photo": "jewel3",
+   "q": "Have you ever flown through Changi",
+   "text": "Have you ever flown through Changi? Yes or no? Comment below. Stay tuned for further updates. Subscribe to Paravion X, and follow Paravion X for more."
+  }
+ ]
+}
