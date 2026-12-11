@@ -20,3 +20,6 @@ Fix during QA: first hook headline "1.7 MILLION PASSPORTS?" was imprecise (it wa
 Not made for kids PASS (set in Buffer) | title starts with "Changi Airport Data Breach", 60 chars PASS | desc order: search line, subscribe link, summary, sources, yes/no, subscribe line + link, channel line, credits, keywords, hashtags (#shorts last) PASS | 10 tags PASS | facts match sources.md PASS.
 Respect: tech/travel story; no nation, religion or group referenced negatively; no attack methods described.
 Files: sources.md, credits.txt, script.json, contact_sheet.png, render_short.py, voice_kokoro.py, tighten.py, get_photos.py (img/meta.json).
+
+## Buffer (recorded after scheduling)
+SCHEDULED in Buffer (auto-schedule-with-heads-up, 11 Dec 3 PM IST run). X 6b1bcb97dbdd42ce3adaa13a at Fri 11 Dec 7:30 PM IST (14:00Z). YouTube 6b1bcb9953133fb5cc3dfaf1 at Fri 11 Dec 7:30 PM IST (14:00Z). Both read back: scheduled, Buffer video asset 6b1bcb837fa5eae09a36104c (uploaded from the raw GitHub mp4, 58,546,327 bytes, 59.0 s, 1080x1920), text matches x.txt / yt_desc.txt, YouTube type short, Not made for kids, category 28 Science & Technology, public. Already in Buffer for 11 Dec: BioShock Short sent 1:00 PM IST (X + YouTube); GTA 6 long-form X teaser 6b1b881104d05f6a736fdd81 scheduled 9:30 PM IST (16:00Z), left untouched. Day totals after this: X 3 posts, YouTube 2 posts.
