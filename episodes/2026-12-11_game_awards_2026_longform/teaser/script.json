@@ -1,0 +1,15 @@
+{
+ "slug": "2026-12-11_game_awards_2026_longform/teaser",
+ "title": "GTA 6 Wins Game of the Year: Did It Sweep? Fake or Fact (teaser)",
+ "cta": "FOLLOW  ·  DAILY FAKE OR FACT",
+ "segments": [
+  {"id": "hook", "kind": "photo", "img": "tga_stage", "img2": "tga_audience", "big": "DID GTA 6 SWEEP?", "sub": "GAME OF THE YEAR · BUT ONE TROPHY GOT AWAY", "text": "Grand Theft Auto Six just won Game of the Year. But did it really sweep the night?"},
+  {"id": "intro", "kind": "intro", "text": "Welcome to PARAVION X. Daily updates on what's happening around the world, and whether the news is real or fake."},
+  {"id": "s1", "kind": "photo", "img": "trophy", "img2": "rockstar", "big": "8 TROPHIES", "sub": "IN ONE NIGHT · VARIETY, EPIC GAMES STORE", "text": "At The Game Awards, GTA Six won eight trophies in one night, including the fan-voted Players' Voice."},
+  {"id": "verdict", "kind": "verdict", "bg": "zelda", "claim": "GTA 6 swept every award it was nominated for", "verdict": "FAKE", "why": "LOST BEST ART DIRECTION TO ZELDA: OCARINA OF TIME", "text": "But a clean sweep? Fake. It lost Best Art Direction to Nintendo's Zelda, Ocarina of Time."},
+  {"id": "f1", "kind": "photo", "img": "rockstar", "img2": "tga_stage", "big": "10 CAREER AWARDS", "sub": "1/3 · NEW ALL-TIME RECORD · VARIETY", "text": "Fact one. With ten awards in total, it's now the most decorated game in the show's history."},
+  {"id": "f2", "kind": "photo", "img": "bioshock", "img2": "gaga", "big": "BIG REVEALS", "sub": "2/3 · BIOSHOCK IS BACK · LADY GAGA IN THE WITCHER 4", "text": "Fact two. The show also revealed two new BioShock games, and Lady Gaga joining The Witcher Four."},
+  {"id": "f3", "kind": "photo", "img": "lightsaber", "img2": "simpsons", "big": "KOTOR REMAKE: OFFICIAL", "sub": "3/3 · PLUS THE SIMPSONS: HIT & RUN, SUMMER 2027", "text": "Fact three. The Knights of the Old Republic remake was finally revealed, and The Simpsons, Hit and Run, returns in summer twenty twenty-seven."},
+  {"id": "outro", "kind": "outro", "photo": "tga_stage", "q": "Did GTA 6 deserve Game of the Year", "text": "Did Grand Theft Auto Six deserve Game of the Year? Yes or no? Comment below. Stay tuned for further updates, and follow PARAVION X for more."}
+ ]
+}

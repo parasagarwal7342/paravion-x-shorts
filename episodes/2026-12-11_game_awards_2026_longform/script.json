@@ -1,0 +1,377 @@
+{
+ "timeline": [
+  [
+   "2024",
+   "Most Anticipated Game"
+  ],
+  [
+   "2025",
+   "Most Anticipated Game, again"
+  ],
+  [
+   "19 Nov 2026",
+   "GTA VI launches"
+  ],
+  [
+   "10 Dec 2026",
+   "Game of the Year"
+  ]
+ ],
+ "segments": [
+  {
+   "id": "hook",
+   "kind": "photo",
+   "img": "tga_stage",
+   "big": "DID GTA 6 SWEEP?",
+   "sub": "GAME OF THE YEAR · BUT ONE TROPHY GOT AWAY",
+   "text": "Grand Theft Auto Six just won Game of the Year. But did it really sweep the night?",
+   "src": "Photo: The Game Awards 2022 stage, Zion Grassl (CC BY-SA 4.0)",
+   "hook": true
+  },
+  {
+   "id": "i01",
+   "kind": "intro",
+   "text": "Welcome to PARAVION X: daily updates on what's happening around the world, and whether the news is real or fake."
+  },
+  {
+   "id": "h02",
+   "kind": "photo",
+   "img": "tga_audience",
+   "img2": "peacock",
+   "big": "THE GAME AWARDS 2026",
+   "sub": "PEACOCK THEATER · LOS ANGELES · 10 DECEMBER",
+   "text": "Overnight, gaming's biggest awards show took over the internet. Hashtag The Game Awards was the number one trend on X worldwide. We'll see how the night began, how Grand Theft Auto Six made history, who else won, and the biggest reveals. Then, five claims checked. Fake or Fact.",
+   "src": "Photo: The Game Awards 2022 audience, Zion Grassl (CC BY-SA 4.0)"
+  },
+  {
+   "id": "c1",
+   "kind": "chapter",
+   "n": "01",
+   "label": "THE NIGHT BEGINS",
+   "img": "peacock",
+   "text": "Chapter 1. The night begins."
+  },
+  {
+   "id": "a01",
+   "kind": "photo",
+   "img": "peacock",
+   "img2": "theater_in",
+   "big": "13TH CEREMONY",
+   "sub": "PEACOCK THEATER, LOS ANGELES · HOSTED BY GEOFF KEIGHLEY",
+   "text": "The Game Awards is gaming's biggest year-end show. It started in twenty fourteen, and it's produced and hosted by games journalist Geoff Keighley. This was the thirteenth ceremony, held on Thursday, December the tenth, at the Peacock Theater in Los Angeles.",
+   "src": "Source: Variety · GameSpot · Wikipedia · Photo: B. Prieur (CC0)"
+  },
+  {
+   "id": "a02",
+   "kind": "photo",
+   "img": "weeknd",
+   "img2": "mcdonald",
+   "big": "SURPRISE OPENING",
+   "sub": "THE WEEKND & MICHAEL MCDONALD · LIVE GTA VI SONGS",
+   "text": "And it opened with a surprise. The Weeknd and Michael McDonald performed two songs from Grand Theft Auto Six, live on stage. But some fans weren't happy. IGN reported that footage shown during the performance included moments from late in the game, and some players said they'd been spoiled.",
+   "src": "Source: IGN · Epic Games Store · Radio Times · Photos: L. Delot (CC BY-SA 4.0), dbking (CC BY 2.0)"
+  },
+  {
+   "id": "a03",
+   "kind": "photo",
+   "img": "geoff",
+   "img2": "tga_audience",
+   "big": "90% JURY · 10% FANS",
+   "sub": "MOST AWARDS: INTERNATIONAL JURY + FAN VOTE",
+   "text": "So who decides the winners? For most awards, it's a mix. About ninety percent comes from an international jury of more than a hundred media outlets and creators, and ten percent from fan votes. But one award, Players' Voice, is decided entirely by fans.",
+   "src": "Source: Wikipedia · GameSpot · Epic Games Store · Photo: Gamelab (public domain)"
+  },
+  {
+   "id": "a04",
+   "kind": "photo",
+   "img": "crowd",
+   "img2": "tgs",
+   "big": "171 MILLION",
+   "sub": "LIVESTREAMS OF THE FULL 2025 SHOW · UP 11% ON 2024",
+   "text": "And the audience is huge. Last year's show drew a hundred and seventy-one million livestreams worldwide, up eleven percent on the year before, according to the organisers.",
+   "src": "Source: The Game Awards, 18 Dec 2025 · Photo: Superanton (CC0)"
+  },
+  {
+   "id": "c2",
+   "kind": "chapter",
+   "n": "02",
+   "label": "GTA VI MAKES HISTORY",
+   "img": "hands",
+   "text": "Chapter 2. GTA Six makes history."
+  },
+  {
+   "id": "b01",
+   "kind": "photo",
+   "img": "hands",
+   "img2": "ps5",
+   "big": "GAME OF THE YEAR",
+   "sub": "GRAND THEFT AUTO VI · ROCKSTAR GAMES · LAUNCHED 19 NOVEMBER 2026",
+   "text": "Now, the big one. Grand Theft Auto Six won Game of the Year. It launched on November the nineteenth, for PlayStation five and Xbox Series X and S, and Variety reports it generated three point seven nine billion dollars in sales, the biggest entertainment launch of all time.",
+   "src": "Source: Variety · IGN · Epic Games Store · Photos: Vu Hoang (CC BY 2.0), Osh33m (CC BY-SA 4.0)"
+  },
+  {
+   "id": "b02",
+   "kind": "photo",
+   "img": "rockstar",
+   "img2": "trophy",
+   "big": "8 TROPHIES",
+   "sub": "GOTY · DIRECTION · NARRATIVE · SCORE · AUDIO · ACTION/ADVENTURE · PERFORMANCE · PLAYERS' VOICE",
+   "text": "And it didn't stop there. It won Best Game Direction, Best Narrative, Best Score and Music, Best Audio Design, and Best Action-Adventure. Manni L. Perez won Best Performance as Lucia. And fans voted it Players' Voice. That's eight trophies in one night.",
+   "src": "Source: Variety · Epic Games Store · NPR · Photos: Official GDC (CC BY 2.0), Solomon203 (CC BY-SA 4.0)"
+  },
+  {
+   "id": "q01",
+   "kind": "quote",
+   "bg": "hands",
+   "quote": "Not just systems, not just AI, but people.",
+   "who": "MANNI L. PEREZ · BEST PERFORMANCE, GTA VI · ACCEPTANCE SPEECH, AS QUOTED BY IGN",
+   "text": "Accepting her award, Perez thanked the more than five thousand Rockstar employees she worked with, and praised what happens when real people, real creatives, come together. Not just systems, not just AI, but people."
+  },
+  {
+   "id": "b03",
+   "kind": "photo",
+   "img": "zelda",
+   "img2": "switch2",
+   "big": "THE ONE THAT GOT AWAY",
+   "sub": "BEST ART DIRECTION → ZELDA: OCARINA OF TIME (NINTENDO)",
+   "text": "So, did it sweep? Not quite. There was one miss. Best Art Direction went to Nintendo's remake of The Legend of Zelda, Ocarina of Time. And that miss kept one record out of reach. Hold that thought, because we'll check it in our Fake or Fact round.",
+   "src": "Source: Variety · GameSpot · Epic Games Store · Photos: Kiri Karma (CC BY-SA 2.0), Crisco 1492 (CC BY-SA 4.0)"
+  },
+  {
+   "id": "b04",
+   "kind": "photo",
+   "img": "trophy",
+   "img2": "rockstar",
+   "big": "10 CAREER AWARDS",
+   "sub": "MOST DECORATED GAME IN GAME AWARDS HISTORY · PASSING CLAIR OBSCUR'S 9",
+   "text": "Still, the night made history. Add its two earlier wins for Most Anticipated Game, in twenty twenty-four and twenty twenty-five, and Grand Theft Auto Six now has ten Game Awards in total. That passes the record of nine, set only last year by Clair Obscur, Expedition Thirty-Three. Variety calls it the most decorated game in the history of the show.",
+   "src": "Source: Variety · Epic Games Store"
+  },
+  {
+   "id": "t1",
+   "kind": "timeline",
+   "step": 0,
+   "img": "tga_stage",
+   "text": "Here's the road to that record. Twenty twenty-four. Grand Theft Auto Six wins Most Anticipated Game.",
+   "src": "Source: Variety"
+  },
+  {
+   "id": "t2",
+   "kind": "timeline",
+   "step": 1,
+   "img": "tga_stage",
+   "text": "Twenty twenty-five. It wins Most Anticipated Game again.",
+   "src": "Source: Variety"
+  },
+  {
+   "id": "t3",
+   "kind": "timeline",
+   "step": 2,
+   "img": "ps5",
+   "text": "November the nineteenth, twenty twenty-six. The game finally launches.",
+   "src": "Source: IGN · Variety"
+  },
+  {
+   "id": "t4",
+   "kind": "timeline",
+   "step": 3,
+   "img": "trophy",
+   "text": "And December the tenth. Game of the Year, and a new all-time record.",
+   "src": "Source: Variety · Epic Games Store"
+  },
+  {
+   "id": "b05",
+   "kind": "photo",
+   "img": "rockstar",
+   "img2": "tga_stage",
+   "big": "A FIRST FOR ROCKSTAR",
+   "sub": "RED DEAD REDEMPTION 2 LOST GOTY TO GOD OF WAR IN 2018",
+   "text": "It's also the first Game of the Year for Rockstar. Its closest call came in twenty eighteen, when Red Dead Redemption Two won four awards, but lost the top prize to God of War. And it's only the second game to win both Game of the Year and Players' Voice, after Baldur's Gate Three in twenty twenty-three.",
+   "src": "Source: Variety · Photo: Official GDC (CC BY 2.0)",
+   "cta": true
+  },
+  {
+   "id": "c3",
+   "kind": "chapter",
+   "n": "03",
+   "label": "THE OTHER WINNERS",
+   "img": "zelda",
+   "text": "Chapter 3. The other winners."
+  },
+  {
+   "id": "o01",
+   "kind": "photo",
+   "img": "switch2",
+   "img2": "zelda",
+   "big": "NINTENDO: 3 AWARDS",
+   "sub": "ZELDA ART DIRECTION · POKÉMON POKOPIA: FAMILY + SIM/STRATEGY",
+   "text": "But this wasn't only a Grand Theft Auto night. Nintendo picked up three awards. Besides Zelda's art direction win, Pokémon Pokopia won both Best Family Game and Best Sim-Strategy.",
+   "src": "Source: Epic Games Store · NPR"
+  },
+  {
+   "id": "o02",
+   "kind": "photo",
+   "img": "ciri",
+   "img2": "gaga",
+   "big": "MOST ANTICIPATED: THE WITCHER 4",
+   "sub": "BEATING FABLE, GOD OF WAR LAUFEY & MORE",
+   "text": "The Witcher Four won Most Anticipated Game. And The Witcher Three, first released in twenty fifteen, won Best Ongoing Game.",
+   "src": "Source: Epic Games Store · NPR · GameSpot · Photo: Esmee in Cosplay (CC BY-SA 4.0)"
+  },
+  {
+   "id": "o03",
+   "kind": "photo",
+   "img": "hands",
+   "img2": "arcade",
+   "big": "INDIE & MULTIPLAYER",
+   "sub": "MINA THE HOLLOWER · BIG WALK · ORBITALS",
+   "text": "For indies, Mina the Hollower won Best Independent Game, and Orbitals won Best Debut Indie. Big Walk won two awards, Games for Impact and Best Multiplayer.",
+   "src": "Source: Epic Games Store · NPR · GameSpot"
+  },
+  {
+   "id": "o04",
+   "kind": "photo",
+   "img": "keyboard",
+   "img2": "crowd",
+   "big": "MORE WINNERS",
+   "sub": "PHANTOM BLADE ZERO · RESIDENT EVIL FILM · LEAGUE OF LEGENDS · iSHOWSPEED",
+   "text": "Phantom Blade Zero won Best Action Game. The Resident Evil movie won Best Adaptation. League of Legends won Best Esports Game. And iShowSpeed was named Content Creator of the Year.",
+   "src": "Source: Epic Games Store · NPR · GameSpot"
+  },
+  {
+   "id": "c4",
+   "kind": "chapter",
+   "n": "04",
+   "label": "THE BIGGEST REVEALS",
+   "img": "bioshock",
+   "text": "Chapter 4. The biggest reveals."
+  },
+  {
+   "id": "r01",
+   "kind": "photo",
+   "img": "bioshock",
+   "img2": "hands",
+   "big": "BIOSHOCK IS BACK",
+   "sub": "MEMENTO MORI + GROUND-UP REMAKE OF THE ORIGINAL · EARLY 2028",
+   "text": "The show is just as famous for its reveals. The main show opened with BioShock. Two K revealed a new game, BioShock Memento Mori, plus a remake of the original BioShock, rebuilt from the ground up, and due in early twenty twenty-eight.",
+   "src": "Source: Xbox Wire (2K) · GameSpot · Take-Two · Photo: S. Rainwater (CC BY-SA 2.0)"
+  },
+  {
+   "id": "r02",
+   "kind": "photo",
+   "img": "gaga",
+   "img2": "ciri",
+   "big": "LADY GAGA IN THE WITCHER 4",
+   "sub": "WITCHER 4 TARGETS 2028 · GAGA PLAYS A NILFGAARDIAN GOVERNOR",
+   "text": "Then came The Witcher Four. A new trailer showed Ciri on the path as a witcher, and a cameo from Geralt. CD Projekt Red revealed that Lady Gaga will play a Nilfgaardian governor who hides a monstrous secret, and that the game is targeting twenty twenty-eight. Gaga appeared on stage afterwards.",
+   "src": "Source: CD Projekt Red · GameSpot · Radio Times · VGC · Photo: kandl (CC BY 4.0)"
+  },
+  {
+   "id": "r03",
+   "kind": "photo",
+   "img": "lightsaber",
+   "img2": "switch2",
+   "big": "KOTOR REMAKE: OFFICIAL",
+   "sub": "SABER INTERACTIVE · FIRST REVEALED IN 2021 · NO RELEASE DATE YET",
+   "text": "Next, a long wait ends. The remake of Star Wars, Knights of the Old Republic, was officially revealed. It was first shown back in twenty twenty-one, and hadn't been officially seen for years. Now it's being made by Saber Interactive, and it launches on PC, PlayStation five, Xbox Series X and S, and Switch Two. No release date was given.",
+   "src": "Source: IGN · GameSpot · The Verge · Photo: M. Discart (CC BY-SA 2.0)"
+  },
+  {
+   "id": "r04",
+   "kind": "photo",
+   "img": "simpsons",
+   "img2": "arcade",
+   "big": "SPRINGFIELD RETURNS",
+   "sub": "THE SIMPSONS: HIT & RUN · SUMMER 2027 · BEENOOX / ACTIVISION",
+   "text": "And a surprise for fans of a two thousand three classic. The Simpsons, Hit and Run, is coming back, in summer twenty twenty-seven, developed by Beenox and published by Activision. That's despite reports last month that a remake might have been cancelled.",
+   "src": "Source: Xbox Wire · Gematsu · VGC · Photo: apasciuto (CC BY 2.0)"
+  },
+  {
+   "id": "r05",
+   "kind": "photo",
+   "img": "persona",
+   "img2": "arcade",
+   "big": "AND THERE'S MORE",
+   "sub": "JUDAS 2027 · ARMORED CORE 2027 · PERSONA 6 TEASE · NEW ACE ATTORNEY",
+   "text": "There was plenty more. BioShock creator Ken Levine's next game, Judas, got a new trailer and a twenty twenty-seven release. FromSoftware revealed a new mech game, Armored Core, Prisoner's Vigil, also for twenty twenty-seven. Persona Six got a brief tease. And right at the end, Capcom announced a new Ace Attorney game.",
+   "src": "Source: IGN · Eurogamer · GameSpot · Radio Times"
+  },
+  {
+   "id": "c5",
+   "kind": "chapter",
+   "n": "05",
+   "label": "FAKE OR FACT?",
+   "img": "trophy",
+   "text": "Chapter 5. Fake or Fact."
+  },
+  {
+   "id": "v1",
+   "kind": "verdict",
+   "claim": "GTA 6 swept every award it was nominated for",
+   "verdict": "FAKE",
+   "why": "Lost Best Art Direction to Zelda: Ocarina of Time · Variety, Epic Games Store, GameSpot",
+   "bg": "zelda",
+   "counter": "1/5",
+   "text": "Claim one. Grand Theft Auto Six swept every award it was nominated for. Fake. It lost Best Art Direction to The Legend of Zelda, Ocarina of Time."
+  },
+  {
+   "id": "v2",
+   "kind": "verdict",
+   "claim": "GTA 6 set the record for the most wins in a single night",
+   "verdict": "FAKE",
+   "why": "8 wins: 2nd-highest one-night total · Clair Obscur still holds 9 · Variety, Epic Games Store",
+   "bg": "trophy",
+   "counter": "2/5",
+   "text": "Claim two. It set the record for the most wins in a single night. Fake. Eight is the second-highest one-night total ever. Clair Obscur still holds that record, with nine wins last year."
+  },
+  {
+   "id": "v3",
+   "kind": "verdict",
+   "claim": "GTA 6 is now the most decorated game in Game Awards history",
+   "verdict": "FACT",
+   "why": "10 career awards, passing Clair Obscur's 9 · Variety, Epic Games Store",
+   "bg": "rockstar",
+   "counter": "3/5",
+   "text": "Claim three. It's now the most decorated game in Game Awards history. Fact. Ten awards in total, across three years, more than any other game."
+  },
+  {
+   "id": "v4",
+   "kind": "verdict",
+   "claim": "The Game Awards winners are chosen only by fans",
+   "verdict": "FAKE",
+   "why": "Most awards: 90% jury + 10% fan vote · only Players' Voice is all fans · Wikipedia",
+   "bg": "geoff",
+   "counter": "4/5",
+   "text": "Claim four. The winners are chosen only by fans. Fake. For most awards, the jury counts for about ninety percent, and fans for ten. Only Players' Voice is decided entirely by fans."
+  },
+  {
+   "id": "v5",
+   "kind": "verdict",
+   "claim": "The Simpsons: Hit & Run remake was cancelled",
+   "verdict": "FAKE",
+   "why": "Announced for summer 2027 · Xbox Wire, Gematsu, VGC",
+   "bg": "simpsons",
+   "counter": "5/5",
+   "text": "And claim five. The Simpsons, Hit and Run remake was cancelled. Fake, or at least, no longer true. Last month, a developer's post led some to believe a remake had been scrapped. But on stage, it was officially announced for summer twenty twenty-seven."
+  },
+  {
+   "id": "end1",
+   "kind": "photo",
+   "img": "tga_stage",
+   "img2": "tga_audience",
+   "big": "ONE NIGHT, ONE RECORD",
+   "sub": "GTA VI: GAME OF THE YEAR · 10 CAREER AWARDS",
+   "text": "So, that's The Game Awards twenty twenty-six. One record broken, one just out of reach, and a whole year of new games to look forward to.",
+   "src": "Source: Variety · Epic Games Store · GameSpot"
+  },
+  {
+   "id": "out",
+   "kind": "outro",
+   "photo": "tga_stage",
+   "name": "THE GAME AWARDS 2026",
+   "role": "GTA VI · Game of the Year",
+   "q": "Did GTA 6 deserve Game of the Year",
+   "text": "Did Grand Theft Auto Six deserve Game of the Year? Yes or no? Comment below. Stay tuned for further updates. Subscribe to PARAVION X for more."
+  }
+ ]
+}
