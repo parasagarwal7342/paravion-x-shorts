@@ -1,0 +1,73 @@
+{
+ "slug": "2026-12-12_drake_bet_fury_joshua_fake_or_fact_short",
+ "title": "Drake Bet $900K on Tyson Fury. Did the Drake Curse Strike Again?",
+ "cta": "SUBSCRIBE  ·  DAILY WORLD NEWS",
+ "segments": [
+  {
+   "id": "hook",
+   "kind": "photo",
+   "img": "drake1",
+   "img2": "fury1",
+   "big": "DRAKE BET $900K ON FURY",
+   "sub": "THE DRAKE CURSE · DID IT STRIKE AGAIN?",
+   "text": "Drake bet nine hundred thousand dollars on Tyson Fury. Did the Drake curse strike again?"
+  },
+  {
+   "id": "intro",
+   "kind": "intro",
+   "text": "Welcome to Paravion X. Daily updates on what's happening around the world, and whether the news is real or fake."
+  },
+  {
+   "id": "s1",
+   "kind": "photo",
+   "img": "stadium1",
+   "img2": "aj2",
+   "big": "FURY VS JOSHUA",
+   "sub": "CARDIFF · 74,075 FANS · BBC, THE ATHLETIC",
+   "text": "A fight a decade in the making: Fury versus Joshua, in front of seventy-four thousand fans in Cardiff. Drake's slip would have paid one point four two million dollars. Three facts."
+  },
+  {
+   "id": "verdict",
+   "kind": "verdict",
+   "bg": "aj2",
+   "claim": "Drake's $900,000 bet on Tyson Fury lost",
+   "verdict": "FACT",
+   "why": "JOSHUA WON · BBC, THE ATHLETIC, THESCORE, TALKSPORT",
+   "text": "Verdict: fact. Drake lost the bet. And the last fact is the wildest."
+  },
+  {
+   "id": "f1",
+   "kind": "photo",
+   "img": "aj1",
+   "img2": "aj3",
+   "big": "JOSHUA WINS ON POINTS",
+   "sub": "1/3 · 116-112, 116-112, 114-114 · BBC, THE ATHLETIC",
+   "text": "Fact one. Joshua won a majority decision. Two judges had it one-sixteen to one-twelve, one scored a draw. He's now a three-time heavyweight world champion."
+  },
+  {
+   "id": "f2",
+   "kind": "photo",
+   "img": "fury1",
+   "img2": "fury3",
+   "big": "BOOS FOR THE CLINCHES",
+   "sub": "2/3 · FURY: HE WAS THE BETTER MAN · BBC, THE ATHLETIC",
+   "text": "Fact two. Fans booed as both men spent long spells clinching. Fury admitted Joshua was the better man on the night."
+  },
+  {
+   "id": "f3",
+   "kind": "photo",
+   "img": "drake2",
+   "img2": "drake3",
+   "big": "3 BETS AGAINST AJ. 3 LOSSES",
+   "sub": "3/3 · NGANNOU $615K, 2024 · JAKE PAUL $200K, 2025 · TALKSPORT, SPORTBIBLE",
+   "text": "Fact three. It's Drake's third big bet against Joshua. He backed Francis Ngannou in 2024 and Jake Paul in 2025. Joshua knocked out both."
+  },
+  {
+   "id": "outro",
+   "kind": "outro",
+   "photo": "aj2",
+   "q": "Do you believe in the Drake curse",
+   "text": "Do you believe in the Drake curse? Yes or no? Comment below. Stay tuned for further updates. Subscribe to Paravion X, and follow Paravion X for more."
+  }
+ ]
+}
