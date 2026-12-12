@@ -1,0 +1,74 @@
+{
+ "lab1": {
+  "title": "File:A group of scientists working in a laboratory Esculab.jpg",
+  "artist": "Esculab",
+  "license": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:A_group_of_scientists_working_in_a_laboratory_Esculab.jpg"
+ },
+ "lab2": {
+  "title": "File:Pipetting culture medium.jpg",
+  "artist": "Bill Branson (Photographer)",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Pipetting_culture_medium.jpg"
+ },
+ "lab3": {
+  "title": "File:CDC scientist transfers H7N9.png",
+  "artist": "Photo Credit: James Gathany\nContent Providers: CDC/ Douglas E. Jordan",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:CDC_scientist_transfers_H7N9.png"
+ },
+ "lab4": {
+  "title": "File:Researchers in laboratory.jpg",
+  "artist": "Rhoda Baer (Photographer)",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Researchers_in_laboratory.jpg"
+ },
+ "micro1": {
+  "title": "File:Researcher looks through microscope (1).jpg",
+  "artist": "Rhoda Baer (Photographer)",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Researcher_looks_through_microscope_(1).jpg"
+ },
+ "micro2": {
+  "title": "File:Lab technitian looking through the microscope while adjusting coarse knob.jpg",
+  "artist": "Shixart1985",
+  "license": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Lab_technitian_looking_through_the_microscope_while_adjusting_coarse_knob.jpg"
+ },
+ "vo2": {
+  "title": "File:Finding the max 130305-A-UK001-003.jpg",
+  "artist": "Cpl. William Smith",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Finding_the_max_130305-A-UK001-003.jpg"
+ },
+ "vo2b": {
+  "title": "File:Striving for the best 130306-A-UK001-042.jpg",
+  "artist": "Cpl. William Smith",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Striving_for_the_best_130306-A-UK001-042.jpg"
+ },
+ "run1": {
+  "title": "File:Defense.gov photo essay 110517-F-3646G-438.jpg",
+  "artist": "Staff Sgt. Christopher Griffin",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Defense.gov_photo_essay_110517-F-3646G-438.jpg"
+ },
+ "embryo": {
+  "title": "File:Embryos of Zebrafish.jpg",
+  "artist": "Marco Boschin",
+  "license": "CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Embryos_of_Zebrafish.jpg"
+ },
+ "code": {
+  "title": "File:Screen-python-code-matplotlib-physics-simulation.jpg",
+  "artist": "MikeRun",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Screen-python-code-matplotlib-physics-simulation.jpg"
+ },
+ "research": {
+  "title": "File:Researcher analyzing microorganisms at a laboratory workstation with a microscope and scientific literature.jpg",
+  "artist": "Shixart1985",
+  "license": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Researcher_analyzing_microorganisms_at_a_laboratory_workstation_with_a_microscope_and_scientific_literature.jpg"
+ }
+}

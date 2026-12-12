@@ -1,0 +1,16 @@
+Image credits (Wikimedia Commons; all CC/PD, used as illustrative photos, none show the papers' authors or data):
+- lab1: "A group of scientists working in a laboratory Esculab.jpg" by Esculab (CC0), https://commons.wikimedia.org/wiki/File:A_group_of_scientists_working_in_a_laboratory_Esculab.jpg
+- lab2: "Pipetting culture medium.jpg" by Bill Branson (Photographer) (Public domain), https://commons.wikimedia.org/wiki/File:Pipetting_culture_medium.jpg
+- lab3: "CDC scientist transfers H7N9.png" by Photo Credit: James Gathany
+Content Providers: CDC/ Douglas E. Jordan (Public domain), https://commons.wikimedia.org/wiki/File:CDC_scientist_transfers_H7N9.png
+- lab4: "Researchers in laboratory.jpg" by Rhoda Baer (Photographer) (Public domain), https://commons.wikimedia.org/wiki/File:Researchers_in_laboratory.jpg
+- micro1: "Researcher looks through microscope (1).jpg" by Rhoda Baer (Photographer) (Public domain), https://commons.wikimedia.org/wiki/File:Researcher_looks_through_microscope_(1).jpg
+- micro2: "Lab technitian looking through the microscope while adjusting coarse knob.jpg" by Shixart1985 (CC BY 2.0), https://commons.wikimedia.org/wiki/File:Lab_technitian_looking_through_the_microscope_while_adjusting_coarse_knob.jpg
+- vo2: "Finding the max 130305-A-UK001-003.jpg" by Cpl. William Smith (Public domain), https://commons.wikimedia.org/wiki/File:Finding_the_max_130305-A-UK001-003.jpg
+- vo2b: "Striving for the best 130306-A-UK001-042.jpg" by Cpl. William Smith (Public domain), https://commons.wikimedia.org/wiki/File:Striving_for_the_best_130306-A-UK001-042.jpg
+- run1: "Defense.gov photo essay 110517-F-3646G-438.jpg" by Staff Sgt. Christopher Griffin (Public domain), https://commons.wikimedia.org/wiki/File:Defense.gov_photo_essay_110517-F-3646G-438.jpg
+- embryo: "Embryos of Zebrafish.jpg" by Marco Boschin (CC BY 4.0), https://commons.wikimedia.org/wiki/File:Embryos_of_Zebrafish.jpg
+- code: "Screen-python-code-matplotlib-physics-simulation.jpg" by MikeRun (CC BY-SA 4.0), https://commons.wikimedia.org/wiki/File:Screen-python-code-matplotlib-physics-simulation.jpg
+- research: "Researcher analyzing microorganisms at a laboratory workstation with a microscope and scientific literature.jpg" by Shixart1985 (CC BY 2.0), https://commons.wikimedia.org/wiki/File:Researcher_analyzing_microorganisms_at_a_laboratory_workstation_with_a_microscope_and_scientific_literature.jpg
+- seed42, match: charts made by PARAVION X (make_graphics.py), values computed with NumPy 3.58 + 0.25*randn(15), seed 42.
+Narration: Kokoro bm_george (free open-source TTS).

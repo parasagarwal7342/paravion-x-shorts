@@ -1,0 +1,4 @@
+FACT ✅ 500 published papers show "measured" data matching random-number generators, per Blacklight. One chart of 15 runners = Python's seed 42, to 14 decimals. Intent unproven.
+
+Should journals scan for this? Yes or no? Comment below 👇
+Follow @PARAVION_X for more
