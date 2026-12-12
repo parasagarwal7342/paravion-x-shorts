@@ -21,3 +21,7 @@ Fix during QA: verdict line "Drake's bet lost" was transcribed as "Drake's been 
 Not made for kids PASS (set in Buffer) | title starts with search phrase "Fury vs Joshua", names Drake + $900K PASS (93 chars, over the 60-char aim because of required hashtags) | desc order: search line, subscribe link, summary, sources, yes/no, subscribe line + link, channel line, credits, keywords, hashtags (#shorts last) PASS | 10 tags PASS | facts match sources.md PASS.
 Respect: sport/pop-culture; no nationality, ethnicity or religion referenced; no mocking of either fighter; "Drake curse" framed as an internet joke in the description.
 Files: sources.md, credits.txt, script.json, contact_sheet.png, render_short.py, voice_kokoro.py, tighten.py, get_photos.py (img/meta.json).
+
+## Buffer (recorded after scheduling)
+SCHEDULED in Buffer (connector user-Buffer, auto-schedule-with-heads-up, 12 Dec 9 AM IST run). X 6b1cc818e4127730e13db29a at Sat 12 Dec 1:00 PM IST (07:30Z). YouTube 6b1cc8276424bceeb2f78dd3 at Sat 12 Dec 1:00 PM IST (07:30Z). Both read back: scheduled, Buffer video asset 6b1cc809f4ef398d55b6c2e2 (uploaded from the raw GitHub mp4, 56,823,751 bytes, 57.2 s, 1080x1920), text matches x.txt / yt_desc.txt, YouTube type short, Not made for kids, category 17 Sports, public. No other PARAVION X posts were scheduled for 12 Dec, so day totals after this: X 1, YouTube 1.
+Note: the 11 Dec Changi YouTube post 6b1bcb9953133fb5cc3dfaf1 is in ERROR in Buffer ("The daily posting limit for this channel has been reached"); left untouched.
