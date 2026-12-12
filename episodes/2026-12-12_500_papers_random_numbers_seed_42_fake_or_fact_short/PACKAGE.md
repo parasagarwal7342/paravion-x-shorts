@@ -1,5 +1,5 @@
 # PACKAGE - 500 science papers used random numbers as data? (seed 42) Fake or Fact Short - 12 Dec 2026 (3 PM IST run)
-Status: built and committed; Buffer scheduling recorded below after scheduling.
+Status: built, committed and SCHEDULED in Buffer (see bottom).
 
 Video: final_video.mp4 - 1080x1920, H.264 + AAC 48 kHz, 30 fps, 59.3 s, -14.3 LUFS, true peak -1.4 dBFS, 59338373 bytes. Voice: Kokoro bm_george ("Para-veeon Ex"), tempo 1.25 + pause trim. ElevenLabs not used (925 characters left, under the ~1,000 threshold). Cover: cover.png (= frame 0).
 Why trending: X News (Science) trending story "Hundreds of Scientific Papers Use Random Numbers as Real Data"; topic posts on X jumped from single digits a day to 377 on 11 Dec and 175 more by 3:20 PM IST 12 Dec; viral explainer posts (@JeremyNguyenPhD "20 papers in Nature...", @Gabe__MD "Peer review is now being peer reviewed", @BlacklightSci thread); spread to Lemmy/Mastodon science communities, daily.dev and YouTube explainers. Global, non-partisan science/tech story.
@@ -27,3 +27,9 @@ Fixes during QA: data cards moved to the top band so captions don't overlap them
 ## SEO check (youtube-short-upload-seo-check)
 Not made for kids PASS (set in Buffer) | comments on (default) | title starts with searched phrase "500 Science Papers", names the number, curiosity gap PASS (47 chars) | description order per 12 Dec compact rule PASS | 10 tags PASS | facts match sources.md PASS | links plain text PASS.
 Files: sources.md, credits.txt, script.json, contact_sheet.png, render_short.py, voice_kokoro.py, tighten.py, get_photos.py (img/meta.json), make_graphics.py.
+
+## Buffer (recorded after scheduling)
+SCHEDULED in Buffer (connector user-Buffer, auto-schedule-with-heads-up, 12 Dec 3 PM IST run). Buffer video asset 6b1d1d573f1677d0c95e92ce (uploaded from the raw GitHub mp4, 59,338,373 bytes, 59.3 s, 1080x1920, H.264/AAC).
+- X 6b1d1d65f30f22d706bbea6f at Sat 12 Dec 7:30 PM IST (14:00 UTC). Text = x.txt. X day total: 3 (1 PM Drake sent, this 7:30 PM, 9:30 PM Astra teaser) = cap of 3.
+- YouTube 6b1d1d7b669944ad5fc856ac at Sun 13 Dec 8:00 AM IST (02:30 UTC). Not today because PARAVION X YouTube already had 2 posts on 12 Dec (Changi Short published manually at 9:57 AM IST, Drake Short 1 PM). Type short, title = yt_title.txt, desc = yt_desc.txt, category 28 Science & Technology, public, Not made for kids. Sun 13 Dec YouTube has 1 slot left under the 2/day cap.
+Both read back: status scheduled, correct time, video asset attached. No existing posts moved or deleted.

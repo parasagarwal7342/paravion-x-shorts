@@ -1,11 +1,11 @@
 500 science papers used random numbers as measured data? The seed 42 clue, fake or fact in 60 seconds.
 https://www.youtube.com/@PARAVION_X?sub_confirmation=1
 
-Verdict: FACT, but intent is unproven. Research-integrity company Blacklight scanned the data behind over a million papers and found 500 where numbers shown as measured data match common random number generators, with no note that they were simulated. One 2026 PLOS One chart of 15 runners' oxygen uptake equals NumPy's seed-42 sequence to 14 decimal places (we re-ran it against the public data file: all 15 values match). A second scan by Dan Elton (Metascience Observatory) of about 8 million open-access papers flagged 419. Blacklight makes no claim about intent: some may be placeholders that were never replaced.
+Blacklight scanned the data behind 1M+ papers: in 500, "measured" numbers match random-number generators. One chart of 15 runners = NumPy seed 42, to 14 decimals (we re-checked the public data). Intent is unproven.
 
 Should every journal scan papers for this? Yes or no? Comment below 👇
 
-Sources: Blacklight (10 Dec 2026), Metascience Observatory / Dan Elton (10 Dec 2026), Zenodo record 17702665 (public data deposit)
-Photos: Wikimedia Commons (public domain, CC0, CC BY 2.0/4.0, CC BY-SA 4.0); charts by PARAVION X.
+Sources: Blacklight (10 Dec 2026), Metascience Observatory / Dan Elton (10 Dec 2026), Zenodo record 17702665
+Photos: Wikimedia Commons (PD, CC0, CC BY, CC BY-SA); charts by PARAVION X.
 
 #ScienceNews #Research #Python #FakeOrFact #shorts
