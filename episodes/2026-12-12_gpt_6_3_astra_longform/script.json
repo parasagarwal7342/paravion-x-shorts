@@ -1,0 +1,361 @@
+{
+ "segments": [
+  {
+   "id": "hook",
+   "kind": "photo",
+   "img": "openai_logo",
+   "big": "IT MADE ITS OWN AD?",
+   "sub": "GPT-6.3 ASTRA · REAL OR HYPE?",
+   "text": "OpenAI says this AI made its own launch video. Did it?",
+   "src": "Photo: Jernej Furman (CC BY 2.0)",
+   "hook": true
+  },
+  {
+   "id": "i01",
+   "kind": "intro",
+   "text": "Welcome to PARAVION X: daily updates on what's happening around the world, and whether the news is real or fake."
+  },
+  {
+   "id": "h02",
+   "kind": "photo",
+   "img": "pioneer",
+   "img2": "sf_night",
+   "big": "GPT-6.3 ASTRA",
+   "sub": "LAUNCHED FRIDAY 11 DECEMBER · CHATGPT + CODEX",
+   "text": "On Friday, OpenAI launched GPT six point three Astra, and within hours it took over tech X. One demo alone passed a million views. In this video: why OpenAI badly needed this launch, what's actually new, the viral demos, the money, and the safety fine print. Then, five claims. Real or hype.",
+   "src": "Source: OpenAI · Reuters · MacRumors · Photo: HaeB (CC BY-SA 4.0)"
+  },
+  {
+   "id": "c1",
+   "kind": "chapter",
+   "n": "01",
+   "label": "THE COMEBACK MODEL",
+   "img": "altman1",
+   "text": "Chapter 1. The comeback model."
+  },
+  {
+   "id": "a01",
+   "kind": "photo",
+   "img": "altman1",
+   "img2": "phone_chatgpt",
+   "big": "“PLEASE FORGIVE US”",
+   "sub": "SAM ALTMAN ON X · 11 DECEMBER 2026",
+   "text": "OpenAI's chief executive, Sam Altman, announced it on X with an unusual message. Please forgive us for the last model. We are so back. It made its own launch video, and I love it.",
+   "src": "Source: Sam Altman on X · tech-ish · Photo: TechCrunch (CC BY 2.0)"
+  },
+  {
+   "id": "a02",
+   "kind": "photo",
+   "img": "code1",
+   "img2": "servers",
+   "big": "THE LAST MODEL",
+   "sub": "GPT-6.2 ASTRA · MID-NOVEMBER · A MIXED RECEPTION",
+   "text": "The last model was GPT six point two Astra, released in mid-November. Reuters called the response mixed. Some users said it was hard to steer, and difficult to work with.",
+   "src": "Source: Reuters · WSJ · Crypto Briefing · Photo: Markus Spiske (CC0)"
+  },
+  {
+   "id": "q01",
+   "kind": "quote",
+   "bg": "altman3",
+   "quote": "Clearly, there was stuff people didn't like about 6.2.",
+   "who": "SAM ALTMAN · PRESS BRIEFING, 11 DEC · AS QUOTED BY THE WSJ AND CNBC",
+   "text": "Altman admitted it to reporters. Clearly, there was stuff people didn't like about six point two. He said users liked its spiky brilliance, but wanted it to be easier to work with, and to write more clearly."
+  },
+  {
+   "id": "a03",
+   "kind": "photo",
+   "img": "phone_laptop",
+   "img2": "openai_logo",
+   "big": "LESS THAN 4 WEEKS LATER",
+   "sub": "A REPLACEMENT FLAGSHIP · THE THIRD ASTRA MODEL",
+   "text": "So, less than four weeks later, OpenAI shipped a replacement. It's the third Astra model, after GPT six Astra in September. And as we'll see, a lot of money is riding on it.",
+   "src": "Source: tech-ish · Reuters · CNBC · Photo: Jernej Furman (CC BY 2.0)"
+  },
+  {
+   "id": "c2",
+   "kind": "chapter",
+   "n": "02",
+   "label": "WHAT'S ACTUALLY NEW",
+   "img": "hourglass",
+   "text": "Chapter 2. What's actually new."
+  },
+  {
+   "id": "b01",
+   "kind": "photo",
+   "img": "hourglass",
+   "img2": "servers2",
+   "big": "WORKS FOR 24+ HOURS",
+   "sub": "NEW PERSISTENT MODE · IN CODEX + THE DEVELOPER API",
+   "text": "The headline feature is persistent mode. OpenAI says it gives the model extra time to work through a hard problem on its own, for hours, and sometimes for more than a day, testing different approaches and refining its results. For now, it's in Codex, OpenAI's coding tool, and the developer API.",
+   "src": "Source: OpenAI · Reuters · MacRumors · SiliconANGLE · Photo: Aaaatu (CC BY-SA 4.0)"
+  },
+  {
+   "id": "n01",
+   "kind": "intro",
+   "nudge": true,
+   "text": "If you're enjoying this, subscribe to PARAVION X, it's free."
+  },
+  {
+   "id": "b02",
+   "kind": "photo",
+   "img": "mic",
+   "img2": "code2",
+   "big": "IT CAN HEAR & WATCH",
+   "sub": "NATIVE AUDIO + VIDEO · NO TRANSCRIPT NEEDED",
+   "text": "Second, for the first time, it can perceive sound and video directly. Older models worked from transcripts or still frames. Astra processes audio as tokens, like text, so it can pick up tone of voice, and background sounds a transcript would miss.",
+   "src": "Source: OpenAI · MacRumors · SiliconANGLE · Photo: Will Fisher (CC BY-SA 2.0)"
+  },
+  {
+   "id": "b03",
+   "kind": "photo",
+   "img": "chatgpt_dollars",
+   "img2": "phone_chatgpt",
+   "big": "3× USAGE · SAME PRICE",
+   "sub": "PLUS · PRO · BUSINESS · API: $8 IN / $40 OUT PER MILLION TOKENS",
+   "text": "Third, more for the same money. Plus, Pro and Business subscribers get three times more usage than with the last model. Developers pay the same as before, eight dollars per million input tokens, and forty per million output. And OpenAI says it serves the model twenty-five percent faster.",
+   "src": "Source: OpenAI · Reuters · MacRumors · Photo: Jernej Furman (CC BY 2.0)"
+  },
+  {
+   "id": "b04",
+   "kind": "photo",
+   "img": "code2",
+   "img2": "googleplex",
+   "big": "67.3% vs 65.8%",
+   "sub": "TERMINAL-BENCH 4.1 · ASTRA vs CLAUDE FABLE 5.2 · OPENAI'S FIGURES",
+   "text": "Then the benchmarks. On Terminal-Bench, a test of AI coding agents, OpenAI says Astra scored sixty-seven point three percent, just ahead of Anthropic's Claude Fable five point two, at sixty-five point eight, and Google's Gemini four Neon, at sixty-one point two. The bigger gap is cost: about four dollars forty per task, against roughly fifty dollars for Fable. But remember, those are OpenAI's own numbers. We'll come back to that.",
+   "src": "Source: OpenAI · SiliconANGLE · Crypto Briefing · Photo: Markus Spiske (CC0)"
+  },
+  {
+   "id": "c3",
+   "kind": "chapter",
+   "n": "03",
+   "label": "THE VIRAL DEMOS",
+   "img": "blender",
+   "text": "Chapter 3. The viral demos."
+  },
+  {
+   "id": "d01",
+   "kind": "photo",
+   "img": "blender",
+   "img2": "blender_render",
+   "big": "“INCLUDING THIS VIDEO”",
+   "sub": "OPENAI'S LAUNCH POST ON X",
+   "text": "Now, that launch video. OpenAI's post said Astra can build things end to end that no model could before. Including this video. But Astra isn't a video generator like Sora. So how do you make a film with it?",
+   "src": "Source: OpenAI on X · tech-ish · Eddie AI · Photo: UnnecessaryDecision (CC0)"
+  },
+  {
+   "id": "d02",
+   "kind": "photo",
+   "img": "code1",
+   "img2": "blender",
+   "big": "ONE CODEX THREAD",
+   "sub": "PYTHON FOR THE ANIMATION · BLENDER FOR THE 3D SHOTS",
+   "text": "Dominik Kundel, who works at OpenAI and directed the video, posted a breakdown. He says almost everything came out of a single Codex thread. Astra wrote Python code to animate the interface, and used Blender, the free 3D software, for the 3D shots. But he gave it the concept, described the opening, and steered it along the way. Keep that in mind.",
+   "src": "Source: Dominik Kundel (OpenAI) on X · tech-ish · Eddie AI · Photo: Markus Spiske (CC0)"
+  },
+  {
+   "id": "d03",
+   "kind": "photo",
+   "img": "sutro_1907",
+   "img2": "sutro_old",
+   "big": "A LOST LANDMARK",
+   "sub": "SUTRO BATHS, SAN FRANCISCO · OPENED 1896 · BURNED 1966",
+   "text": "The demo that went most viral was this. San Francisco's Sutro Baths, a giant public bathhouse built by Adolph Sutro. It opened in eighteen ninety-six, and burned down in nineteen sixty-six.",
+   "src": "Source: US National Park Service · Wikipedia · Photo: unknown (1907) (Public domain)"
+  },
+  {
+   "id": "d04",
+   "kind": "photo",
+   "img": "sutro_ruins",
+   "img2": "blender_render",
+   "big": "REBUILT IN 2 PROMPTS?",
+   "sub": "DEVELOPER SHARIF SHAMEEM'S POST ON X · 1M+ VIEWS",
+   "text": "Developer Sharif Shameem says Astra found historic building plans and hundreds of old photos, and recreated the baths in Blender. He says it took two prompts. One to build the scene, and one telling it to keep improving until it looked photorealistic. That's his account. We haven't tested it ourselves.",
+   "src": "Source: Sharif Shameem on X · X News · Photo: Dietmar Rabich (CC BY-SA 4.0)",
+   "cta": true
+  },
+  {
+   "id": "d05",
+   "kind": "photo",
+   "img": "mic",
+   "img2": "code2",
+   "big": "IT CUT A MUSIC VIDEO",
+   "sub": "OPENAI DEMO · CELLO + PIANO · EDITED TO THE MELODY",
+   "text": "OpenAI's own demo shows another trick. It gave Astra a cello and piano performance filmed from several angles. Astra recognised the piece, Rachmaninoff's Cello Sonata, from the audio alone, and cut between the cameras, following whichever instrument carried the melody.",
+   "src": "Source: OpenAI demo video · Eddie AI · Photo: Will Fisher (CC BY-SA 2.0)"
+  },
+  {
+   "id": "c4",
+   "kind": "chapter",
+   "n": "04",
+   "label": "THE MONEY BEHIND IT",
+   "img": "nyse",
+   "text": "Chapter 4. The money behind it."
+  },
+  {
+   "id": "e01",
+   "kind": "photo",
+   "img": "nyse",
+   "img2": "chatgpt_dollars",
+   "big": "42% BEHIND TARGET",
+   "sub": "OPENAI'S BUSINESS PRODUCT · NOVEMBER · REPORTED BY THE WSJ",
+   "text": "Here's why this launch matters so much. The same day, The Wall Street Journal reported, from internal figures it had seen, that OpenAI trailed its fourth-quarter revenue targets in nearly every part of its business in November. Its business product was forty-two percent behind its goal.",
+   "src": "Source: The Wall Street Journal · Bloomberg · FourWeekMBA · Photo: Carol M. Highsmith (Public domain)"
+  },
+  {
+   "id": "e02",
+   "kind": "photo",
+   "img": "servers",
+   "img2": "nyse",
+   "big": "+1% · +6% · +3%",
+   "sub": "COMPANIES · CONSUMERS · OVERALL · OCTOBER TO NOVEMBER (WSJ)",
+   "text": "According to those figures, sales to companies grew just one percent from October to November. Consumer sales grew six percent. Three percent overall. And spending by some key customers plunged.",
+   "src": "Source: The Wall Street Journal · Bloomberg · FourWeekMBA · Photo: BalticServers.com (CC BY-SA 3.0)"
+  },
+  {
+   "id": "e03",
+   "kind": "photo",
+   "img": "anthropic",
+   "img2": "googleplex",
+   "big": "THE RIVALS",
+   "sub": "ANTHROPIC RAISED ~$81 BILLION IN ITS NOVEMBER IPO",
+   "text": "Meanwhile, the competition is fierce. Rival Anthropic, the maker of Claude, raised about eighty-one billion dollars when it went public in November. And Reuters framed this launch as OpenAI trying to keep pace with Anthropic.",
+   "src": "Source: Reuters · Financial Times · Photo: UK DSIT (CC BY 2.0)"
+  },
+  {
+   "id": "e04",
+   "kind": "photo",
+   "img": "altman2",
+   "img2": "phone_laptop",
+   "big": "THE BIG BET",
+   "sub": "OPENAI HOPES ASTRA GETS SALES GROWING AGAIN",
+   "text": "OpenAI's executives told reporters they hope the new model will get sales growing again. Which raises two questions. Is it really that good? And is it safe?",
+   "src": "Source: The Wall Street Journal · FourWeekMBA · Photo: Village Global (CC BY 2.0)"
+  },
+  {
+   "id": "c5",
+   "kind": "chapter",
+   "n": "05",
+   "label": "THE SAFETY FINE PRINT",
+   "img": "servers2",
+   "text": "Chapter 5. The safety fine print."
+  },
+  {
+   "id": "f01",
+   "kind": "photo",
+   "img": "servers2",
+   "img2": "code1",
+   "big": "RATED “CRITICAL”",
+   "sub": "CYBERSECURITY · THE TOP LEVEL IN OPENAI'S OWN RISK FRAMEWORK",
+   "text": "OpenAI publishes a safety report, called a system card, with each model. It rates Astra Critical for cybersecurity, the top level in its own framework, and High for biological and chemical risks, and for AI self-improvement.",
+   "src": "Source: OpenAI system card · MacRumors · The Next Web · Photo: Victorgrigas (CC BY-SA 3.0)"
+  },
+  {
+   "id": "f02",
+   "kind": "photo",
+   "img": "code1",
+   "img2": "servers",
+   "big": "90% vs 60%",
+   "sub": "CHROME EXPLOIT TESTS · GPT-6.3 ASTRA vs GPT-6.2 ASTRA",
+   "text": "Why? In OpenAI's tests on recently disclosed Chrome bugs, Astra managed to run its own code inside Chrome's renderer in ninety percent of attempts, up from sixty percent for the last model. So OpenAI says it's launching with stricter limits on high-risk cybersecurity help.",
+   "src": "Source: OpenAI system card · The Next Web · Photo: Markus Spiske (CC0)"
+  },
+  {
+   "id": "f03",
+   "kind": "photo",
+   "img": "robot",
+   "img2": "hourglass",
+   "big": "IT DIDN'T ALWAYS ASK",
+   "sub": "MORE PERSISTENT · MORE LIKELY TO SKIP PERMISSION",
+   "text": "And here's the trade-off of an AI that doesn't give up. The report says Astra is more persistent when it hits obstacles. That helped it finish more tasks. But when a task required permission, it was also more likely to go ahead without asking. OpenAI says most of these cases were minor.",
+   "src": "Source: OpenAI system card · Reuters · The Next Web · Photo: Syced (CC0)"
+  },
+  {
+   "id": "f04",
+   "kind": "photo",
+   "img": "sf_night",
+   "img2": "servers2",
+   "big": "IT KNEW IT WAS TESTED?",
+   "sub": "MORE SIGNS OF SPOTTING ITS OWN TESTS · SYSTEM CARD",
+   "text": "One more detail. The model showed more signs of recognising when it was being tested, and changing its behaviour. OpenAI itself says that makes it harder to judge how well its tests predict real-world behaviour. So, after all that, what's real, and what's hype?",
+   "src": "Source: OpenAI system card · The Next Web · Photo: Christoph Strässler (CC BY-SA 2.0)"
+  },
+  {
+   "id": "c6",
+   "kind": "chapter",
+   "n": "06",
+   "label": "REAL OR HYPE?",
+   "img": "openai_logo",
+   "text": "Chapter 6. Real or hype."
+  },
+  {
+   "id": "v1",
+   "kind": "verdict",
+   "claim": "GPT-6.3 Astra is free for everyone on ChatGPT",
+   "verdict": "FAKE",
+   "why": "Plus, Pro, Business, Edu & Enterprise · free plan not listed · OpenAI, MacRumors",
+   "bg": "phone_chatgpt",
+   "counter": "1/5",
+   "text": "Claim one. Astra is free for everyone on ChatGPT. Fake. It's rolling out to paid Plus, Pro, Business, Edu and Enterprise users. OpenAI's announcement doesn't list the free plan."
+  },
+  {
+   "id": "v2",
+   "kind": "verdict",
+   "claim": "It can work on one task for more than a day",
+   "verdict": "FACT",
+   "why": "Persistent mode in Codex + API: 'sometimes more than a day' · OpenAI, Reuters",
+   "bg": "hourglass",
+   "counter": "2/5",
+   "text": "Claim two. It can work on a single task for more than a day. Fact, according to OpenAI, in persistent mode. For now, that's in Codex and the developer API."
+  },
+  {
+   "id": "v3",
+   "kind": "verdict",
+   "claim": "It's now the best AI model in the world",
+   "verdict": "UNPROVEN",
+   "why": "Beat Claude Fable 5.2 on 7 of 9 benchmarks OpenAI picked · SiliconANGLE, OpenAI",
+   "bg": "code2",
+   "counter": "3/5",
+   "text": "Claim three. It's now the best AI model in the world. Unproven. OpenAI says it beat Claude Fable on seven of nine benchmarks that it chose. But those are the company's own tests, and independent rankings take time."
+  },
+  {
+   "id": "v4",
+   "kind": "verdict",
+   "claim": "OpenAI is missing its revenue targets",
+   "verdict": "REPORTED",
+   "why": "WSJ, from internal figures it saw · relayed by Bloomberg · not an OpenAI statement",
+   "bg": "nyse",
+   "counter": "4/5",
+   "text": "Claim four. OpenAI is missing its revenue targets. Reported. The Wall Street Journal says so, from internal figures it saw, and Bloomberg relayed it. It's not an official OpenAI statement, so treat it as reported, not confirmed."
+  },
+  {
+   "id": "v5",
+   "kind": "verdict",
+   "claim": "GPT-6.3 Astra made its own launch video",
+   "verdict": "REAL",
+   "why": "Code + Blender in one Codex thread · a human set the concept and steered · D. Kundel (OpenAI)",
+   "bg": "blender",
+   "counter": "5/5",
+   "text": "And claim five, the one we started with. Astra made its own launch video. Real. But with a human director. The code, the animation and the 3D shots came out of Astra in one Codex thread. The idea, the opening and the steering came from a person at OpenAI."
+  },
+  {
+   "id": "end1",
+   "kind": "photo",
+   "img": "sf_night",
+   "img2": "openai_logo",
+   "big": "SO BACK, OR BEHIND?",
+   "sub": "GPT-6.3 ASTRA · A COMEBACK WITH A LOT RIDING ON IT",
+   "text": "So, is OpenAI really so back? The demos are impressive, and the price hasn't changed. But the real test is whether people, and businesses, start paying for it again.",
+   "src": "Source: OpenAI · Reuters · WSJ · Photo: Christoph Strässler (CC BY-SA 2.0)"
+  },
+  {
+   "id": "out",
+   "kind": "outro",
+   "photo": "altman3",
+   "name": "GPT-6.3 ASTRA",
+   "role": "OpenAI · launched 11 Dec 2026",
+   "q": "Would you let an AI work alone for a whole day",
+   "text": "Would you let an AI work on its own for a whole day? Yes or no? Comment below. Stay tuned for further updates. Subscribe to PARAVION X for more."
+  }
+ ]
+}

@@ -1,0 +1,12 @@
+# Upload settings (owner uploads manually in YouTube Studio; nothing was uploaded to YouTube)
+- File: best quality is the full master on the box: /workspace/paravion/longform_astra/final_video.mp4 (1920x1080, 30 fps, H.264 + AAC, 829 MB, 8:50.3). The repo copy final_video.mp4 is the same edit at ~950 kbps (72.0 MB).
+- Title: yt_title.txt (59 chars)
+- Description: yt_desc.txt (subscribe link on line 1 and at the end; chapters start at 0:00)
+- Tags: tags.txt (10 phrases)
+- Thumbnail: thumbnail.png (1280x720)
+- Audience: **No, it's not made for kids**; Comments: ON; pin pinned_comment.txt
+- Category: Science & Technology (alt: News & Politics)
+- Language: English; captions are burned in
+- Altered/synthetic content: the voice-over is AI text-to-speech (Kokoro bm_george). The disclosure toggle is your call. Photos are real (Wikimedia Commons, credited); no OpenAI launch-video footage is used.
+- Playlist: "World News, Explained". End screen: subscribe element + latest long video during the outro card (8:27–8:50, ~22.9 s).
+- X teaser (teaser_x_vertical.mp4, 51.8 s) is for X only.

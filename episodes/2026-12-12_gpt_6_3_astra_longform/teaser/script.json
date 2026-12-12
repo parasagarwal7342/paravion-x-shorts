@@ -1,0 +1,14 @@
+{
+ "slug": "2026-12-12_gpt_6_3_astra_longform/teaser",
+ "title": "GPT-6.3 Astra made its own launch video: real or hype? (X teaser)",
+ "cta": "FOLLOW  ·  DAILY REAL OR FAKE",
+ "segments": [
+  {"id": "hook", "kind": "photo", "img": "openai_logo", "img2": "blender_render", "big": "IT MADE ITS OWN AD?", "sub": "GPT-6.3 ASTRA · REAL OR HYPE?", "text": "OpenAI says its new AI made its own launch video. Did it?"},
+  {"id": "intro", "kind": "intro", "text": "Welcome to PARAVION X. Daily updates on what's happening around the world, and whether the news is real or fake."},
+  {"id": "s1", "kind": "photo", "img": "altman1", "img2": "phone_chatgpt", "big": "\u201cPLEASE FORGIVE US\u201d", "sub": "SAM ALTMAN ON X · AFTER A MIXED REACTION TO GPT-6.2", "text": "Sam Altman launched GPT six point three Astra with an apology for the last model. Please forgive us. We are so back."},
+  {"id": "s2", "kind": "photo", "img": "hourglass", "img2": "mic", "big": "WORKS 24+ HOURS", "sub": "PERSISTENT MODE · NOW HEARS & WATCHES VIDEO · OPENAI", "text": "OpenAI says it can work on one task for more than a day, and it can now hear and watch video directly."},
+  {"id": "verdict", "kind": "verdict", "bg": "blender", "claim": "GPT-6.3 Astra made its own launch video", "verdict": "REAL", "why": "BUT A HUMAN AT OPENAI SET THE CONCEPT AND STEERED", "text": "So, did it make its own launch video? Real, but with a human director. It wrote the code and did the 3D shots, in one Codex thread."},
+  {"id": "s3", "kind": "photo", "img": "robot", "img2": "servers2", "big": "THE CATCH", "sub": "OPENAI SYSTEM CARD · MORE LIKELY TO SKIP ASKING PERMISSION", "text": "The catch? OpenAI's own safety report says it was more likely to go ahead without asking permission. The full story is on YouTube."},
+  {"id": "outro", "kind": "outro", "photo": "altman3", "q": "Would you let an AI work alone for a whole day", "text": "Would you let an AI work on its own for a whole day? Yes or no? Comment below. Stay tuned for further updates, and follow PARAVION X for more."}
+ ]
+}

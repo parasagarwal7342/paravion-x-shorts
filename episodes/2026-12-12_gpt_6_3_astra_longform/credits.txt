@@ -1,0 +1,28 @@
+Photo credits (Wikimedia Commons; used under the licence shown):
+• Sam Altman TechCrunch SF 2019 Day 2 Oct 3 (cropped).jpg by TechCrunch (CC BY 2.0): https://commons.wikimedia.org/wiki/File:Sam_Altman_TechCrunch_SF_2019_Day_2_Oct_3_(cropped).jpg
+• Sam Altman November 2022.jpg by Village Global (CC BY 2.0): https://commons.wikimedia.org/wiki/File:Sam_Altman_November_2022.jpg
+• Sam Altman speaking at TED (cropped).jpg by Steve Jurvetson (CC BY 2.0): https://commons.wikimedia.org/wiki/File:Sam_Altman_speaking_at_TED_(cropped).jpg
+• Secretary of State Peter Kyle visits Anthropic in San Francisco. (54098999333).jpg by Department for Science, Innovation and Technology (CC BY 2.0): https://commons.wikimedia.org/wiki/File:Secretary_of_State_Peter_Kyle_visits_Anthropic_in_San_Francisco._(54098999333).jpg
+• Blender 4.3.2 screenshot.png by UnnecessaryDecision (CC0): https://commons.wikimedia.org/wiki/File:Blender_4.3.2_screenshot.png
+• Labyrinth-Würfel in Blender-Cycles.png by Cuculuc (CC BY 4.0): https://commons.wikimedia.org/wiki/File:Labyrinth-W%C3%BCrfel_in_Blender-Cycles.png
+• Smartphone with ChatGPT on the US dollar banknotes background (52917311070).jpg by Jernej Furman from Slovenia (CC BY 2.0): https://commons.wikimedia.org/wiki/File:Smartphone_with_ChatGPT_on_the_US_dollar_banknotes_background_(52917311070).jpg
+• Code on computer monitor (Unsplash).jpg by Markus Spiske markusspiske (CC0): https://commons.wikimedia.org/wiki/File:Code_on_computer_monitor_(Unsplash).jpg
+• Colorful code (Unsplash).jpg by Markus Spiske markusspiske (CC0): https://commons.wikimedia.org/wiki/File:Colorful_code_(Unsplash).jpg
+• Googleplex with Pride colors 2015.gk.jpg by Grendelkhan (CC BY-SA 3.0): https://commons.wikimedia.org/wiki/File:Googleplex_with_Pride_colors_2015.gk.jpg
+• Hourglasses.jpg by Aaaatu (CC BY-SA 4.0): https://commons.wikimedia.org/wiki/File:Hourglasses.jpg
+• Neumann U87 Condenser Microphone - Studio A, In Your Ear Studios.jpg by Will Fisher from Richmond, VA, United States (CC BY-SA 2.0): https://commons.wikimedia.org/wiki/File:Neumann_U87_Condenser_Microphone_-_Studio_A,_In_Your_Ear_Studios.jpg
+• New York Stock Exchange trading floor on Wall Street, New York, New York LCCN2011634218.tif by Carol M. Highsmith (Public domain): https://commons.wikimedia.org/wiki/File:New_York_Stock_Exchange_trading_floor_on_Wall_Street,_New_York,_New_York_LCCN2011634218.tif
+• OpenAI logo with magnifying glass (52916339167).jpg by Jernej Furman from Slovenia (CC BY 2.0): https://commons.wikimedia.org/wiki/File:OpenAI_logo_with_magnifying_glass_(52916339167).jpg
+• Hand holding smartphone with ChatGPT (52917076309).jpg by Jernej Furman from Slovenia (CC BY 2.0): https://commons.wikimedia.org/wiki/File:Hand_holding_smartphone_with_ChatGPT_(52917076309).jpg
+• Smartphone with ChatGPT app and laptop (52917381683).jpg by Jernej Furman from Slovenia (CC BY 2.0): https://commons.wikimedia.org/wiki/File:Smartphone_with_ChatGPT_app_and_laptop_(52917381683).jpg
+• Pioneer Building, San Francisco (2019) -1.jpg by HaeB (CC BY-SA 4.0): https://commons.wikimedia.org/wiki/File:Pioneer_Building,_San_Francisco_(2019)_-1.jpg
+• Humanoid robot at Science Square Tsukuba.jpg by Syced (CC0): https://commons.wikimedia.org/wiki/File:Humanoid_robot_at_Science_Square_Tsukuba.jpg
+• BalticServers data center.jpg by BalticServers.com (CC BY-SA 3.0): https://commons.wikimedia.org/wiki/File:BalticServers_data_center.jpg
+• Wikimedia Foundation Servers-8055 13.jpg by Victorgrigas (CC BY-SA 3.0): https://commons.wikimedia.org/wiki/File:Wikimedia_Foundation_Servers-8055_13.jpg
+• San Francisco at night - 2018.jpg by Christoph Strässler (CC BY-SA 2.0): https://commons.wikimedia.org/wiki/File:San_Francisco_at_night_-_2018.jpg
+• Sutro Baths and Cliff House, 1907.jpg by unknown author (Public domain): https://commons.wikimedia.org/wiki/File:Sutro_Baths_and_Cliff_House,_1907.jpg
+• Sutro Baths Interior, looking northeast, May 1, 1896.png by unknown author (Public domain): https://commons.wikimedia.org/wiki/File:Sutro_Baths_Interior,_looking_northeast,_May_1,_1896.png
+• San Francisco (CA, USA), Sutro Baths -- 2022 -- 3045.jpg by Dietmar Rabich (CC BY-SA 4.0): https://commons.wikimedia.org/wiki/File:San_Francisco_(CA,_USA),_Sutro_Baths_--_2022_--_3045.jpg
+All photos are illustrative archive photos; no OpenAI footage is used.
+Graphics, music and sound effects made by PARAVION X. Narration: Kokoro (free open-source TTS, voice bm_george); ElevenLabs not used.
+Independent news explainer, not affiliated with OpenAI, Anthropic or Google.
