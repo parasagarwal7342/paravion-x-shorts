@@ -1,0 +1,29 @@
+Image credits (used under the licence shown):
+• DSS-63.jpg by Thomas Ormston (CC BY 2.0): https://commons.wikimedia.org/wiki/File:DSS-63.jpg
+• The Blue Marble, AS17-148-22727.jpg by Harrison Schmitt / Apollo 17 (Public domain): https://commons.wikimedia.org/wiki/File:The_Blue_Marble,_AS17-148-22727.jpg
+• 70 m Antenna in Goldstone.tif by NASA/JPL (Public domain): https://commons.wikimedia.org/wiki/File:70_m_Antenna_in_Goldstone.tif
+• Jupiter's Great Red Spot mosaic from Voyager 1 (cropped).jpg by NASA / JPL / Björn Jónsson (Public domain): https://commons.wikimedia.org/wiki/File:Jupiter%27s_Great_Red_Spot_mosaic_from_Voyager_1_(cropped).jpg
+• 72408main ACD97-0036-1.jpg by NASA (Public domain): https://commons.wikimedia.org/wiki/File:72408main_ACD97-0036-1.jpg
+• Mars Helicopter Team in Mission Control (PIA24585).jpg by NASA/JPL-Caltech (Public domain): https://commons.wikimedia.org/wiki/File:Mars_Helicopter_Team_in_Mission_Control_(PIA24585).jpg
+• Jupiter from Voyager 1.jpg by NASA, Caltech/JPL (Public domain): https://commons.wikimedia.org/wiki/File:Jupiter_from_Voyager_1.jpg
+• Voyager 1 Launch.jpg by NASA on The Commons (Public domain): https://commons.wikimedia.org/wiki/File:Voyager_1_Launch.jpg
+• Madrid-70-02 antena.jpg by nasa (Public domain): https://commons.wikimedia.org/wiki/File:Madrid-70-02_antena.jpg
+• Milky Way Front and Center (iotw2334a).jpg by CTIO/NOIRLab/NSF/AURA/T. Slovinský (CC BY 4.0): https://commons.wikimedia.org/wiki/File:Milky_Way_Front_and_Center_(iotw2334a).jpg
+• Neptune Full (original).jpg by NASA/JPL (Public domain): https://commons.wikimedia.org/wiki/File:Neptune_Full_(original).jpg
+• Control Data 160-A.jpg by Jitze Couperus (CC BY 2.0): https://commons.wikimedia.org/wiki/File:Control_Data_160-A.jpg
+• Pale Blue Dot from Voyager 1 - PIA23645.png by NASA/JPL-Caltech (Public domain): https://commons.wikimedia.org/wiki/File:Pale_Blue_Dot_from_Voyager_1_-_PIA23645.png
+• The Sounds of Earth Record Cover - GPN-2000-001978.jpg by NASA/JPL (Public domain): https://commons.wikimedia.org/wiki/File:The_Sounds_of_Earth_Record_Cover_-_GPN-2000-001978.jpg
+• Voyager-golden-record-gold-plating-8-23-77 30217603524 o.jpg by NASA/JPL (Public domain): https://commons.wikimedia.org/wiki/File:Voyager-golden-record-gold-plating-8-23-77_30217603524_o.jpg
+• Voyager Program - RTG diagram 1.png by NASA/JPL (Public domain): https://commons.wikimedia.org/wiki/File:Voyager_Program_-_RTG_diagram_1.png
+• Crescent Saturn as seen from Voyager 1.jpg by NASA (Public domain): https://commons.wikimedia.org/wiki/File:Crescent_Saturn_as_seen_from_Voyager_1.jpg
+• JPL's Space Flight Operations Facility - GPN-2003-00064.jpg by NASA (Public domain): https://commons.wikimedia.org/wiki/File:JPL%27s_Space_Flight_Operations_Facility_-_GPN-2003-00064.jpg
+• Magnetic tape library at USDA.jpg by U.S. Department of Agriculture (Public domain): https://commons.wikimedia.org/wiki/File:Magnetic_tape_library_at_USDA.jpg
+• Titan 3E with Voyager 1.jpg by NASA (Public domain): https://commons.wikimedia.org/wiki/File:Titan_3E_with_Voyager_1.jpg
+• An artist’s concept of the Voyager spacecraft.jpg by NASA/JPL-Caltech (Public domain): https://commons.wikimedia.org/wiki/File:An_artist%E2%80%99s_concept_of_the_Voyager_spacecraft.jpg
+• Voyager spacecraft (cropped).jpg by NASA/JPL (Public domain): https://commons.wikimedia.org/wiki/File:Voyager_spacecraft_(cropped).jpg
+• Voyager in space (PIA17049).jpg by NASA/JPL-Caltech (Public domain): https://commons.wikimedia.org/wiki/File:Voyager_in_space_(PIA17049).jpg
+• NASA’s Voyager Probe Speeds Through Space (Artist’s Concept) (PIA26353).jpg by NASA/JPL-Caltech (Public domain): https://commons.wikimedia.org/wiki/File:NASA%E2%80%99s_Voyager_Probe_Speeds_Through_Space_(Artist%E2%80%99s_Concept)_(PIA26353).jpg
+• Voyager Spacecraft During Vibration Testing - GPN-2003-000008.jpg by NASA (Public domain): https://commons.wikimedia.org/wiki/File:Voyager_Spacecraft_During_Vibration_Testing_-_GPN-2003-000008.jpg
+Spacecraft images are NASA/JPL artist's concepts; other photos are archive/illustrative.
+Graphics, music and sound effects made by PARAVION X. Narration: Kokoro (free open-source TTS, voice bm_george); ElevenLabs not used.
+Independent news explainer, not affiliated with NASA or JPL.

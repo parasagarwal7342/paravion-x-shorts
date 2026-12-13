@@ -1,0 +1,37 @@
+hook: Humanity's farthest computer went silent. How do you fix it?
+i01: Welcome to Paravion X, daily updates on what's happening around the world and whether the news is real or fake.
+h02: On December 8th, after 24 days of silence, NASA Voyager 1 started sending data home again. The internet joked that NASA had turned it off and on again. That's not totally wrong, but the real fix came from somewhere nobody expected. In this video, what went wrong, why talking to Voyager now takes two days, the 49 year fight to keep it alive, and the clue that saved it.
+c1: Chapter 1 The Silence
+a01: On November 14th, the Voyager team spotted a problem. The spacecraft was still sending a radio signal called a carrier signal, but the science and engineering data that signal normally carries had vanished, just an empty tone.
+a02: The tone told engineers Voyager 1 was still alive and still transmitting, but without data they were flying blind. No health reports from the spacecraft at all.
+a03: and it wasn't the first scare. Weeks earlier, on October 18th and 19th, Voyager 1 went completely silent for 48 hours. Then it came back on its own after its computers switched to backup thrusters. NASA still hasn't said why.
+a04: So when the data stopped in November, posts claiming Voyager 1 was dead spread fast, we fact checked that at the time, fake, the signal never stopped, but the strangest part of this story isn't the silence, it's the distance.
+c2: Chapter 2 One Light Day Away
+b01: Four days into the outage, Voyager 1 made history. On November 18th, it became the first human-made object to reach one light day from Earth. That's about 16.1 billion miles or 25.9 billion kilometers.
+n01: If you're enjoying this, subscribe to ParaV on X, it's free.
+b02: Here's how far that is. A ray of sunlight passing Earth takes about 1.3 seconds to reach the moon, about four hours to reach Neptune, and another 20 hours to reach Voyager 1.
+q01: Radio waves travel at the speed of light, so every command takes a full day to arrive and the reply takes another day to come back. As Voyager's project manager, Susan Dodd, put it, if you want to say hello to Voyager, you send your message, then you go home and you wait two days.
+b03: and it's still moving away at about 38,000 miles an hour. So every troubleshooting step was a two-day round trip. To see why NASA keeps going anyway, we need to go back almost 50 years.
+c3: Chapter 3 A 49-Year-Old Survivor
+c01: Voyager 1 and its twin, Voyager 2, launched in 1977 to take advantage of a rare alignment of the outer planets.
+c02: Voyager 1 swept past Jupiter in March 1979 and Saturn in November 1980, sending back images like these.
+c03: In 1990, it looked back and took the famous pale blue dot photo, Earth, a tiny speck in a sunbeam from about 6 billion kilometers from the sun.
+c04: In 2012, it became the first spacecraft to enter interstellar space outside the Sun's bubble of particles and magnetic fields called the heliosphere. Voyager 2 followed in 2018. They are the only spacecraft ever to study that region directly.
+c05: and each one carries a message, the golden record, with sounds and images of Earth for anyone who might find it one day. But keeping that message talking has become a fight.
+c4: Chapter 4 The Fight To Stay Alive
+d01: Voyager runs on plutonium. Its generators turn heat from decaying plutonium into electricity. But as the plutonium runs down, each probe loses about 4 watts of power every year.
+d02: So the team keeps switching things off. Each probe launched with 10 science instruments. Voyager 1 is down to two. One listens to plasma waves and one measures magnetic fields. The latest shutoff came in April.
+d03: Then in September, engineers pulled off a risky move nicknamed the Big Bang. They switched off three devices that helped keep the spacecraft warm and swapped in three lower power ones all at the same time. NASA says without it, another instrument could have been turned off as early as summer 2027.
+d04: and they've saved it before. In late 2023, a failed memory chip turned Voyager 1 messages into gibberish. Engineers moved the code around the damaged memory, and by June 2024, science data was back. In 2025, they even revived thrusters that had been considered unusable since 2004. So this time, what was the fix?
+c5: Chapter 5 The Clue from 1981
+e01: With the data gone, the team went old school. Twice before, Voyager 1 had lost its data but kept its carrier signal in 2023 and in 1981. Each time, the cause was different, so engineers dug into the documentation from both.
+e02: The answer was in the 1981 records. They described how a list of settings called state vectors had once become misconfigured and cut off Voyager's communications. 45 years later, the same kind of fault was back.
+e03: Those settings live in the flight data subsystem, the onboard computer that packages Voyager's data for the trip to Earth. The team reset that computer and set the state vectors properly. So yes, in a way, they turned it off and on again. And on December 8th, the engineering data came home.
+e04: But it's not fully back yet. NASA is keeping Voyager 1 in a mode with no science data while it checks the spacecraft's health. Next, it will ask for a full readout of the computer's memory to find out what scrambled those settings in the first place.
+c6: Chapter 6 Real or Fake
+v1: Claim 1, Voyager 1 died in November. Fake. Its carrier signal kept coming the whole time.
+v2: Claimed to, NASA fixed it by turning it off and on again. Partly, they did reset the computer, but they also had to fix its settings with help from 1981.
+v3: Claim 3, a message to Voyager 1 takes a whole day to arrive. Fact, and the answer takes another day.
+v4: Claim 4, Voyager 1 will keep talking to us for decades. Unlikely, JPL told Reuters recent power savings could keep both voyagers in contact for three to four more years.
+end1: But even when the power runs out, the journey won't end. In about 40,000 years, Voyager 1 will pass a star called Gliese 445 still carrying that golden record, a message from Earth that keeps travelling long after we stop hearing back.
+out: Will Voyager 1 still be talking to us in 2030? Yes or no? Comment below. Stay tuned for further updates. Subscribe to ParaV on X for more.

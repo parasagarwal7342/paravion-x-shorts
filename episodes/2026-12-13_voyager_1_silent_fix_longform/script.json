@@ -1,0 +1,348 @@
+{
+ "segments": [
+  {
+   "id": "hook",
+   "kind": "photo",
+   "img": "v_speeds",
+   "big": "16 BILLION MILES AWAY",
+   "sub": "IT WENT SILENT · HOW DO YOU FIX IT?",
+   "text": "Humanity's farthest computer went silent. How do you fix it?",
+   "src": "Image: NASA/JPL-Caltech (public domain)",
+   "hook": true
+  },
+  {
+   "id": "i01",
+   "kind": "intro",
+   "text": "Welcome to PARAVION X: daily updates on what's happening around the world, and whether the news is real or fake."
+  },
+  {
+   "id": "h02",
+   "kind": "photo",
+   "img": "v_space",
+   "img2": "earth",
+   "big": "24 DAYS OF SILENCE",
+   "sub": "VOYAGER 1 · DATA BACK ON 8 DECEMBER 2026",
+   "text": "On December eighth, after twenty-four days of silence, NASA's Voyager 1 started sending data home again. The internet joked that NASA had turned it off and on again. That's not totally wrong. But the real fix came from somewhere nobody expected. In this video: what went wrong, why talking to Voyager now takes two days, the forty-nine-year fight to keep it alive, and the clue that saved it.",
+   "src": "Source: NASA · Ars Technica · Image: NASA/JPL-Caltech (public domain)"
+  },
+  {
+   "id": "c1",
+   "kind": "chapter",
+   "n": "01",
+   "label": "THE SILENCE",
+   "img": "v_concept",
+   "text": "Chapter 1. The silence."
+  },
+  {
+   "id": "a01",
+   "kind": "photo",
+   "img": "dss63",
+   "img2": "madrid70",
+   "big": "AN EMPTY TONE",
+   "sub": "FROM 14 NOVEMBER · CARRIER SIGNAL ONLY · NO DATA",
+   "text": "On November fourteenth, the Voyager team spotted a problem. The spacecraft was still sending a radio signal, called a carrier signal. But the science and engineering data that signal normally carries had vanished. Just an empty tone.",
+   "src": "Source: NASA · Ars Technica · Image: Thomas Ormston (CC BY 2.0)"
+  },
+  {
+   "id": "a02",
+   "kind": "photo",
+   "img": "goldstone",
+   "img2": "v_model",
+   "big": "FLYING BLIND",
+   "sub": "ALIVE AND TRANSMITTING · BUT NO HEALTH REPORTS",
+   "text": "That tone told engineers Voyager 1 was still alive and still transmitting. But without data, they were flying blind. No health reports from the spacecraft at all.",
+   "src": "Source: NASA · Spaceflight Now · Image: NASA/JPL (public domain)"
+  },
+  {
+   "id": "a03",
+   "kind": "photo",
+   "img": "sfof",
+   "img2": "jpl_control",
+   "big": "SILENT FOR 48 HOURS",
+   "sub": "18–19 OCTOBER · BACK ON ITS OWN ON 20 OCTOBER",
+   "text": "And it wasn't the first scare. Weeks earlier, on October eighteenth and nineteenth, Voyager 1 went completely silent for forty-eight hours. Then it came back on its own, after its computers switched to backup thrusters. NASA still hasn't said why.",
+   "src": "Source: NASA · Cult of Mac · Image: NASA (public domain)"
+  },
+  {
+   "id": "a04",
+   "kind": "photo",
+   "img": "v_concept",
+   "big": "“VOYAGER IS DEAD”?",
+   "sub": "VIRAL CLAIM · NOVEMBER 2026 · WE RATED IT FAKE",
+   "text": "So when the data stopped in November, posts claiming Voyager 1 was dead spread fast. We fact-checked that at the time. Fake. The signal never stopped. But the strangest part of this story isn't the silence. It's the distance.",
+   "src": "Source: NASA · PARAVION X, 29 Nov · Image: NASA/JPL-Caltech (public domain)"
+  },
+  {
+   "id": "c2",
+   "kind": "chapter",
+   "n": "02",
+   "label": "ONE LIGHT-DAY AWAY",
+   "img": "milkyway",
+   "text": "Chapter 2. One light-day away."
+  },
+  {
+   "id": "b01",
+   "kind": "photo",
+   "img": "v_speeds",
+   "img2": "earth",
+   "big": "ONE LIGHT-DAY",
+   "sub": "18 NOVEMBER 2026 · 16.1 BILLION MILES · 25.9 BILLION KM",
+   "text": "Four days into the outage, Voyager 1 made history. On November eighteenth, it became the first human-made object to reach one light-day from Earth. That's about sixteen point one billion miles, or twenty-five point nine billion kilometres.",
+   "src": "Source: NASA JPL · Reuters · Image: NASA/JPL-Caltech (public domain)"
+  },
+  {
+   "id": "n01",
+   "kind": "intro",
+   "nudge": true,
+   "text": "If you're enjoying this, subscribe to PARAVION X, it's free."
+  },
+  {
+   "id": "b02",
+   "kind": "photo",
+   "img": "earth",
+   "img2": "neptune",
+   "big": "1.3 SEC · 4 HRS · +20 HRS",
+   "sub": "SUNLIGHT: EARTH TO MOON · TO NEPTUNE · TO VOYAGER 1",
+   "text": "Here's how far that is. A ray of sunlight passing Earth takes about one point three seconds to reach the Moon. About four hours to reach Neptune. And another twenty hours to reach Voyager 1.",
+   "src": "Source: NASA JPL · PBS / AP · Image: NASA/Apollo 17 (public domain)"
+  },
+  {
+   "id": "q01",
+   "kind": "quote",
+   "bg": "madrid70",
+   "quote": "You send your message and then you go home and you wait two days.",
+   "who": "SUZANNE DODD · VOYAGER PROJECT MANAGER, NASA JPL",
+   "text": "Radio waves travel at the speed of light. So every command takes a full day to arrive, and the reply takes another day to come back. As Voyager's project manager, Suzanne Dodd, put it: if you want to say hello to Voyager, you send your message, then you go home, and you wait two days."
+  },
+  {
+   "id": "b03",
+   "kind": "photo",
+   "img": "launch1",
+   "img2": "v_concept",
+   "big": "38,000 MPH",
+   "sub": "ABOUT 61,000 KM/H · STILL MOVING AWAY",
+   "text": "And it's still moving away, at about thirty-eight thousand miles an hour. So every troubleshooting step was a two-day round trip. To see why NASA keeps going anyway, we need to go back almost fifty years.",
+   "src": "Source: NASA · Reuters · Image: NASA (public domain)"
+  },
+  {
+   "id": "c3",
+   "kind": "chapter",
+   "n": "03",
+   "label": "A 49-YEAR-OLD SURVIVOR",
+   "img": "titan3e",
+   "text": "Chapter 3. A forty-nine-year-old survivor."
+  },
+  {
+   "id": "c01",
+   "kind": "photo",
+   "img": "titan3e",
+   "img2": "vib_test",
+   "big": "LAUNCHED IN 1977",
+   "sub": "VOYAGER 1 + TWIN VOYAGER 2 · A RARE PLANETARY ALIGNMENT",
+   "text": "Voyager 1 and its twin, Voyager 2, launched in nineteen seventy-seven, to take advantage of a rare alignment of the outer planets.",
+   "src": "Source: NASA JPL · Spaceflight Now · Image: NASA (public domain)"
+  },
+  {
+   "id": "c02",
+   "kind": "photo",
+   "img": "jupiter",
+   "img2": "saturn",
+   "big": "JUPITER · SATURN",
+   "sub": "MARCH 1979 · NOVEMBER 1980",
+   "text": "Voyager 1 swept past Jupiter in March nineteen seventy-nine, and Saturn in November nineteen eighty, sending back images like these.",
+   "src": "Source: Spaceflight Now · PBS / AP · Image: NASA/JPL (public domain)"
+  },
+  {
+   "id": "c03",
+   "kind": "photo",
+   "img": "pale_blue_dot",
+   "big": "THAT SPECK IS US",
+   "sub": "PALE BLUE DOT · 14 FEBRUARY 1990 · ~6 BILLION KM FROM THE SUN",
+   "text": "In nineteen ninety, it looked back and took the famous Pale Blue Dot photo. Earth, a tiny speck in a sunbeam, from about six billion kilometres from the Sun.",
+   "src": "Source: NASA · National Geographic · Image: NASA/JPL-Caltech (public domain)"
+  },
+  {
+   "id": "c04",
+   "kind": "photo",
+   "img": "helio",
+   "img2": "milkyway",
+   "big": "FIRST INTO INTERSTELLAR SPACE",
+   "sub": "VOYAGER 1 IN 2012 · VOYAGER 2 IN 2018",
+   "text": "In twenty twelve, it became the first spacecraft to enter interstellar space, outside the Sun's bubble of particles and magnetic fields, called the heliosphere. Voyager 2 followed in twenty eighteen. They're the only spacecraft ever to study that region directly.",
+   "src": "Source: NASA · Reuters · Image: NASA (public domain)"
+  },
+  {
+   "id": "c05",
+   "kind": "photo",
+   "img": "record",
+   "img2": "record_plating",
+   "big": "A MESSAGE ON BOARD",
+   "sub": "THE GOLDEN RECORD · SOUNDS + IMAGES OF EARTH",
+   "text": "And each one carries a message: the Golden Record, with sounds and images of Earth, for anyone who might find it one day. But keeping that message talking has become a fight.",
+   "src": "Source: NASA JPL · National Geographic · Image: NASA/JPL (public domain)"
+  },
+  {
+   "id": "c4",
+   "kind": "chapter",
+   "n": "04",
+   "label": "THE FIGHT TO STAY ALIVE",
+   "img": "v_model",
+   "text": "Chapter 4. The fight to stay alive."
+  },
+  {
+   "id": "d01",
+   "kind": "photo",
+   "img": "v_model",
+   "img2": "rtg",
+   "big": "−4 WATTS A YEAR",
+   "sub": "PLUTONIUM POWER · SHRINKING EVERY YEAR",
+   "text": "Voyager runs on plutonium. Its generators turn heat from decaying plutonium into electricity. But as the plutonium runs down, each probe loses about four watts of power every year.",
+   "src": "Source: NASA · NASA JPL · Image: NASA/JPL (public domain)"
+  },
+  {
+   "id": "d02",
+   "kind": "photo",
+   "img": "vib_test",
+   "img2": "sfof",
+   "big": "FROM 10 INSTRUMENTS TO 2",
+   "sub": "VOYAGER 1 NOW: PLASMA WAVES + MAGNETIC FIELDS",
+   "text": "So the team keeps switching things off. Each probe launched with ten science instruments. Voyager 1 is down to two. One listens to plasma waves, and one measures magnetic fields. The latest shut-off came in April.",
+   "src": "Source: NASA · Spaceflight Now · Image: NASA (public domain)"
+  },
+  {
+   "id": "d03",
+   "kind": "photo",
+   "img": "oldcomputer",
+   "img2": "v_space",
+   "big": "THE “BIG BANG”",
+   "sub": "SEPTEMBER 2026 · 3 DEVICES SWAPPED AT ONCE",
+   "text": "Then, in September, engineers pulled off a risky move nicknamed the Big Bang. They switched off three devices that help keep the spacecraft warm, and swapped in three lower-power ones, all at the same time. NASA says without it, another instrument could have been turned off as early as summer twenty twenty-seven.",
+   "src": "Source: NASA · ShiftDelete.Net · Image: Jitze Couperus (CC BY 2.0)",
+   "cta": true
+  },
+  {
+   "id": "d04",
+   "kind": "photo",
+   "img": "v_space",
+   "img2": "grs",
+   "big": "THEY'VE DONE IT BEFORE",
+   "sub": "2023–24: MEMORY CHIP FAILED · 2025: THRUSTERS REVIVED",
+   "text": "And they've saved it before. In late twenty twenty-three, a failed memory chip turned Voyager 1's messages into gibberish. Engineers moved the code around the damaged memory, and by June twenty twenty-four, science data was back. In twenty twenty-five, they even revived thrusters that had been considered unusable since two thousand four. So, this time, what was the fix?",
+   "src": "Source: NASA · CNN · Image: NASA/JPL-Caltech (public domain)"
+  },
+  {
+   "id": "c5",
+   "kind": "chapter",
+   "n": "05",
+   "label": "THE CLUE FROM 1981",
+   "img": "tapes",
+   "text": "Chapter 5. The clue from nineteen eighty-one."
+  },
+  {
+   "id": "e01",
+   "kind": "photo",
+   "img": "jpl_control",
+   "img2": "tapes",
+   "big": "CHECK THE OLD FILES",
+   "sub": "TWO EARLIER CASES · 1981 AND 2023 · DIFFERENT CAUSES",
+   "text": "With the data gone, the team went old school. Twice before, Voyager 1 had lost its data but kept its carrier signal: in twenty twenty-three, and in nineteen eighty-one. Each time, the cause was different. So engineers dug into the documentation from both.",
+   "src": "Source: NASA · Ars Technica · Image: NASA/JPL-Caltech (public domain)"
+  },
+  {
+   "id": "e02",
+   "kind": "photo",
+   "img": "tapes",
+   "img2": "oldcomputer",
+   "big": "THE ANSWER WAS IN 1981",
+   "sub": "RECORDS: MISCONFIGURED “STATE VECTORS”",
+   "text": "The answer was in the nineteen eighty-one records. They described how a list of settings, called state vectors, had once become misconfigured, and cut off Voyager's communications. Forty-five years later, the same kind of fault was back.",
+   "src": "Source: NASA · New Space Economy · Image: USDA (public domain)"
+  },
+  {
+   "id": "e03",
+   "kind": "photo",
+   "img": "goldstone",
+   "img2": "dss63",
+   "big": "RESET + REPAIR",
+   "sub": "FLIGHT DATA SUBSYSTEM RESET · STATE VECTORS SET PROPERLY",
+   "text": "Those settings live in the flight data subsystem, the onboard computer that packages Voyager's data for the trip to Earth. The team reset that computer, and set the state vectors properly. So yes, in a way, they turned it off and on again. And on December eighth, the engineering data came home.",
+   "src": "Source: NASA · Ars Technica · Image: NASA/JPL (public domain)"
+  },
+  {
+   "id": "e04",
+   "kind": "photo",
+   "img": "v_concept",
+   "big": "NOT FULLY BACK YET",
+   "sub": "NO SCIENCE DATA FOR NOW · FULL MEMORY READOUT NEXT",
+   "text": "But it's not fully back yet. NASA is keeping Voyager 1 in a mode with no science data while it checks the spacecraft's health. Next, it will ask for a full readout of the computer's memory, to find out what scrambled those settings in the first place.",
+   "src": "Source: NASA · New Space Economy · Image: NASA/JPL-Caltech (public domain)"
+  },
+  {
+   "id": "c6",
+   "kind": "chapter",
+   "n": "06",
+   "label": "REAL OR FAKE?",
+   "img": "v_speeds",
+   "text": "Chapter 6. Real or fake."
+  },
+  {
+   "id": "v1",
+   "kind": "verdict",
+   "claim": "Voyager 1 died in November",
+   "verdict": "FAKE",
+   "why": "Its carrier signal never stopped · NASA, Ars Technica",
+   "bg": "dss63",
+   "counter": "1/4",
+   "text": "Claim one. Voyager 1 died in November. Fake. Its carrier signal kept coming the whole time."
+  },
+  {
+   "id": "v2",
+   "kind": "verdict",
+   "claim": "NASA fixed it by turning it off and on again",
+   "verdict": "PARTLY",
+   "why": "Computer reset + corrected settings, found in 1981 records · NASA",
+   "bg": "jpl_control",
+   "counter": "2/4",
+   "text": "Claim two. NASA fixed it by turning it off and on again. Partly. They did reset the computer, but they also had to fix its settings, with help from nineteen eighty-one."
+  },
+  {
+   "id": "v3",
+   "kind": "verdict",
+   "claim": "A message to Voyager 1 takes a whole day to arrive",
+   "verdict": "FACT",
+   "why": "One light-day away since 18 Nov 2026 · NASA JPL, Reuters",
+   "bg": "milkyway",
+   "counter": "3/4",
+   "text": "Claim three. A message to Voyager 1 takes a whole day to arrive. Fact. And the answer takes another day."
+  },
+  {
+   "id": "v4",
+   "kind": "verdict",
+   "claim": "Voyager 1 will keep talking to us for decades",
+   "verdict": "UNLIKELY",
+   "why": "JPL: power to communicate for ~3–4 more years · Reuters",
+   "bg": "rtg",
+   "counter": "4/4",
+   "text": "Claim four. Voyager 1 will keep talking to us for decades. Unlikely. JPL told Reuters recent power savings could keep both Voyagers in contact for three to four more years."
+  },
+  {
+   "id": "end1",
+   "kind": "photo",
+   "img": "milkyway",
+   "img2": "earth",
+   "big": "THE JOURNEY WON'T END",
+   "sub": "~40,000 YEARS: PASSING STAR GLIESE 445",
+   "text": "But even when the power runs out, the journey won't end. In about forty thousand years, Voyager 1 will pass a star called Gliese four four five, still carrying that Golden Record. A message from Earth that keeps travelling, long after we stop hearing back.",
+   "src": "Source: Reuters · IFLScience · Image: CTIO/NOIRLab/T. Slovinský (CC BY 4.0)"
+  },
+  {
+   "id": "out",
+   "kind": "outro",
+   "photo": "v_speeds",
+   "name": "VOYAGER 1",
+   "role": "NASA/JPL · launched 1977 · data back 8 Dec 2026",
+   "q": "Will Voyager 1 still be talking to us in 2030",
+   "text": "Will Voyager 1 still be talking to us in twenty thirty? Yes or no? Comment below. Stay tuned for further updates. Subscribe to PARAVION X for more."
+  }
+ ]
+}

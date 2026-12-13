@@ -1,0 +1,13 @@
+{
+ "slug": "2026-12-13_voyager_1_silent_fix_longform/teaser",
+ "title": "Voyager 1 went silent: how do you fix it? (X teaser)",
+ "cta": "FOLLOW  ·  DAILY REAL OR FAKE",
+ "segments": [
+  {"id": "hook", "kind": "photo", "img": "v_speeds", "img2": "v_space", "big": "IT WENT SILENT", "sub": "VOYAGER 1 · 16 BILLION MILES AWAY", "text": "Humanity's farthest computer went silent. How do you fix it?"},
+  {"id": "intro", "kind": "intro", "text": "Welcome to PARAVION X. Daily updates on what's happening around the world, and whether the news is real or fake."},
+  {"id": "s1", "kind": "photo", "img": "dss63", "img2": "madrid70", "big": "24 DAYS. NO DATA.", "sub": "FROM 14 NOVEMBER · ONLY AN EMPTY CARRIER SIGNAL · NASA", "text": "On November fourteenth, Voyager 1's data vanished. Only an empty radio tone was left."},
+  {"id": "s2", "kind": "photo", "img": "earth", "img2": "milkyway", "big": "ONE LIGHT-DAY AWAY", "sub": "EVERY COMMAND TAKES 24 HOURS TO ARRIVE · NASA", "text": "And it's now one light-day from Earth. Every command takes a full day to arrive, and another day for the answer."},
+  {"id": "s3", "kind": "photo", "img": "tapes", "img2": "goldstone", "big": "A CLUE FROM 1981", "sub": "DATA BACK ON 8 DECEMBER · NASA", "text": "On December eighth, it finally called home. And the fix came from records written in nineteen eighty-one. The full story is on YouTube."},
+  {"id": "outro", "kind": "outro", "photo": "v_speeds", "q": "Will Voyager 1 still be talking to us in 2030", "text": "Will Voyager 1 still be talking to us in twenty thirty? Yes or no? Comment below. Stay tuned for further updates, and follow PARAVION X for more."}
+ ]
+}
