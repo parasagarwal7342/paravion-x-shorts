@@ -1,0 +1,15 @@
+Photos (Wikimedia Commons, colour-graded/cropped):
+- "The Geminid Fireball (ann23043v)" - Jianfeng Dai/IAU OAE, CC BY 4.0
+- "Geminids-over-maunakea-cc December 2020" - International Gemini Observatory/NOIRLab/NSF/AURA, CC BY 4.0
+- "Geminids over Gemini North 2020 20201213 sworl-cc" - International Gemini Observatory/NOIRLab/NSF/AURA, CC BY 4.0
+- "Geminids Over Kitt Peak National Observatory (iotw2352a)" - KPNO/NOIRLab/NSF/AURA/R. Sparks, CC BY 4.0
+- "Geminid meteor over old church" - Drashokk, CC BY-SA 4.0
+- "Geminids over the Trona Pinnacles (55075760152)" - Matthew Dillon, CC BY 4.0
+- "Meteor Shower (NHQ202508030001)" - NASA/Bill Ingalls, public domain
+- "Night sky near Flagstaff with meteor" - Coconino National Forest, public domain
+- "Phaeton-trail-copy" (Geminid dust trail, Parker Solar Probe WISPR) - NASA/Brendan Gallagher/Karl Battams/NRL, public domain
+- "PIA22185" (3200 Phaethon radar images, Dec 2017) - Arecibo Observatory/NASA/NSF, public domain
+- "Meteor shower in the Chilean Desert (potw2227a)" - ESO/P. Horalek, CC BY 4.0
+Chart "rates.jpg" made by PARAVION X from NASA and BBC Sky at Night figures.
+Music/SFX: PARAVION X house generated beds. Narration: Kokoro (bm_george), free open-source TTS.
+Full license pages: img/meta.json

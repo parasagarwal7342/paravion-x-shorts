@@ -1,0 +1,80 @@
+{
+ "fireball": {
+  "title": "File:The Geminid Fireball (ann23043v).jpg",
+  "artist": "Jianfeng Dai/IAU OAE (CC BY 4.0)",
+  "license": "CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:The_Geminid_Fireball_(ann23043v).jpg"
+ },
+ "gemvert": {
+  "title": "File:Geminid meteor shower.jpg",
+  "artist": "Amir shahcheraghian",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Geminid_meteor_shower.jpg"
+ },
+ "kittpeak": {
+  "title": "File:Geminids Over Kitt Peak National Observatory (iotw2352a).jpg",
+  "artist": "KPNO/NOIRLab/NSF/AURA/R. Sparks (NSF’s NOIRLab)",
+  "license": "CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Geminids_Over_Kitt_Peak_National_Observatory_(iotw2352a).jpg"
+ },
+ "maunakea": {
+  "title": "File:Geminids-over-maunakea-cc December 2020.jpg",
+  "artist": "International Gemini Observatory/NOIRLab/NSF/AURA",
+  "license": "CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Geminids-over-maunakea-cc_December_2020.jpg"
+ },
+ "trona1": {
+  "title": "File:Geminids over the Trona Pinnacles (55075760152).jpg",
+  "artist": "Matthew Dillon from Hollywood, CA, USA",
+  "license": "CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Geminids_over_the_Trona_Pinnacles_(55075760152).jpg"
+ },
+ "trona2": {
+  "title": "File:Geminids over the Trona Pinnacles (55079112546).jpg",
+  "artist": "Matthew Dillon from Hollywood, CA, USA",
+  "license": "CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Geminids_over_the_Trona_Pinnacles_(55079112546).jpg"
+ },
+ "flagstaff": {
+  "title": "File:Night sky near Flagstaff with meteor.jpg",
+  "artist": "Coconino National Forest",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Night_sky_near_Flagstaff_with_meteor.jpg"
+ },
+ "nasashower": {
+  "title": "File:Meteor Shower (NHQ202508030001).jpg",
+  "artist": "NASA Headquarters / NASA/Bill Ingalls",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Meteor_Shower_(NHQ202508030001).jpg"
+ },
+ "church": {
+  "title": "File:Geminid meteor over old church.jpg",
+  "artist": "Drashokk",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Geminid_meteor_over_old_church.jpg"
+ },
+ "radar": {
+  "title": "File:PIA22185.tif",
+  "artist": "Arecibo Observatory/NASA/NSF",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:PIA22185.tif"
+ },
+ "trail": {
+  "title": "File:Phaeton-trail-copy.jpg",
+  "artist": "NASA/Brendan Gallagher/Karl Battams/NRL",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Phaeton-trail-copy.jpg"
+ },
+ "gemnorth": {
+  "title": "File:Geminids over Gemini North 2020 20201213 sworl-cc.jpg",
+  "artist": "International Gemini Observatory/NOIRLab/NSF/AURA",
+  "license": "CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Geminids_over_Gemini_North_2020_20201213_sworl-cc.jpg"
+ },
+ "chile": {
+  "title": "File:Meteor shower in the Chilean Desert (potw2227a).jpg",
+  "artist": "ESO/P. Horalek",
+  "license": "CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Meteor_shower_in_the_Chilean_Desert_(potw2227a).jpg"
+ }
+}
