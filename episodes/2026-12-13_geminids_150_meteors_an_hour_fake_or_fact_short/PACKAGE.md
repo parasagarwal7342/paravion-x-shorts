@@ -27,3 +27,9 @@ Fixes during QA: hook headline shortened to "150 METEORS AN HOUR?" for a bigger 
 ## SEO check (youtube-short-upload-seo-check)
 Not made for kids PASS (set in Buffer) | comments on (default) | title starts with searched term "Geminids Tonight", names the number, curiosity gap PASS (45 chars) | description order per 12 Dec compact rule PASS | 10 tags PASS | facts match sources.md PASS | links plain text PASS.
 Files: sources.md, credits.txt, script.json, contact_sheet.png, voice_qa.txt, render_short.py, voice_kokoro.py, tighten.py, get_photos.py (img/meta.json), make_graphics.py.
+
+## Buffer (recorded after scheduling)
+SCHEDULED in Buffer (connector user-Buffer, auto-schedule-with-heads-up, 13 Dec 9 AM IST run). Buffer video asset 6b1e1afaac2f055e929b604e (uploaded from the raw GitHub mp4, 55,383,281 bytes, 56.0 s, 1080x1920, H.264/AAC).
+- X 6b1e1b072efac0defcf5a91e at Sun 13 Dec 1:00 PM IST (07:30 UTC). Text = x.txt. X day total so far: 1 (cap 3).
+- YouTube 6b1e1b16576400542855b014 at Sun 13 Dec 1:00 PM IST (07:30 UTC). Type short, title = yt_title.txt, desc = yt_desc.txt, category 28 Science & Technology, public, Not made for kids. YouTube day total: 2 (Seed 42 Short sent 8:00 AM IST + this) = cap of 2; later 13 Dec runs must use 14 Dec for YouTube.
+Both read back: status scheduled, correct time, video asset attached. No existing posts moved or deleted.
