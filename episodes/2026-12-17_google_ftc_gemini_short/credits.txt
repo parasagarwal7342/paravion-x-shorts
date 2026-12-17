@@ -1,0 +1,16 @@
+PARAVION X: Google $1B FTC / Gemini kids Short (17 Dec 2026): photo credits (Wikimedia Commons, all inspected visually)
+
+• google: Mountain View (CA, USA), Charleston Road, Google-Schild -- 2022 -- 2896.jpg — Dietmar Rabich (CC BY-SA 4.0): https://commons.wikimedia.org/wiki/File:Mountain_View_(CA,_USA),_Charleston_Road,_Google-Schild_--_2022_--_2896.jpg
+    used: hook (0:00) and loop ending: Google sign, Charleston Road, Mountain View (2022); 2.5D parallax
+• ftc: Federal Trade Commission Building 2.jpg — Kurt Kaiser (Public domain): https://commons.wikimedia.org/wiki/File:Federal_Trade_Commission_Building_2.jpg
+    used: 0:03 'FTC · Dec 16, 2026' scene, photo on a 3D-tilting plane (FTC headquarters, Washington DC)
+• ftc2: The Apex Building, headquarters of the Federal Trade Commission, on Constitution Avenue and 7th Streets in Washington, D.C.jpg — Harrison Keely (CC BY 4.0): https://commons.wikimedia.org/wiki/File:The_Apex_Building,_headquarters_of_the_Federal_Trade_Commission,_on_Constitution_Avenue_and_7th_Streets_in_Washington,_D.C.jpg
+    used: 0:13 'largest COPPA penalty' scene, backdrop under the 3D pedestal (Apex Building, FTC HQ)
+• gemini: Google Gemini logo.svg — Google (Public domain): https://commons.wikimedia.org/wiki/File:Google_Gemini_logo.svg
+    used: 0:08 Gemini logo on the screen of the 3D phone (logo only; the phone UI is our own graphic)
+• googleplex: Googleplex with Pride colors 2015.gk.jpg — Grendelkhan (CC BY-SA 3.0): https://commons.wikimedia.org/wiki/File:Googleplex_with_Pride_colors_2015.gk.jpg
+    used: 0:20 'non-negotiable' quote and REVERSED stamp (Googleplex, 2015)
+
+Downloaded but NOT used: classroom (Introducing digital classroom.jpg, CC BY-SA 4.0) and laptops (Planceibal.jpg, PD): not US schools, so not used to illustrate a US story.
+Graphics (cash-bundle stacks, counter, phone, switch, pedestal, browser card, AI Overview panel, stamp) drawn in-house with numpy/PIL software 3D. No Google screenshots, no AI images, no wire photos, no game footage.
+Narration: AI voice (local Kokoro af_heart, speed 1.1). Music/SFX: generated in-house.

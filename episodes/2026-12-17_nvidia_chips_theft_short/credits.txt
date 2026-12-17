@@ -1,0 +1,16 @@
+PARAVION X: $200M stolen Nvidia chips Short (17 Dec 2026): photo credits (Wikimedia Commons, all inspected visually)
+
+• truck: Bakersfield, (CA) Truck Peterbilt at Flying J Travel Plaza (en2016) (4).JPG — Pierre André Leclercq (CC BY-SA 4.0): https://commons.wikimedia.org/wiki/File:Bakersfield,_(CA)_Truck_Peterbilt_at_Flying_J_Travel_Plaza_(en2016)_(4).JPG
+    used: hook (0:00) and loop ending: a Peterbilt semi-truck (Bakersfield, 2016; illustrative, NOT one of the trucks in the case)
+• freeway: Freeways, Ontario CA.jpg — lokate366 (CC BY-SA 2.0): https://commons.wikimedia.org/wiki/File:Freeways,_Ontario_CA.jpg
+    used: 0:04 'Dec 9, 2026' scene: freeways in Ontario, California (2008; illustrative, not the stop itself)
+• palmdale: Palmdale, CA.jpg — G-BDXH (CC0): https://commons.wikimedia.org/wiki/File:Palmdale,_CA.jpg
+    used: 0:09 'Palmdale' scene: view of Palmdale, California (illustrative)
+• chip: NVidia GK107-860-A2.jpg — Phiarc (CC BY-SA 4.0): https://commons.wikimedia.org/wiki/File:NVidia_GK107-860-A2.jpg
+    used: 0:12 '$200M+' scene backdrop: an Nvidia GPU chip (GK107; illustrative, not the stolen chips)
+• nvidia: NVIDIA Headquarters.jpg — Coolcaesar (CC BY-SA 4.0): https://commons.wikimedia.org/wiki/File:NVIDIA_Headquarters.jpg
+    used: 0:20 'syndicate? / FBI' scene: Nvidia headquarters, Santa Clara (2018)
+
+No mugshots, no names of the accused, no immigration-status claims. No AI images, no wire/police photos, no game footage.
+Graphics (3D map board, pins, trucks/trailers, crates, counter, fact cards, stamp) drawn in-house with numpy/PIL software 3D. Map positions are approximate and not to scale.
+Narration: AI voice (local Kokoro af_heart, speed 1.1). Music/SFX: generated in-house.

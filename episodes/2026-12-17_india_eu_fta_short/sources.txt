@@ -1,0 +1,22 @@
+PARAVION X: India-EU trade deal Short (17 Dec 2026): sources (from episodes/2026-12-17_packages/packages.md, Package 1)
+
+On-screen claim -> sources
+1. Signed Dec 16, 2026 in Brussels; talks began 2007
+   - The Hindu, Dec 16, 2026: https://www.thehindu.com/news/national/a-historic-turning-point-in-india-eu-relations-says-modi-as-fta-is-signed/article71824303.ece
+   - Politico, Dec 16, 2026: https://www.politico.eu/article/eu-india-sign-landmark-trade-deal/
+   - Indian Express, Dec 17, 2026: https://indianexpress.com/article/india/mother-of-all-deals-india-eu-sign-mega-trade-deal-in-brussels-11008808/
+2. Von der Leyen: "mother of all deals"
+   - Business Standard: https://www.business-standard.com/economy/news/india-belgium-strategic-partnership-modi-de-wever-mobility-investment-energy-126121601414_1.html
+   - The Hindu (above)
+3. 90.7% of India's export value to the EU tariff-free (government figure; credited "GOVT OF INDIA, VIA THE HINDU / INDIAN EXPRESS" on screen; Business Standard says ~93%)
+   - The Hindu (above); Indian Express (above)
+4. India's duty on EU cars 110% to 10%, phased ("PHASED IN" on screen; car quota left out because figures conflict)
+   - Indian Express (above)
+   - IntelliNews, Dec 17, 2026: https://www.intellinews.com/india-and-eu-sign-free-trade-deal-with-tariff-cuts-expected-by-mid-2027/
+5. Third major deal in six days: Canada Dec 12, US Dec 14, EU Dec 16
+   - The Hindu (PTI), Dec 17, 2026: https://www.thehindu.com/news/national/india-concludes-three-major-trade-agreements-in-6-days-says-goyal/article71826045.ece
+   - BBC: https://www.bbc.co.uk/news/articles/c61wrrqwve1do
+6. Not in force; approval pending; tariff cuts expected by mid-2027 (FORECAST, labelled "EXPECTED · FORECAST" on screen)
+   - IntelliNews citing Reuters (above); The Hindu (ratification 3-4 months at least); Politico (EP vote expected H1 2027)
+
+Note: sources taken from the Dec 17 package research; not re-fetched during the render.

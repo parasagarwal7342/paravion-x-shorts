@@ -1,0 +1,42 @@
+{
+ "truck": {
+  "title": "File:Bakersfield, (CA) Truck Peterbilt at Flying J Travel Plaza (en2016) (4).JPG",
+  "artist": "Pierre André Leclercq",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Bakersfield,_(CA)_Truck_Peterbilt_at_Flying_J_Travel_Plaza_(en2016)_(4).JPG",
+  "desc": "Bakersfield, Peterbilt truck at Flying J Travel Plaza (California. USA)  en 2016 (USA).",
+  "date": "2016-10-09 23:00:28"
+ },
+ "nvidia": {
+  "title": "File:NVIDIA Headquarters.jpg",
+  "artist": "Coolcaesar",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:NVIDIA_Headquarters.jpg",
+  "desc": "Nvidia headquarters in Santa Clara, California. Photographed by user Coolcaesar on August 4, 2018.",
+  "date": "2018-08-04 10:22:12"
+ },
+ "freeway": {
+  "title": "File:Freeways, Ontario CA.jpg",
+  "artist": "lokate366",
+  "license": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Freeways,_Ontario_CA.jpg",
+  "desc": "i love when freeways have big ol' connectors and i love taking pictures from a plane.  so i love this.  seriously i went crazy taking pictures as we pulled into scenic Ontario, Ca.  (ca as in Californ",
+  "date": "2008-01-15 15:43:59"
+ },
+ "palmdale": {
+  "title": "File:Palmdale, CA.jpg",
+  "artist": "G-BDXH",
+  "license": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Palmdale,_CA.jpg",
+  "desc": "A photo of Palmdale, ca from the Lamont Odett Vista Point, 14 freeway north",
+  "date": "2026-01-30 14:33:05"
+ },
+ "chip": {
+  "title": "File:NVidia GK107-860-A2.jpg",
+  "artist": "Phiarc",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:NVidia_GK107-860-A2.jpg",
+  "desc": "An nVidia GK107-860-A2 Kepler GPU chip, as used in an nVidia GRID K1. On the -860 chip half of the shader clusters are disabled (only 192 out of 384 CUDA cores are enabled).",
+  "date": "2023-02-08"
+ }
+}

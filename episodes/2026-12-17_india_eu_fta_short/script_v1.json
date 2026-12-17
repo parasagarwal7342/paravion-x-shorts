@@ -1,0 +1,188 @@
+{
+ "title": "India-EU Trade Deal Dec 17: Signed, Not In Force Yet",
+ "segments": [
+  {
+   "id": "hook01",
+   "kind": "photo",
+   "fx": "hook",
+   "img": "trio_v",
+   "big": "…SIGNED. BUT NOTHING CHANGES AT THE BORDER YET.",
+   "nocap": true,
+   "nobug": true,
+   "text": "…signed. But nothing changes at the border yet.",
+   "say": "Signed. But nothing changes at the border yet.",
+   "dim": 0.8
+  },
+  {
+   "id": "s02",
+   "kind": "photo",
+   "fx": "title",
+   "img": "berlaymont",
+   "img2": "map_v",
+   "light2": true,
+   "big": "DEC 16, 2026",
+   "sub": "SIGNED IN BRUSSELS",
+   "big2": "INDIA + EU",
+   "sub2": "TALKS BEGAN IN 2007",
+   "ty2": 470,
+   "src": "SOURCE: THE HINDU / POLITICO",
+   "text": "December sixteenth, Brussels: India and the EU signed their trade deal.",
+   "say": "December sixteenth, Brussels. India and the E U signed their trade deal.",
+   "caps": [
+    [
+     "December sixteenth, Brussels:",
+     "sixteenth,"
+    ],
+    [
+     "India and the EU",
+     "EU"
+    ],
+    [
+     "signed their trade deal.",
+     "signed"
+    ]
+   ]
+  },
+  {
+   "id": "s03",
+   "kind": "photo",
+   "fx": "quote",
+   "img": "vdl",
+   "quote": "MOTHER OF ALL DEALS",
+   "who": "URSULA VON DER LEYEN · EU COMMISSION PRESIDENT",
+   "nocap": true,
+   "src": "SOURCE: BUSINESS STANDARD / THE HINDU",
+   "text": "Von der Leyen called it the 'mother of all deals.'",
+   "say": "Von der Leyen called it the mother of all deals.",
+   "dim": 0.5,
+   "src_y": 1490
+  },
+  {
+   "id": "s04",
+   "kind": "photo",
+   "fx": "count",
+   "img": "jnpt",
+   "value": 90.7,
+   "sub": "FACT 1/3 · OF INDIA'S EXPORT VALUE TO THE EU",
+   "badge": "TARIFF-FREE",
+   "badge_word": "tariff-free.",
+   "src": "SOURCE: GOVT OF INDIA, VIA THE HINDU / INDIAN EXPRESS",
+   "text": "90.7% of India's exports to the EU would go tariff-free.",
+   "say": "Ninety point seven percent of India's exports to the E U would go tariff free.",
+   "caps": [
+    [
+     "90.7% of India's exports",
+     "90.7%"
+    ],
+    [
+     "to the EU",
+     "EU"
+    ],
+    [
+     "would go tariff-free.",
+     "tariff-free."
+    ]
+   ],
+   "img2": "cars"
+  },
+  {
+   "id": "s05",
+   "kind": "photo",
+   "fx": "bars",
+   "flat": "light",
+   "title": "FACT 2/3 · INDIA'S DUTY ON EU CARS",
+   "bar_word": "10%.",
+   "src": "SOURCE: INDIAN EXPRESS / INTELLINEWS",
+   "text": "India's duty on European cars falls from 110% to 10%.",
+   "say": "India's duty on European cars falls from one hundred ten percent to ten.",
+   "caps": [
+    [
+     "India's duty on European cars",
+     "cars"
+    ],
+    [
+     "falls from 110% to 10%.",
+     "10%."
+    ]
+   ]
+  },
+  {
+   "id": "s06",
+   "kind": "photo",
+   "fx": "deals",
+   "img": "goyal_v",
+   "dim": 0.5,
+   "title": "FACT 3/3 · 3 DEALS IN 6 DAYS",
+   "teaser": "…BUT THERE'S A CATCH",
+   "deals": [
+    [
+     "CANADA",
+     "DEC 12"
+    ],
+    [
+     "US",
+     "DEC 14"
+    ],
+    [
+     "EU",
+     "DEC 16"
+    ]
+   ],
+   "src": "SOURCE: THE HINDU (PTI) / BBC",
+   "text": "It's India's third big trade deal in six days.",
+   "say": "It's India's third big trade deal in six days.",
+   "caps": [
+    [
+     "It's India's third",
+     "third"
+    ],
+    [
+     "big trade deal",
+     "deal"
+    ],
+    [
+     "in six days.",
+     "six"
+    ]
+   ]
+  },
+  {
+   "id": "s07",
+   "kind": "photo",
+   "fx": "stamp",
+   "img": "parliament",
+   "dim": 0.45,
+   "stamp": "NOT IN FORCE YET",
+   "cal": "MID-2027",
+   "cal_word": "expected",
+   "src": "SOURCE: INTELLINEWS (CITING REUTERS) / THE HINDU",
+   "text": "But approval is still pending. Tariff cuts are expected by mid-2027.",
+   "say": "But approval is still pending. Tariff cuts are expected by mid twenty twenty-seven.",
+   "caps": [
+    [
+     "But approval is still pending.",
+     "pending."
+    ],
+    [
+     "Tariff cuts are expected",
+     "expected"
+    ],
+    [
+     "by mid-2027.",
+     "mid-2027."
+    ]
+   ]
+  },
+  {
+   "id": "end08",
+   "kind": "photo",
+   "fx": "hook",
+   "img": "trio_v",
+   "big": "…SIGNED. BUT NOTHING CHANGES AT THE BORDER YET.",
+   "nocap": true,
+   "text": "So it's signed. But nothing changes at the border… yet.",
+   "say": "So it's signed. But nothing changes at the border... yet.",
+   "dim": 0.8
+  }
+ ]
+}

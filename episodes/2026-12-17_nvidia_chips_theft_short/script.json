@@ -1,0 +1,204 @@
+{
+ "title": "$200M Stolen Nvidia Chips Recovered in California: Dec 17",
+ "cta": "FOLLOW · PART 2 AFTER THE NEXT HEARING",
+ "hook_crop": {
+  "truck": [
+   0,
+   1
+  ]
+ },
+ "segments": [
+  {
+   "id": "hook01",
+   "kind": "photo",
+   "fx": "hookpx",
+   "img": "truck",
+   "big": "…$200 MILLION IN NVIDIA CHIPS. INSIDE STOLEN TRUCKS.",
+   "hl": [
+    "$200",
+    "MILLION",
+    "STOLEN"
+   ],
+   "nocap": true,
+   "nobug": true,
+   "near_top": 900,
+   "text": "…$200 million in Nvidia chips, inside stolen trucks.",
+   "say": "Two hundred million dollars in Nvidia chips, inside stolen trucks.",
+   "dim": 0.85
+  },
+  {
+   "id": "s02",
+   "kind": "photo",
+   "fx": "map3d",
+   "img": "freeway",
+   "big": "DEC 9, 2026",
+   "sub": "A FREEWAY STOP, SOUTHERN CALIFORNIA",
+   "split_word": "police",
+   "split_lead": 0.25,
+   "pins": 1,
+   "tag": "STOLEN RIG STOPPED",
+   "src": "SOURCE: REUTERS / ABC NEWS",
+   "text": "December 9, California: police stopped a stolen big rig on a freeway.",
+   "say": "December ninth, California. Police stopped a stolen big rig on a freeway.",
+   "caps": [
+    [
+     "December 9, California:",
+     "9,"
+    ],
+    [
+     "police stopped a stolen",
+     "stolen"
+    ],
+    [
+     "big rig on a freeway.",
+     "freeway."
+    ]
+   ],
+   "dim": 0.5
+  },
+  {
+   "id": "s03",
+   "kind": "photo",
+   "fx": "map3d",
+   "img": "palmdale",
+   "big": "PALMDALE",
+   "sub": "TRAILER NUMBER TWO",
+   "split_word": "second",
+   "split_lead": 0.3,
+   "pins": 2,
+   "drop_word": "trailer,",
+   "tag": "A SECOND STOLEN TRAILER",
+   "src": "SOURCE: REUTERS / THE GUARDIAN",
+   "text": "Investigators then found a second stolen trailer, in Palmdale.",
+   "say": "Investigators then found a second stolen trailer, in Palmdale.",
+   "caps": [
+    [
+     "Investigators then found a",
+     "found"
+    ],
+    [
+     "second stolen trailer, in Palmdale.",
+     "second"
+    ]
+   ],
+   "dim": 0.5
+  },
+  {
+   "id": "s04",
+   "kind": "photo",
+   "fx": "crates3d",
+   "img": "chip",
+   "tag": "FACT 1/3 · ESTIMATED RETAIL VALUE",
+   "chip": "POLICE ESTIMATE",
+   "chip_word": "worth",
+   "src": "SOURCE: FONTANA POLICE VIA REUTERS / ABC NEWS",
+   "text": "Police say the Nvidia chips inside were worth over $200 million.",
+   "say": "Police say the Nvidia chips inside were worth over two hundred million dollars.",
+   "caps": [
+    [
+     "Police say the Nvidia chips",
+     "Nvidia"
+    ],
+    [
+     "inside were worth",
+     "worth"
+    ],
+    [
+     "over $200 million.",
+     "$200"
+    ]
+   ],
+   "dim": 0.36
+  },
+  {
+   "id": "s05",
+   "kind": "photo",
+   "fx": "cards3d",
+   "tag": "FACT 2/3 · IN COURT",
+   "cards": [
+    [
+     "CHARGED",
+     "GRAND THEFT",
+     "charged"
+    ],
+    [
+     "PLEA",
+     "NOT GUILTY",
+     "pleaded"
+    ]
+   ],
+   "chip": "CHARGED, NOT CONVICTED",
+   "chip_word": "guilty.",
+   "teaser": "…AND THE FBI?",
+   "src": "SOURCE: ABC NEWS / AP VIA AL JAZEERA",
+   "text": "Two men were charged with grand theft. Both pleaded not guilty.",
+   "say": "Two men were charged with grand theft. Both pleaded not guilty.",
+   "caps": [
+    [
+     "Two men were charged",
+     "charged"
+    ],
+    [
+     "with grand theft.",
+     "theft."
+    ],
+    [
+     "Both pleaded not guilty.",
+     "not"
+    ]
+   ]
+  },
+  {
+   "id": "s06",
+   "kind": "photo",
+   "fx": "stampchip",
+   "img": "nvidia",
+   "stamp": "SYNDICATE?",
+   "tag": "FACT 3/3 · REPORTED",
+   "chip": "FBI: NATIONAL SECURITY ANGLE",
+   "chip_word": "FBI",
+   "chip_sub": "REPORTED · ANONYMOUS SOURCES",
+   "src": "SOURCE: ABC7 VIA THE GUARDIAN / ABC NEWS / FOX BUSINESS",
+   "text": "Police suspect a sophisticated syndicate, and sources say the FBI is probing a national security angle.",
+   "say": "Police suspect a sophisticated syndicate, and sources say the F B I is probing a national security angle.",
+   "caps": [
+    [
+     "Police suspect a sophisticated",
+     "sophisticated"
+    ],
+    [
+     "syndicate, and sources say",
+     "syndicate,"
+    ],
+    [
+     "the FBI is probing",
+     "FBI"
+    ],
+    [
+     "a national security angle.",
+     "security"
+    ]
+   ],
+   "dim": 0.42
+  },
+  {
+   "id": "end07",
+   "kind": "photo",
+   "fx": "hookpx",
+   "img": "truck",
+   "reverse": true,
+   "big": "THE INVESTIGATION IS STILL OPEN, OVER…",
+   "hl": [
+    "STILL",
+    "OPEN."
+   ],
+   "nocap": true,
+   "nobug": true,
+   "near_top": 900,
+   "src": "SOURCE: FONTANA POLICE VIA THE GUARDIAN",
+   "text": "And the investigation is still open, over…",
+   "say": "And the investigation is still open, over",
+   "dim": 0.85
+  }
+ ]
+}

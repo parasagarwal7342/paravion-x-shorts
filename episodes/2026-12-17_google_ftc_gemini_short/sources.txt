@@ -1,0 +1,22 @@
+PARAVION X: Google $1B FTC settlement over Gemini for kids, sources (re-verified 17 Dec 2026, ~3:50 PM IST)
+
+$1B settlement of FTC charges, announced Dec 16, 2026:
+- FTC press release, Dec 16, 2026: https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law (search result; direct fetch from the box returned 404; quoted by CNET and Ars)
+- Reuters, Dec 16, 2026: https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/
+- CNET, Dec 16, 2026: https://www.cnet.com/tech/services-and-software/google-ftc-settlement-schools-opt-out-ai-search/
+Gemini on by default for kids under 13 without parents' consent (FTC charges, not admitted):
+- CNET (above): "rolled out its Gemini chatbot ... automatically for children under 13 without informing parents and schools"
+- The Guardian, Dec 16, 2026: https://www.theguardian.com/technology/2026/dec/16/google-ai-settlement-schools ("turning Search's AI features on by default for child-supervised accounts"; collected data from under-13s without parental consent)
+Largest COPPA penalty ever:
+- Ars Technica, Dec 16, 2026: https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/ (quotes the FTC release)
+- CNET (above), The Guardian (above, citing Reuters)
+Schools and parents get Search without AI Overviews, in the coming months:
+- CNET (above); The Guardian (above, quoting Google's Chris Phillips: K-12 admins can choose Search without AI Overviews, AI Mode or Lens; parents via Family Link)
+'Non-negotiable' before the deal:
+- Ars Technica (above): "Google insisted that the inclusion of the features was 'non-negotiable', but the FTC deal forced a reversal"
+- The Guardian (above): Google had said its Gemini AI features were too deeply integrated into Search to selectively turn off
+Gemini stays off by default now:
+- Ars Technica (above): "Moving forward, Gemini will remain off by default, Google said"
+- The Guardian (above): after the FTC's Aug 2025 demand Google switched to opt-in for child-supervised accounts
+
+Wording rules: "agreed to pay / settle charges"; no admission of wrongdoing is claimed.
