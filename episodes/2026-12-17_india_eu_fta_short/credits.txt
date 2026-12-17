@@ -1,0 +1,32 @@
+PARAVION X: India-EU trade deal Short (17 Dec 2026): photo credits (Wikimedia Commons, all inspected visually)
+
+• trio: António Costa, Narendra Modi, and Ursula von der Leyen in India - 2026.jpg — Frédéric Sierakowski / EC - Audiovisual Service (CC BY 4.0): https://commons.wikimedia.org/wiki/File:Ant%C3%B3nio_Costa,_Narendra_Modi,_and_Ursula_von_der_Leyen_in_India_-_2026.jpg
+    used: hook (0:00) and loop ending, composited full-width over a blurred copy of itself. Taken in India (Jan 27, 2026), NOT at the Brussels signing; not captioned as Brussels
+• berlaymont: Berlaymont building Brussels.jpg — KenSwe72 (CC BY 4.0): https://commons.wikimedia.org/wiki/File:Berlaymont_building_Brussels.jpg
+    used: 0:03 'Dec 16, 2026' scene (illustrative Brussels building)
+• map: European Union India Locator.svg — Own work (Public domain): https://commons.wikimedia.org/wiki/File:European_Union_India_Locator.svg
+    used: 0:05 India + EU locator map (cropped, labels added)
+• vdl: Official Portrait of Ursula von der Leyen (cropped).jpg — Etienne Ansotte (CC BY 4.0): https://commons.wikimedia.org/wiki/File:Official_Portrait_of_Ursula_von_der_Leyen_(cropped).jpg
+    used: 0:07 'mother of all deals' quote
+• jnpt: JNPT Port container handling.jpg — Ccmarathe (CC BY-SA 4.0): https://commons.wikimedia.org/wiki/File:JNPT_Port_container_handling.jpg
+    used: 0:10 90.7% scene
+• cars: Cars waiting for export by the grain terminal - geograph.org.uk - 4501799.jpg — Philip Jeffrey (CC BY-SA 2.0): https://commons.wikimedia.org/wiki/File:Cars_waiting_for_export_by_the_grain_terminal_-_geograph.org.uk_-_4501799.jpg
+    used: 0:12 90.7% scene, second shot (generic export terminal, UK; illustrative only)
+• goyal: Visit of Piyush Goyal, Indian Minister for Commerce and Industry, to the European Commission (P-070196-00-02).jpg — Europäische Kommission - Audiovisueller Dienst, Xavier Lejeune, Yügen, CE - Service audiovisuel, EC - Audiovisual Service (CC BY 4.0): https://commons.wikimedia.org/wiki/File:Visit_of_Piyush_Goyal,_Indian_Minister_for_Commerce_and_Industry,_to_the_European_Commission_(P-070196-00-02).jpg
+    used: 0:19 three-deals cards (vertical crop on Piyush Goyal)
+• parliament: European Parliament Strasbourg Hemicycle - Diliff.jpg — Diliff (CC BY-SA 3.0): https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg
+    used: 0:22 'not in force yet' / 'mid-2027 expected' scene (illustrative)
+
+Downloaded but NOT used: modi_trump2 (President Donald J. Trump and Indian Prime Minister Narendra Modi (02).jpg, The White House, Public domain).
+Not used: GODL-India PMO photos named in the package (licence is GODL-India, not CC/PD).
+
+Graphics (deal cards, bar chart, car icon, stamps, calendar) drawn in-house. Narration: AI voice (local Kokoro af_heart, speed 1.1). Music/SFX: generated in-house. No AI images, no wire photos, no game footage.
+
+
+----- v2 (final_video_v2.mp4, 3D version, 17 Dec 2026) -----
+Added:
+• earth (globe texture): Whole world - land and oceans.jpg — NASA Earth Observatory (NASA Goddard Space Flight Center) (Public domain): https://commons.wikimedia.org/wiki/File:Whole_world_-_land_and_oceans.jpg
+    used: 0:05 rotating 3D globe with the India-Brussels trade arc (texture wrapped on a software-rendered sphere)
+Same Commons photos as v1, used differently: trio (hook/loop, split into a sharp near layer and a blurred far layer for depth parallax; still taken in India, never captioned Brussels), berlaymont, vdl, jnpt (backdrop of the 3D port/gate scene), goyal (vertical crop behind 3D deal cards), parliament (under the 3D stamp).
+No longer used in v2: map (locator map, replaced by the globe), cars.
+3D scenes (globe shading, arc, ship, gate, containers, extruded counter, bar, deal cards, stamp slab, calendar) rendered in-house with numpy/PIL; no AI images, no game footage.
