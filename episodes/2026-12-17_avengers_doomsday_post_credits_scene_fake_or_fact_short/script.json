@@ -1,0 +1,73 @@
+{
+ "slug": "2026-12-17_avengers_doomsday_post_credits_scene_fake_or_fact_short",
+ "title": "Avengers: Doomsday's Final Scene Isn't for Everyone?",
+ "cta": "SUBSCRIBE  ·  DAILY WORLD NEWS",
+ "segments": [
+  {
+   "id": "hook",
+   "kind": "photo",
+   "img": "rdj2",
+   "img2": "dolbymun",
+   "big": "SECRET ENDING LOCKED?",
+   "sub": "AVENGERS: DOOMSDAY · FAKE OR FACT?",
+   "text": "Your Avengers ticket may skip the final scene. Fake or fact?"
+  },
+  {
+   "id": "intro",
+   "kind": "intro",
+   "text": "Welcome to Paravion X. Daily updates on what's happening around the world, and whether the news is real or fake."
+  },
+  {
+   "id": "s1",
+   "kind": "photo",
+   "img": "rdj",
+   "img2": "fans",
+   "big": "IN US CINEMAS DEC 18",
+   "sub": "RDJ AS DOCTOR DOOM · VARIETY, THE VERGE",
+   "text": "Avengers: Doomsday, with Robert Downey Junior as Doctor Doom, hits US theaters on December eighteenth. Three facts."
+  },
+  {
+   "id": "f1",
+   "kind": "photo",
+   "img": "specs",
+   "img2": "dolbyamc",
+   "big": "WHAT IS INFINITY VISION?",
+   "sub": "1/3 · DISNEY'S OWN PREMIUM BADGE · THE VERGE, KOTAKU",
+   "text": "Fact one. Infinity Vision is Disney's own badge for premium screens: at least forty-five feet wide, with Dolby Atmos or seven point one sound. A label, not new tech."
+  },
+  {
+   "id": "f2",
+   "kind": "photo",
+   "img": "imax",
+   "img2": "fourdx",
+   "big": "ABOUT 5,500 SCREENS",
+   "sub": "2/3 · WORLDWIDE · NO US IMAX: DUNE HAS IT · IGN, AP, BBC",
+   "text": "Fact two. Only about fifty-five hundred screens worldwide have it. And in the US, IMAX went to Dune: Part Three, out the same day. The last fact is the twist."
+  },
+  {
+   "id": "f3",
+   "kind": "photo",
+   "img": "feige",
+   "img2": "mayan",
+   "big": "DISNEY CONFIRMED IT",
+   "sub": "3/3 · TO IGN, 15 DEC · KOTAKU, COMICBOOK.COM",
+   "text": "Fact three. Disney confirmed to IGN: the post-credits scene plays only in Infinity Vision screenings. No word yet on whether that changes."
+  },
+  {
+   "id": "verdict",
+   "kind": "verdict",
+   "bg": "amcseat",
+   "claim": "Regular screenings skip the post-credits scene",
+   "verdict": "FACT",
+   "why": "INFINITY VISION ONLY · DISNEY VIA IGN",
+   "text": "Verdict: fact. Check your ticket for the Infinity Vision label. And critics? About forty-five percent on Rotten Tomatoes, the M C U's lowest ever."
+  },
+  {
+   "id": "outro",
+   "kind": "outro",
+   "photo": "dolbymun",
+   "q": "Would you pay more to see the final scene",
+   "text": "Would you pay more to see the final scene? Yes or no? Comment below. Stay tuned for further updates. Subscribe to Paravion X, and follow Paravion X for more."
+  }
+ ]
+}
