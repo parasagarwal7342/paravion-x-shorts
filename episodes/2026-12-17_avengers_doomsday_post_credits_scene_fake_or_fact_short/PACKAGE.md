@@ -28,3 +28,9 @@ Fixes during QA: hook background swapped from a dark auditorium to an RDJ face p
 ## SEO check (youtube-short-upload-seo-check)
 Not made for kids PASS (set in Buffer) | comments on (default) | title starts with searched term "Avengers Doomsday", curiosity gap, no verdict PASS (45 chars) | description order per 12 Dec compact rule PASS | 10 tags PASS | facts match sources.md PASS | links plain text PASS.
 Files: sources.md, credits.txt, script.json, contact_sheet.png, voice_qa.txt, render_short.py, voice_kokoro.py, tighten.py, get_photos.py (img/meta.json), make_graphics.py.
+
+## Buffer (recorded after scheduling)
+SCHEDULED in Buffer (connector user-Buffer, auto-schedule-with-heads-up, 17 Dec 3 PM IST run). Buffer video asset 6b23b548a400ff854d3735af (uploaded from the raw GitHub mp4, 56,881,802 bytes, 57.5 s, 1080x1920, H.264/AAC).
+- X 6b23b55b950f1e16309452e9 at Thu 17 Dec 7:30 PM IST (14:00 UTC). Text = x.txt. X day total: 1 (cap 3).
+- YouTube 6b23b564e686150189d506d8 at Thu 17 Dec 7:30 PM IST (14:00 UTC). Type short, title = yt_title.txt, desc = yt_desc.txt, category 24 Entertainment, public, Not made for kids, notifySubscribers false (as earlier Shorts). YouTube day total: 1 (cap 2). The 9 AM India-EU FTA Short was not in the Buffer queue when this was booked.
+Both read back: status scheduled, correct time, video asset attached. Queue was empty for both channels before booking; no existing posts moved or deleted.
