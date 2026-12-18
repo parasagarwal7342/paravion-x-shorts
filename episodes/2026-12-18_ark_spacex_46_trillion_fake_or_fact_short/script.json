@@ -1,0 +1,73 @@
+{
+  "slug": "2026-12-18_ark_spacex_46_trillion_fake_or_fact_short",
+  "title": "SpaceX Making $46 Trillion a Year? What ARK Really Said",
+  "cta": "SUBSCRIBE  ·  DAILY WORLD NEWS",
+  "segments": [
+    {
+      "id": "hook",
+      "kind": "photo",
+      "img": "starship",
+      "img2": "falcon",
+      "big": "$46 TRILLION A YEAR?",
+      "sub": "SPACEX · ARK INVEST · FAKE OR FACT?",
+      "text": "SpaceX making forty-six trillion a year? Fake or fact?"
+    },
+    {
+      "id": "intro",
+      "kind": "intro",
+      "text": "Welcome to Paravion X. Daily updates on what's happening around the world, and whether the news is real or fake."
+    },
+    {
+      "id": "s1",
+      "kind": "photo",
+      "img": "crew9",
+      "img2": "earth",
+      "big": "VIRAL 2036 CLAIM",
+      "sub": "BARRON'S, BENZINGA, MONEYCHECK · DEC 2026",
+      "text": "Viral posts say ARK Invest forecasts forty-six trillion dollars in annual SpaceX profit by twenty thirty-six. Three facts."
+    },
+    {
+      "id": "f1",
+      "kind": "photo",
+      "img": "arrays",
+      "img2": "horizon",
+      "big": "REAL ARK MODEL",
+      "sub": "1/3 · 81 AI SCENARIOS · @WINTONARK, BENZINGA",
+      "text": "Fact one. ARK's Brett Winton really did post a forty-six trillion dollar SpaceX slide across eighty-one AI scenarios. Here's the catch."
+    },
+    {
+      "id": "f2",
+      "kind": "photo",
+      "img": "dcenter",
+      "img2": "rack",
+      "big": "REVENUE, NOT PROFIT",
+      "sub": "2/3 · MODELING EXERCISE · @WINTONARK, FOURWEEKMBA",
+      "text": "Fact two. On ARK's own slide, forty-five point seven trillion is annual revenue, not gross profit — a modeling exercise, not a forecast. The twist?"
+    },
+    {
+      "id": "f3",
+      "kind": "photo",
+      "img": "iss",
+      "img2": "crew2",
+      "big": "ORBITAL AI DATA CENTERS",
+      "sub": "3/3 · 59% OF $65T POOL · @WINTONARK, MONEYCHECK",
+      "text": "Fact three. It assumes space data centers win fifty-nine percent of a sixty-five trillion dollar pool — versus Wall Street's seven hundred forty billion estimate for twenty thirty-one."
+    },
+    {
+      "id": "verdict",
+      "kind": "verdict",
+      "bg": "night",
+      "claim": "ARK forecast $46T in SpaceX annual profit",
+      "verdict": "MISLEADING",
+      "why": "SIMULATED REVENUE, NOT A FORECAST · @WINTONARK",
+      "text": "Verdict: misleading. The number is real, but it's simulated revenue, not a profit forecast — still over a third of today's world economy."
+    },
+    {
+      "id": "outro",
+      "kind": "outro",
+      "photo": "starship",
+      "q": "Could SpaceX ever earn trillions from space data centers",
+      "text": "Could SpaceX ever earn trillions from space data centers? Yes or no? Comment below. Stay tuned for further updates. Subscribe to Paravion X, and follow Paravion X for more."
+    }
+  ]
+}
