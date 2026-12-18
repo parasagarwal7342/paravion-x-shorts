@@ -1,0 +1,12 @@
+PARAVION X: AI Tool ARTEX Breaches 81 U.S. Government Servers (verified 18 Dec 2026)
+
+1. Infrawatch, 11 Dec 2026: https://infrawatch.com/blog/artex-us-government-servers-nemesiis
+   - 81 U.S. government servers compromised via web-shell backdoors in under 13 hours (Dec 9–10, 2026); 31 with full system-level control; 7 federal agencies, 3 federal courts, 10 state agencies, 45 municipal bodies; Chinese-speaking actor using ARTEX AI framework on NemesIIS (CVE-2026-142748) patched Dec 8.
+2. The Register, 14 Dec 2026: https://www.theregister.com/cyber-crime/2026/12/14/chinese-speaking-cyberattackers-targeted-nasa-doe-other-agencies-using-artex-kit-and-nemesiis-flaw/5316528
+   - Confirms Chinese-speaking attackers using ARTEX and NemesIIS (CVE-2026-142748) targeting NASA, DOE, and other agencies in under 13 hours.
+3. The Register, 17 Dec 2026: https://www.theregister.com/security/2026/12/17/us-justice-department-caught-up-in-ai-powered-nemesiis-hacking-spree/5317290
+   - Confirms DOJ statement to Politico that a legacy emergency notification system being decommissioned was hit and taken offline; cites Gambit Security (first reported by Forbes) finding hackers' exposed ARTEX logs showing files copied Dec 10; notes DOJ has not yet confirmed data theft or AI use.
+4. New York Post, 17 Dec 2026: https://nypost.com/2026/12/17/us-news/chinas-artex-breaches-81-us-government-servers-report/
+   - Independently reports Infrawatch findings (81 government targets, 7 federal agencies, 3 federal courts, 31 servers with unrestricted control).
+5. Technology.org, 17 Dec 2026: https://www.technology.org/2026/12/17/doj-emergency-alert-system-breach-ai-hackers-nemesiis-artex/
+   - Independently corroborates DOJ emergency alert breach via NemesIIS (CVE-2026-142748), Gambit Security exposed ARTEX server logs, and DOJ response.

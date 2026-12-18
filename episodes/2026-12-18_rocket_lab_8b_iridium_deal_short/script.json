@@ -1,0 +1,197 @@
+{
+  "title": "Rocket Lab Closes $8B Iridium Deal: SpaceX's New Rival",
+  "cta": "FOLLOW · PART 2 WHEN DIRECT-TO-PHONE LAUNCHES",
+  "hook_crop": {
+    "electron": [
+      0,
+      1
+    ]
+  },
+  "segments": [
+    {
+      "id": "hook01",
+      "kind": "photo",
+      "fx": "hookpx",
+      "img": "electron",
+      "big": "…AN $8B SPACE DEAL JUST CREATED SPACEX'S RIVAL.",
+      "hl": [
+        "$8B",
+        "SPACE",
+        "RIVAL."
+      ],
+      "nocap": true,
+      "nobug": true,
+      "near_top": 900,
+      "text": "…an $8 billion space deal just created SpaceX's newest rival.",
+      "say": "An eight billion dollar space deal just created SpaceX's newest rival.",
+      "dim": 0.85
+    },
+    {
+      "id": "s02",
+      "kind": "photo",
+      "fx": "money3d",
+      "img": "beck",
+      "big": "DEC 17, 2026",
+      "sub": "ROCKET LAB ACQUIRES IRIDIUM",
+      "split_word": "roughly",
+      "split_lead": 0.25,
+      "amount_b": 8,
+      "tag": "FACT 1/3 · DEAL CLOSED DEC 17",
+      "chip": "$27 CASH + 0.4 RKLB / SHARE",
+      "chip_word": "FCC",
+      "src": "SOURCE: ROCKET LAB / BREAKING DEFENSE",
+      "text": "On December 17, Rocket Lab closed its roughly $8 billion acquisition of Iridium, just two days after FCC approval.",
+      "say": "On December seventeenth, Rocket Lab closed its roughly eight billion dollar acquisition of Iridium, just two days after F C C approval.",
+      "caps": [
+        [
+          "On December 17, Rocket Lab",
+          "17,"
+        ],
+        [
+          "closed its roughly $8B",
+          "$8B"
+        ],
+        [
+          "acquisition of Iridium,",
+          "Iridium,"
+        ],
+        [
+          "days after FCC approval.",
+          "FCC"
+        ]
+      ],
+      "dim": 0.48
+    },
+    {
+      "id": "s03",
+      "kind": "photo",
+      "fx": "orbit3d",
+      "img": "iridium",
+      "tag": "FACT 2/3 · 66 SATELLITES",
+      "chip": "2.62M ACTIVE SUBSCRIBERS",
+      "chip_word": "2.6",
+      "src": "SOURCE: ROCKET LAB / MLQ.AI",
+      "text": "Rocket Lab now controls Iridium's 66-satellite low-Earth orbit network, serving over 2.6 million active subscribers worldwide.",
+      "say": "Rocket Lab now controls Iridium's sixty-six satellite low-Earth orbit network, serving over two point six million active subscribers worldwide.",
+      "caps": [
+        [
+          "Rocket Lab now controls",
+          "controls"
+        ],
+        [
+          "Iridium's 66-satellite",
+          "66-satellite"
+        ],
+        [
+          "low-Earth orbit network,",
+          "orbit"
+        ],
+        [
+          "serving 2.6M subscribers.",
+          "2.6M"
+        ]
+      ],
+      "dim": 0.4
+    },
+    {
+      "id": "s04",
+      "kind": "photo",
+      "fx": "cards3d",
+      "tag": "FACT 3/3 · THE REAL PRIZE",
+      "cards": [
+        [
+          "SPECTRUM",
+          "8 MHz L-BAND",
+          "megahertz"
+        ],
+        [
+          "PHONES",
+          "DIRECT-TO-CELL",
+          "phone"
+        ],
+        [
+          "DEFENSE",
+          "SPACE FORCE",
+          "Force"
+        ]
+      ],
+      "chip": "BUILD · LAUNCH · OPERATE",
+      "chip_word": "contracts.",
+      "teaser": "…CAN IT RIVAL STARLINK?",
+      "src": "SOURCE: BREAKING DEFENSE / VIA SATELLITE",
+      "text": "The prize is 8 megahertz of L-band spectrum for satellite-to-phone service, plus long-term U.S. Space Force contracts.",
+      "say": "The prize is eight megahertz of L-band spectrum for satellite-to-phone service, plus long-term U.S. Space Force contracts.",
+      "caps": [
+        [
+          "The prize is 8 megahertz",
+          "8"
+        ],
+        [
+          "of L-band spectrum for",
+          "L-band"
+        ],
+        [
+          "satellite-to-phone service,",
+          "satellite-to-phone"
+        ],
+        [
+          "plus Space Force contracts.",
+          "Space"
+        ]
+      ]
+    },
+    {
+      "id": "s05",
+      "kind": "photo",
+      "fx": "stampchip",
+      "img": "spacex",
+      "stamp": "SPACEX RIVAL",
+      "tag": "END-TO-END SPACE POWER",
+      "chip": "IRIDIUM, A ROCKET LAB CO.",
+      "chip_word": "operates",
+      "chip_sub": "CEO SIR PETER BECK: TRANSFORMATIVE",
+      "src": "SOURCE: ROCKET LAB / BREAKING DEFENSE",
+      "text": "Rocket Lab joins SpaceX as one of the few firms that builds, launches, and operates its own global network.",
+      "say": "Rocket Lab joins SpaceX as one of the few firms that builds, launches, and operates its own global network.",
+      "caps": [
+        [
+          "Rocket Lab joins SpaceX",
+          "SpaceX"
+        ],
+        [
+          "as one of few firms",
+          "few"
+        ],
+        [
+          "that builds, launches, and",
+          "launches,"
+        ],
+        [
+          "operates its own network.",
+          "network."
+        ]
+      ],
+      "dim": 0.42
+    },
+    {
+      "id": "end06",
+      "kind": "photo",
+      "fx": "hookpx",
+      "img": "electron",
+      "reverse": true,
+      "big": "CAN ANYONE CATCH SPACEX NOW, AFTER…",
+      "hl": [
+        "CATCH",
+        "SPACEX",
+        "NOW,"
+      ],
+      "nocap": true,
+      "nobug": true,
+      "near_top": 900,
+      "src": "SOURCE: ROCKET LAB / BREAKING DEFENSE",
+      "text": "Can anyone catch SpaceX now, after…",
+      "say": "Can anyone catch SpaceX now, after",
+      "dim": 0.85
+    }
+  ]
+}

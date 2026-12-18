@@ -1,0 +1,12 @@
+PARAVION X: Rocket Lab Closes $8B Iridium Deal (verified 18 Dec 2026)
+
+1. Rocket Lab Press Release, 17 Dec 2026: https://rocketlabcorp.com/updates/rocket-lab-completes-iridium-acquisition-creating-an-end-to-end-space-company-that-builds-launches-and-operates-satellite-constellations/
+   - Confirms completion of Iridium acquisition on Dec 17, 2026; Iridium operates as "Iridium, a Rocket Lab Company"; 66-satellite cross-linked LEO constellation; globally coordinated L-band spectrum rights; 2.62 million active subscribers; CEO Sir Peter Beck quote ("transformative moment").
+2. Breaking Defense, 17 Dec 2026: https://breakingdefense.com/2026/12/rocket-lab-wraps-up-iridium-buy-solidifying-vertical-integration-push/
+   - Independently confirms Dec 17 closing, 66-satellite constellation, L-band spectrum for PNT/direct-to-device, long-term Space Force SATCOM contract, positioning Rocket Lab to compete with SpaceX end-to-end.
+3. Via Satellite, 16 Dec 2026: https://www.satellitetoday.com/finance/2026/12/16/rocket-lab-set-to-close-iridium-acquisition-with-fcc-approval/
+   - Confirms FCC approval preceding Dec 17 closing.
+4. MLQ.ai, 17 Dec 2026: https://mlq.ai/news/rocket-lab-completes-8b-iridium-takeover-adding-a-66-satellite-network/
+   - Confirms ~$8B deal value and terms: $27.00 cash + 0.4000 Rocket Lab shares per Iridium share.
+5. AerospaceQuant, 12 Dec 2026: https://aerospacequant.com/news/rocket-lab-presses-fcc-on-8b-iridium-deal-with-1000-beam-satellites/
+   - Confirms FCC approval on Dec 15, 2026 covering 8 MHz of L-band spectrum for direct-to-device service and 66 satellites.

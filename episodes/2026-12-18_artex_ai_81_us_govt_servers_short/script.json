@@ -1,0 +1,205 @@
+{
+  "title": "AI Tool ARTEX Hit 81 U.S. Government Servers: Dec 18",
+  "cta": "FOLLOW · PART 2 WHEN DOJ REPORTS IMPACT",
+  "hook_crop": {
+    "capitol": [
+      0,
+      1
+    ]
+  },
+  "segments": [
+    {
+      "id": "hook01",
+      "kind": "photo",
+      "fx": "hookpx",
+      "img": "capitol",
+      "big": "…81 U.S. GOVT SERVERS BREACHED IN 13 HOURS.",
+      "hl": [
+        "81",
+        "BREACHED",
+        "13",
+        "HOURS."
+      ],
+      "nocap": true,
+      "nobug": true,
+      "near_top": 900,
+      "text": "…81 U.S. government servers breached in under 13 hours. Using AI.",
+      "say": "Eighty-one U.S. government servers breached in under thirteen hours. Using A I.",
+      "dim": 0.85
+    },
+    {
+      "id": "s02",
+      "kind": "photo",
+      "fx": "servers3d",
+      "img": "microsoft",
+      "big": "DEC 8, 2026",
+      "sub": "CRITICAL MICROSOFT IIS FLAW",
+      "split_word": "Within",
+      "split_lead": 0.25,
+      "count_target": 81,
+      "count_suffix": " SERVERS",
+      "tag": "FACT 1/3 · 81 SERVERS HIT",
+      "chip": "31 FULL SYSTEM CONTROL",
+      "chip_word": "backdoored",
+      "src": "SOURCE: INFRAWATCH / THE REGISTER",
+      "text": "Microsoft patched the NemesIIS flaw on December 8. Within 13 hours, an AI tool called ARTEX backdoored 81 U.S. government servers.",
+      "say": "Microsoft patched the Nemesis flaw on December eighth. Within thirteen hours, an A I tool called Artex backdoored eighty-one U.S. government servers.",
+      "caps": [
+        [
+          "Microsoft patched the NemesIIS",
+          "NemesIIS"
+        ],
+        [
+          "flaw on December 8.",
+          "8."
+        ],
+        [
+          "Within 13 hours, AI",
+          "13"
+        ],
+        [
+          "tool ARTEX backdoored 81",
+          "ARTEX"
+        ],
+        [
+          "U.S. government servers.",
+          "81"
+        ]
+      ],
+      "dim": 0.5
+    },
+    {
+      "id": "s03",
+      "kind": "photo",
+      "fx": "cards3d",
+      "tag": "FACT 2/3 · TARGETS HIT",
+      "cards": [
+        [
+          "FEDERAL",
+          "7 AGENCIES",
+          "seven"
+        ],
+        [
+          "COURTS",
+          "3 FEDERAL",
+          "three"
+        ],
+        [
+          "STATE & CITY",
+          "55 SYSTEMS",
+          "55"
+        ]
+      ],
+      "chip": "CHINESE-SPEAKING ACTOR",
+      "chip_word": "systems.",
+      "teaser": "…THEN THE DOJ CONFIRMED",
+      "src": "SOURCE: INFRAWATCH / NY POST",
+      "text": "Infrawatch says the targets included seven federal agencies, three federal courts, and 55 state and city systems.",
+      "say": "Infrawatch says the targets included seven federal agencies, three federal courts, and fifty-five state and city systems.",
+      "caps": [
+        [
+          "Infrawatch says the targets",
+          "targets"
+        ],
+        [
+          "included seven federal agencies,",
+          "seven"
+        ],
+        [
+          "three federal courts,",
+          "three"
+        ],
+        [
+          "and 55 state systems.",
+          "55"
+        ]
+      ]
+    },
+    {
+      "id": "s04",
+      "kind": "photo",
+      "fx": "stampchip",
+      "img": "doj",
+      "stamp": "EXPOSED LOGS",
+      "tag": "FACT 3/3 · THE TWIST",
+      "chip": "DOJ ALERT SYSTEM OFFLINE",
+      "chip_word": "logs",
+      "chip_sub": "HACKERS LEFT AI LOGS ONLINE",
+      "src": "SOURCE: DOJ VIA POLITICO / THE REGISTER",
+      "text": "The DOJ took a breached legacy alert system offline. The twist? Hackers left their AI logs exposed online.",
+      "say": "The D O J took a breached legacy alert system offline. The twist? Hackers left their A I logs exposed online.",
+      "caps": [
+        [
+          "The DOJ took a",
+          "DOJ"
+        ],
+        [
+          "breached alert system offline.",
+          "offline."
+        ],
+        [
+          "The twist? Hackers left",
+          "twist?"
+        ],
+        [
+          "their AI logs exposed.",
+          "exposed."
+        ]
+      ],
+      "dim": 0.44
+    },
+    {
+      "id": "s05",
+      "kind": "photo",
+      "fx": "stampchip",
+      "img": "datacenter",
+      "stamp": "UNCONFIRMED",
+      "tag": "WHAT'S KNOWN SO FAR",
+      "chip": "DOJ STILL INVESTIGATING",
+      "chip_word": "DOJ",
+      "chip_sub": "REPORTED · GAMBIT SECURITY",
+      "src": "SOURCE: GAMBIT SECURITY VIA FORBES / THE REGISTER",
+      "text": "Researchers say logs show staff phone records copied, though the DOJ has not confirmed theft yet.",
+      "say": "Researchers say logs show staff phone records copied, though the D O J has not confirmed theft yet.",
+      "caps": [
+        [
+          "Researchers say logs show",
+          "logs"
+        ],
+        [
+          "staff phone records copied,",
+          "copied,"
+        ],
+        [
+          "though the DOJ has",
+          "DOJ"
+        ],
+        [
+          "not confirmed theft yet.",
+          "confirmed"
+        ]
+      ],
+      "dim": 0.44
+    },
+    {
+      "id": "end06",
+      "kind": "photo",
+      "fx": "hookpx",
+      "img": "capitol",
+      "reverse": true,
+      "big": "CAN GOVERNMENTS PATCH FAST ENOUGH AGAINST…",
+      "hl": [
+        "PATCH",
+        "FAST",
+        "ENOUGH"
+      ],
+      "nocap": true,
+      "nobug": true,
+      "near_top": 900,
+      "src": "SOURCE: INFRAWATCH / THE REGISTER / POLITICO",
+      "text": "Can governments patch fast enough against…",
+      "say": "Can governments patch fast enough against",
+      "dim": 0.85
+    }
+  ]
+}

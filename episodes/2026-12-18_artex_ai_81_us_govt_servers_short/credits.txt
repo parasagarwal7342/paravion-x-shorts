@@ -1,0 +1,12 @@
+PARAVION X: AI Tool ARTEX Breaches 81 U.S. Government Servers Short (18 Dec 2026): photo credits (Wikimedia Commons, all inspected visually)
+
+• capitol: Capitol at Dusk 2.jpg — Martin Falbisoner (CC BY-SA 3.0): https://commons.wikimedia.org/wiki/File:Capitol_at_Dusk_2.jpg
+    used: hook (0:00) and loop ending: U.S. Capitol at dusk (illustrative of U.S. federal government)
+• microsoft: Microsoft sign closeup.jpg — Public domain: https://commons.wikimedia.org/wiki/File:Microsoft_sign_closeup.jpg
+    used: Fact 1 intro: Microsoft entrance sign (illustrative of Microsoft IIS / NemesIIS patch)
+• doj: Robert F. Kennedy Department of Justice Building.jpg — APK (CC BY 4.0): https://commons.wikimedia.org/wiki/File:Robert_F._Kennedy_Department_of_Justice_Building.jpg
+    used: Fact 3: U.S. Department of Justice headquarters in Washington, D.C.
+• datacenter: Utah Data Center Panorama (cropped).jpg — Swilsonmc (CC BY-SA 3.0): https://commons.wikimedia.org/wiki/File:Utah_Data_Center_Panorama_(cropped).jpg
+    used: What's Known So Far: U.S. government data center exterior (illustrative, not the breached server)
+
+3D explainer animations (servers3d server-rack breach counter, cards3d, quotestamp, stampchip), captions, music and SFX: PARAVION X pipeline.
