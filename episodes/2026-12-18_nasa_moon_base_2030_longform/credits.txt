@@ -1,0 +1,21 @@
+Image & Media Credits — All photographs are public domain from NASA (images.nasa.gov):
+
+- artemis2_crew.jpg: Artemis II Crew Recovery (NASA ID: JB5_0814, JSC) — NASA public domain — https://images-assets.nasa.gov/image/JB5_0814/JB5_0814~orig.jpg
+- asteroid.jpg: DART Prelaunch (NASA ID: NHQ202111230010, HQ) — NASA public domain — https://images-assets.nasa.gov/image/NHQ202111230010/NHQ202111230010~large.jpg
+- astronaut_moon.jpg: Saturn Apollo Program (NASA ID: 0600896, MSFC) — NASA public domain — https://images-assets.nasa.gov/image/0600896/0600896~large.jpg
+- commercial_station.jpg: International Space Station Commercial Opportunities (NASA ID: NHQ201906070006, HQ) — NASA public domain — https://images-assets.nasa.gov/image/NHQ201906070006/NHQ201906070006~large.jpg
+- earthrise.jpg: NASA Google+ Hangout: 'Earthrise' A New Visualization - 45th Anniversary of Apollo 8 Viewing Earth from Space (NASA ID: GSFC_20171208_Archive_e001282, GSFC) — NASA public domain — https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e001282/GSFC_20171208_Archive_e001282~orig.jpg
+- gateway.jpg: Gateway-Set-1-IAC7-4k-BG_11 (NASA ID: Gateway-Set-1-IAC7-4k-BG_11, JSC) — NASA public domain — https://images-assets.nasa.gov/image/Gateway-Set-1-IAC7-4k-BG_11/Gateway-Set-1-IAC7-4k-BG_11~large.jpg
+- iss_full.jpg: iss007e14641 (NASA ID: iss007e14641, JSC) — NASA public domain — https://images-assets.nasa.gov/image/iss007e14641/iss007e14641~orig.jpg
+- iss_orbit.jpg: A pair of CubeSats is deployed into Earth orbit outside of the International Space Station (NASA ID: iss074e0301064, JSC) — NASA public domain — https://images-assets.nasa.gov/image/iss074e0301064/iss074e0301064~large.jpg
+- lander.jpg: Artist’s Concept Depicts Blue Origin’s Blue Moon Mark 2 HLS Test Article for NASA’s Artemis III Mission (NASA ID: MK2_EOR_ArtemisIII_Dock, MSFC) — NASA public domain — https://images-assets.nasa.gov/image/MK2_EOR_ArtemisIII_Dock/MK2_EOR_ArtemisIII_Dock~large.jpg
+- lunar_south.jpg: ARC-2006-ACD06-0232-001 (NASA ID: ARC-2006-ACD06-0232-001, ARC) — NASA public domain — https://images-assets.nasa.gov/image/ARC-2006-ACD06-0232-001/ARC-2006-ACD06-0232-001~orig.jpg
+- mars_horizon.jpg: Mastcam-Z Views Santa Cruz on Mars (NASA ID: PIA24546, JPL) — NASA public domain — https://images-assets.nasa.gov/image/PIA24546/PIA24546~orig.jpg
+- moon_base.jpg: NASA and Italian Space Agency ASI Sign Moon Base Agreement (NASA ID: NHQ202612080003, HQ) — NASA public domain — https://images-assets.nasa.gov/image/NHQ202612080003/NHQ202612080003~orig.jpg
+- nuclear_moon.jpg: Fission Surface Power (NASA ID: GRC-2023-C-10425, GRC) — NASA public domain — https://images-assets.nasa.gov/image/GRC-2023-C-10425/GRC-2023-C-10425~orig.JPG
+- nuclear_prop.jpg: Research Technology (NASA ID: 9255078, MSFC) — NASA public domain — https://images-assets.nasa.gov/image/9255078/9255078~orig.jpg
+- orion_moon.jpg: Orion POV: Destination and Home (NASA ID: art002e009567, JSC) — NASA public domain — https://images-assets.nasa.gov/image/art002e009567/art002e009567~large.jpg
+- sls_launch.jpg: Artemis I Launch (NASA ID: NHQ202211160011, HQ) — NASA public domain — https://images-assets.nasa.gov/image/NHQ202211160011/NHQ202211160011~large.jpg
+
+Thumbnail background: AI-generated cinematic lunar base artwork with custom PARAVION X typography overlay.
+Voiceover: Kokoro TTS (bm_george, local open-weight model).

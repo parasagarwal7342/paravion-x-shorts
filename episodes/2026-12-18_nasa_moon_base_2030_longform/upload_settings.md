@@ -1,0 +1,13 @@
+# Upload Settings — NASA Moon Base 2030 Long-Form (18 Dec 2026)
+- **Scheduled Publish Time**: 9:30 PM IST on Friday, 18 Dec 2026 (16:00 UTC)
+- **Best Master Video File (on box)**: `/workspace/paravion/longform_moonbase_2030/final_video.mp4` (1920x1080, 30 fps, H.264 + AAC, 675 MB, 8:23.7)
+- **Repo Copy Video File**: `episodes/2026-12-18_nasa_moon_base_2030_longform/final_video.mp4` (71.6 MB, same edit)
+- **Title**: `yt_title.txt` (62 chars): `U.S. Votes 413–10 for a Moon Base by 2030 — Can NASA Build It?`
+- **Description**: `yt_desc.txt` (subscribe link in line 1 and at end; chapters start at 0:00 verified against rendered parts)
+- **Tags**: `tags.txt` (10 phrases)
+- **Thumbnail**: `thumbnail.png` (1280x720)
+- **Audience**: **No, it's not made for kids**
+- **Comments**: ON — pin `pinned_comment.txt`
+- **End Screen**: Add YouTube Subscribe button + Best-for-viewer video element over the last ~23 s (8:00–8:24 end card)
+- **Category**: Science & Technology (or News & Politics)
+- **Language**: English (captions burned in)

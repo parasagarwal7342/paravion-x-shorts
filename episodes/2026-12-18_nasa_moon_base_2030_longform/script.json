@@ -1,0 +1,247 @@
+{
+ "title": "U.S. House Votes 413-10 for a Permanent Moon Base by 2030 \u2014 Can NASA Actually Build It?",
+ "segments": [
+  {
+   "id": "hook",
+   "kind": "photo",
+   "img": "moon_base",
+   "big": "MOON BASE BY 2030?",
+   "sub": "413\u201310 HOUSE VOTE \u00b7 $26.1 BILLION BILL",
+   "text": "413 to 10 for a Moon base by twenty thirty. Can NASA build it?",
+   "src": "Source: U.S. House Science Committee \u00b7 SpaceNews \u00b7 Image: NASA (public domain)",
+   "hook": true
+  },
+  {
+   "id": "i01",
+   "kind": "intro",
+   "text": "Welcome to PARAVION X: daily updates on what's happening around the world, and whether the news is real or fake."
+  },
+  {
+   "id": "h02",
+   "kind": "photo",
+   "img": "orion_moon",
+   "img2": "sls_launch",
+   "big": "FOUR YEARS ON THE CLOCK",
+   "sub": "H.R. 7273 PASSED THE HOUSE ON 16 DECEMBER 2026",
+   "text": "On December sixteenth, twenty twenty-six, the U.S. House of Representatives passed the NASA Authorization Act of twenty twenty-six by a landslide vote of four hundred thirteen to ten. For the first time in history, Congress backed a permanent American Moon base, targeting its first elements by the end of twenty thirty. That is just four years away. In this video: what is actually inside the twenty-six point one billion dollar bill, why the deadline is an enormous engineering gamble, why the International Space Station just got a two-year lifeline, why nuclear reactors are the secret key, and the race with China that forced Congress to move fast.",
+   "src": "Source: House Science Committee \u00b7 The Defense News \u00b7 Image: NASA (public domain)"
+  },
+  {
+   "id": "c1",
+   "kind": "chapter",
+   "n": "01",
+   "label": "THE 413\u201310 VOTE",
+   "img": "earthrise",
+   "text": "Chapter 1. The four hundred thirteen to ten vote."
+  },
+  {
+   "id": "a01",
+   "kind": "photo",
+   "img": "sls_launch",
+   "img2": "artemis2_crew",
+   "big": "A RARE LANDSLIDE",
+   "sub": "H.R. 7273 \u00b7 BIPARTISAN & BICAMERAL DEAL",
+   "text": "In Washington, getting four hundred thirteen lawmakers to agree on almost anything is rare. Yet H.R. seventy-two seventy-three passed under fast-track rules on December sixteenth after a bipartisan, bicameral deal announced on December eighth by House Science Chair Brian Babin, Ranking Member Zoe Lofgren, Senate Commerce Chair Ted Cruz, and Ranking Member Maria Cantwell.",
+   "src": "Source: House Science Committee \u00b7 Senate Commerce Committee \u00b7 Image: NASA (public domain)"
+  },
+  {
+   "id": "a02",
+   "kind": "photo",
+   "img": "moon_base",
+   "img2": "orion_moon",
+   "big": "$26.1 BILLION CEILING",
+   "sub": "AUTHORIZATION FOR FY 2027 \u00b7 NOT CASH YET",
+   "text": "The bill authorizes roughly twenty-six point one billion dollars for NASA in fiscal year twenty twenty-seven, specifically twenty-six billion, seventy-two million dollars. Here is the first catch viral posts are missing: this bill is not law yet. It still has to pass the Senate and be signed by the President. Even then, an authorization bill sets policy and spending limits. Separate appropriations bills have to deliver the actual cash.",
+   "src": "Source: The Defense News \u00b7 New Space Economy \u00b7 Image: NASA (public domain)"
+  },
+  {
+   "id": "a03",
+   "kind": "photo",
+   "img": "artemis2_crew",
+   "img2": "lunar_south",
+   "big": "180 DAYS TO SHOW THE PLAN",
+   "sub": "COST ESTIMATE \u00b7 SCHEDULE \u00b7 MOON BASE ROADMAP",
+   "text": "Still, the policy shift is huge. The bill directs NASA to establish a sustained human presence on the lunar surface and prioritize the initial elements of a Moon base by December thirty-first, twenty thirty. It also sets strict accountability: NASA has to hand Congress a detailed roadmap, cost estimate, and schedule. And if you're enjoying this, subscribe to PARAVION X, it's free. Now here is where the timeline gets wild.",
+   "src": "Source: House Science Committee \u00b7 The Defense News \u00b7 Image: NASA (public domain)",
+   "cta": true
+  },
+  {
+   "id": "c2",
+   "kind": "chapter",
+   "n": "02",
+   "label": "THE 2030 GAMBLE",
+   "img": "lunar_south",
+   "text": "Chapter 2. The twenty thirty gamble."
+  },
+  {
+   "id": "b01",
+   "kind": "photo",
+   "img": "orion_moon",
+   "img2": "artemis2_crew",
+   "big": "ARTEMIS II FLEW IN APRIL",
+   "sub": "NEXT: ARTEMIS III IN 2027 \u00b7 LANDING IN 2028",
+   "text": "Look at how tight NASA's own calendar already is. In April twenty twenty-six, Artemis II successfully flew astronauts around the Moon and brought them home safely. Under NASA's updated October twenty twenty-six acceleration plan, Artemis III is now scheduled for twenty twenty-seven, not as a Moon landing, but as a fourteen-day test flight in Earth orbit where Orion docks with commercial lunar lander prototypes from SpaceX and Blue Origin.",
+   "src": "Source: NASA (Nov 2026) \u00b7 Senate Commerce Committee \u00b7 Image: NASA (public domain)"
+  },
+  {
+   "id": "b02",
+   "kind": "photo",
+   "img": "lander",
+   "img2": "gateway",
+   "big": "TWO YEARS TO BUILD A BASE",
+   "sub": "FIRST LANDING 2028 \u00b7 BASE ELEMENTS BY END OF 2030",
+   "text": "That pushes the first crewed lunar surface landing to Artemis IV in twenty twenty-eight. Do the math. If astronauts first touch down again in twenty twenty-eight, NASA has barely two years after that first landing to deliver and deploy the initial pieces of a permanent base by the end of twenty thirty. And the bill insists NASA keep supporting at least two independent commercial lunar landers, plus the Space Launch System, Orion, and a Lunar Terrain Vehicle.",
+   "src": "Source: NASA \u00b7 Senate Commerce Committee \u00b7 CBS News \u00b7 Image: NASA (public domain)"
+  },
+  {
+   "id": "q01",
+   "kind": "quote",
+   "bg": "sls_launch",
+   "quote": "The campaign must move with urgency as strategic competitors pursue a permanent presence beyond Earth.",
+   "who": "JARED ISAACMAN \u00b7 NASA ADMINISTRATOR (OCT 2026)",
+   "text": "NASA Administrator Jared Isaacman summed up the pressure behind this sprint. He said the campaign must move with urgency as strategic competitors pursue a permanent presence beyond Earth. But there is a second ticking clock much closer to home, right above our heads.",
+   "src": "Source: NASA (Nov 2026) \u00b7 Image: NASA (public domain)"
+  },
+  {
+   "id": "c3",
+   "kind": "chapter",
+   "n": "03",
+   "label": "SAVING THE ISS",
+   "img": "iss_full",
+   "text": "Chapter 3. Saving the International Space Station."
+  },
+  {
+   "id": "d01",
+   "kind": "photo",
+   "img": "iss_orbit",
+   "img2": "iss_full",
+   "big": "EXTENDED TO 2032",
+   "sub": "TWO EXTRA YEARS PAST THE OLD 2030 RETIREMENT",
+   "text": "For years, the International Space Station was slated to retire in twenty thirty. H.R. seventy-two seventy-three extends U.S. support for the station by two full years, through September thirtieth, twenty thirty-two, as long as NASA certifies it can still operate safely. Why? Because Congress refuses to let America lose a continuous human presence in low Earth orbit while private space stations are still being built.",
+   "src": "Source: New Space Economy \u00b7 Senate Commerce Committee \u00b7 Image: NASA (public domain)"
+  },
+  {
+   "id": "d02",
+   "kind": "photo",
+   "img": "commercial_station",
+   "img2": "iss_orbit",
+   "big": "PRIVATE STATIONS & DEORBIT",
+   "sub": "KEEPING FLIGHT CADENCE STEADY \u00b7 SAFE RE-ENTRY",
+   "text": "Under Section three oh seven of the bill, NASA is directed to keep its annual pace of commercial crew and cargo flights at least in line with the prior three-year average, giving private suppliers predictable demand. At the same time, the bill backs transitioning research to commercial space stations and reinforces a dedicated U.S. deorbit vehicle so the aging ISS can eventually be brought down safely over the ocean. Wait until you hear what the bill demands for powering the Moon.",
+   "src": "Source: New Space Economy \u00b7 House Science Committee \u00b7 Image: NASA (public domain)"
+  },
+  {
+   "id": "c4",
+   "kind": "chapter",
+   "n": "04",
+   "label": "NUCLEAR ON THE MOON",
+   "img": "nuclear_moon",
+   "text": "Chapter 4. Nuclear power on the Moon."
+  },
+  {
+   "id": "e01",
+   "kind": "photo",
+   "img": "nuclear_moon",
+   "img2": "lunar_south",
+   "big": "14 DAYS OF FREEZING NIGHT",
+   "sub": "WHY SOLAR PANELS ALONE CAN'T RUN A BASE",
+   "text": "Building a base on the Moon is nothing like camping on Earth. A lunar night lasts roughly fourteen Earth days of pitch darkness, with temperatures plunging well below minus one hundred thirty degrees Celsius. Batteries and solar panels alone struggle to keep habitats warm and life support running through two straight weeks of freezing darkness.",
+   "src": "Source: NASA Fission Surface Power \u00b7 House Science Committee \u00b7 Image: NASA (public domain)"
+  },
+  {
+   "id": "e02",
+   "kind": "photo",
+   "img": "nuclear_prop",
+   "img2": "mars_horizon",
+   "big": "120-DAY NUCLEAR DEADLINE",
+   "sub": "LUNAR REACTOR \u00b7 IN-SPACE NUCLEAR PROPULSION",
+   "text": "That is why the bill puts nuclear technology front and center. It gives NASA one hundred twenty days to update Congress on two major plans: a compact fission surface power reactor for the Moon, and an in-space nuclear propulsion demonstration designed to slash travel times for future crewed missions to Mars. The bill also keeps NASA's Planetary Defense Coordination Office tracking hazardous asteroids and asks for a ninety-day proposal on a U.S. Space Academy. So why did Congress suddenly rush all of this through by four hundred thirteen to ten?",
+   "src": "Source: The Defense News \u00b7 Senate Commerce Committee \u00b7 Image: NASA (public domain)"
+  },
+  {
+   "id": "c5",
+   "kind": "chapter",
+   "n": "05",
+   "label": "THE CHINA FACTOR",
+   "img": "astronaut_moon",
+   "text": "Chapter 5. The China factor."
+  },
+  {
+   "id": "f01",
+   "kind": "photo",
+   "img": "lunar_south",
+   "img2": "astronaut_moon",
+   "big": "BEIJING'S 2030 ROADMAP",
+   "sub": "DISCLOSED IN NOVEMBER 2026 \u00b7 DUAL-LAUNCH PLAN",
+   "text": "Just last month, in November twenty twenty-six, Chinese space officials including chief lunar designer Wang Xiang publicly laid out Beijing's step-by-step plan to land astronauts on the Moon before twenty thirty. Their schedule moves fast: an uncrewed Long March ten A and Mengzhou test in early twenty twenty-seven, an uncrewed Lanyue lunar lander test in twenty twenty-eight, a dual-launch uncrewed docking in lunar orbit in twenty twenty-nine, and a crewed landing before twenty thirty.",
+   "src": "Source: Ars Technica (Nov 2026) \u00b7 Mashable \u00b7 Image: NASA (public domain)"
+  },
+  {
+   "id": "f02",
+   "kind": "photo",
+   "img": "gateway",
+   "img2": "lander",
+   "big": "DIFFERENT STRATEGIES",
+   "sub": "CHINA SKIPS CREWED FLYBY \u00b7 U.S. BETS ON PARTNERS",
+   "text": "Unlike NASA's Artemis II flyby, China's disclosed roadmap skips a crewed lunar orbit rehearsal and relies on robotic tests before putting people on the surface. Meanwhile, Washington is leaning on commercial rockets and international partners, including a fresh Moon base agreement NASA signed with Italy's space agency in December twenty twenty-six. Both sides are eyeing the lunar south pole, where permanently shadowed craters may hold water ice for drinking water and rocket fuel.",
+   "src": "Source: Ars Technica \u00b7 NASA (Dec 2026) \u00b7 Image: NASA (public domain)"
+  },
+  {
+   "id": "c6",
+   "kind": "chapter",
+   "n": "06",
+   "label": "REALITY CHECK",
+   "img": "asteroid",
+   "text": "Chapter 6. Reality check. What is real, and what is still unconfirmed?"
+  },
+  {
+   "id": "v1",
+   "kind": "verdict",
+   "claim": "The House voted 413\u201310 to back a 2030 Moon base",
+   "verdict": "REAL",
+   "why": "H.R. 7273 passed 16 Dec 2026 \u00b7 House Science Committee, SpaceNews",
+   "bg": "moon_base",
+   "counter": "1/3",
+   "text": "Fact check one of three. The House voted four hundred thirteen to ten to back a twenty thirty Moon base. Real. H.R. seventy-two seventy-three passed on December sixteenth, twenty twenty-six."
+  },
+  {
+   "id": "v2",
+   "kind": "verdict",
+   "claim": "The $26.1 billion is already law and funded",
+   "verdict": "FAKE",
+   "why": "Still needs Senate vote, President's signature & appropriations \u00b7 Defense News",
+   "bg": "sls_launch",
+   "counter": "2/3",
+   "text": "Fact check two of three. The twenty-six point one billion dollars is already law and funded. Fake. The Senate still has to pass it, the President has to sign it, and appropriators still control the actual money."
+  },
+  {
+   "id": "v3",
+   "kind": "verdict",
+   "claim": "A full city on the Moon will be finished by 2030",
+   "verdict": "MISLEADING",
+   "why": "Bill targets 'initial elements' by end of 2030 \u00b7 House Science Committee",
+   "bg": "lunar_south",
+   "counter": "3/3",
+   "text": "Fact check three of three. A full city on the Moon will be finished by twenty thirty. Misleading. The bill specifically prioritizes the initial elements of a base by the end of twenty thirty, like power, landing infrastructure, and early habitat hardware, not a sprawling colony overnight."
+  },
+  {
+   "id": "g01",
+   "kind": "photo",
+   "img": "earthrise",
+   "img2": "moon_base",
+   "big": "THE BOTTOM LINE",
+   "sub": "REAL MOMENTUM \u00b7 TIGHTEST DEADLINE SINCE APOLLO",
+   "text": "So can NASA actually pull it off? The political will is real, and bipartisan backing at four hundred thirteen to ten is as strong as it gets. Getting initial Moon base hardware on the surface by twenty thirty is ambitious, and any delay to Artemis III, commercial landers, or funding could push it back. One thing is clear: the second Moon race is no longer a concept. It is officially on the clock.",
+   "src": "Source: House Science Committee \u00b7 Senate Commerce \u00b7 NASA \u00b7 Image: NASA (public domain)"
+  },
+  {
+   "id": "out",
+   "kind": "outro",
+   "photo": "moon_base",
+   "name": "NASA MOON BASE 2030",
+   "role": "H.R. 7273 \u00b7 passed House 413\u201310 on 16 Dec 2026",
+   "q": "Will NASA have a working Moon base by 2030",
+   "text": "Will NASA actually have a working Moon base by twenty thirty? Yes or no? Comment below. Stay tuned for further updates, and subscribe to PARAVION X for more."
+  }
+ ]
+}

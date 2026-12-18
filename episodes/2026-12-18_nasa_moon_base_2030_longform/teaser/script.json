@@ -1,0 +1,55 @@
+{
+ "slug": "2026-12-18_nasa_moon_base_2030_longform/teaser",
+ "title": "U.S. House votes 413-10 for a Moon base by 2030 (X teaser)",
+ "cta": "FULL VIDEO ON YOUTUBE: PARAVION X",
+ "segments": [
+  {
+   "id": "hook",
+   "kind": "photo",
+   "img": "moon_base",
+   "img2": "orion_moon",
+   "big": "MOON BASE BY 2030?",
+   "sub": "413\u201310 HOUSE VOTE \u00b7 $26.1B NASA BILL",
+   "text": "413 to 10 for a Moon base by twenty thirty. Can NASA build it?"
+  },
+  {
+   "id": "intro",
+   "kind": "intro",
+   "text": "Welcome to PARAVION X. Daily updates on what's happening around the world, and whether the news is real or fake."
+  },
+  {
+   "id": "s1",
+   "kind": "photo",
+   "img": "sls_launch",
+   "img2": "artemis2_crew",
+   "big": "THE CATCH NOBODY READ",
+   "sub": "NOT LAW YET \u00b7 NEEDS SENATE & APPROPRIATIONS",
+   "text": "On December sixteenth, the House passed H R seventy-two seventy-three. It authorizes twenty-six point one billion dollars, but it still needs the Senate and real funding."
+  },
+  {
+   "id": "s2",
+   "kind": "photo",
+   "img": "lander",
+   "img2": "nuclear_moon",
+   "big": "2 YEARS TO BUILD IT",
+   "sub": "FIRST LANDING 2028 \u00b7 NUCLEAR POWER REQUIRED",
+   "text": "NASA's next Moon landing is targeted for twenty twenty-eight, leaving just two years to deploy base hardware, plus a nuclear reactor for fourteen-day freezing lunar nights."
+  },
+  {
+   "id": "s3",
+   "kind": "photo",
+   "img": "iss_full",
+   "img2": "earthrise",
+   "big": "ISS EXTENDED TO 2032",
+   "sub": "FULL VIDEO ON YOUTUBE: PARAVION X",
+   "text": "The bill also extends the I S S to twenty thirty-two as China targets a crewed landing before twenty thirty. Full video on YouTube: PARAVION X."
+  },
+  {
+   "id": "outro",
+   "kind": "outro",
+   "photo": "moon_base",
+   "q": "Will NASA have a Moon base by 2030",
+   "text": "Will NASA have a working Moon base by twenty thirty? Yes or no? Comment below. Stay tuned for further updates, and follow PARAVION X for more."
+  }
+ ]
+}

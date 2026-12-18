@@ -1,0 +1,214 @@
+{
+  "final_duration_s": 503.67,
+  "teaser_duration_s": 55.2,
+  "segments": [
+    {
+      "idx": 0,
+      "id": "hook",
+      "kind": "photo",
+      "start": 0.0,
+      "dur": 5.97,
+      "label": "MOON BASE BY 2030?"
+    },
+    {
+      "idx": 1,
+      "id": "i01",
+      "kind": "intro",
+      "start": 5.97,
+      "dur": 8.43,
+      "label": ""
+    },
+    {
+      "idx": 2,
+      "id": "h02",
+      "kind": "photo",
+      "start": 14.4,
+      "dur": 41.37,
+      "label": "FOUR YEARS ON THE CLOCK"
+    },
+    {
+      "idx": 3,
+      "id": "c1",
+      "kind": "chapter",
+      "start": 55.77,
+      "dur": 4.57,
+      "label": "THE 413\u201310 VOTE"
+    },
+    {
+      "idx": 4,
+      "id": "a01",
+      "kind": "photo",
+      "start": 60.33,
+      "dur": 23.1,
+      "label": "A RARE LANDSLIDE"
+    },
+    {
+      "idx": 5,
+      "id": "a02",
+      "kind": "photo",
+      "start": 83.43,
+      "dur": 26.23,
+      "label": "$26.1 BILLION CEILING"
+    },
+    {
+      "idx": 6,
+      "id": "a03",
+      "kind": "photo",
+      "start": 109.67,
+      "dur": 26.1,
+      "label": "180 DAYS TO SHOW THE PLAN"
+    },
+    {
+      "idx": 7,
+      "id": "c2",
+      "kind": "chapter",
+      "start": 135.77,
+      "dur": 3.73,
+      "label": "THE 2030 GAMBLE"
+    },
+    {
+      "idx": 8,
+      "id": "b01",
+      "kind": "photo",
+      "start": 139.5,
+      "dur": 26.47,
+      "label": "ARTEMIS II FLEW IN APRIL"
+    },
+    {
+      "idx": 9,
+      "id": "b02",
+      "kind": "photo",
+      "start": 165.97,
+      "dur": 26.23,
+      "label": "TWO YEARS TO BUILD A BASE"
+    },
+    {
+      "idx": 10,
+      "id": "q01",
+      "kind": "quote",
+      "start": 192.2,
+      "dur": 17.6,
+      "label": ""
+    },
+    {
+      "idx": 11,
+      "id": "c3",
+      "kind": "chapter",
+      "start": 209.8,
+      "dur": 4.37,
+      "label": "SAVING THE ISS"
+    },
+    {
+      "idx": 12,
+      "id": "d01",
+      "kind": "photo",
+      "start": 214.17,
+      "dur": 25.43,
+      "label": "EXTENDED TO 2032"
+    },
+    {
+      "idx": 13,
+      "id": "d02",
+      "kind": "photo",
+      "start": 239.6,
+      "dur": 32.9,
+      "label": "PRIVATE STATIONS & DEORBIT"
+    },
+    {
+      "idx": 14,
+      "id": "c4",
+      "kind": "chapter",
+      "start": 272.5,
+      "dur": 3.8,
+      "label": "NUCLEAR ON THE MOON"
+    },
+    {
+      "idx": 15,
+      "id": "e01",
+      "kind": "photo",
+      "start": 276.3,
+      "dur": 21.3,
+      "label": "14 DAYS OF FREEZING NIGHT"
+    },
+    {
+      "idx": 16,
+      "id": "e02",
+      "kind": "photo",
+      "start": 297.6,
+      "dur": 36.23,
+      "label": "120-DAY NUCLEAR DEADLINE"
+    },
+    {
+      "idx": 17,
+      "id": "c5",
+      "kind": "chapter",
+      "start": 333.83,
+      "dur": 3.47,
+      "label": "THE CHINA FACTOR"
+    },
+    {
+      "idx": 18,
+      "id": "f01",
+      "kind": "photo",
+      "start": 337.3,
+      "dur": 33.03,
+      "label": "BEIJING'S 2030 ROADMAP"
+    },
+    {
+      "idx": 19,
+      "id": "f02",
+      "kind": "photo",
+      "start": 370.33,
+      "dur": 33.07,
+      "label": "DIFFERENT STRATEGIES"
+    },
+    {
+      "idx": 20,
+      "id": "c6",
+      "kind": "chapter",
+      "start": 403.4,
+      "dur": 5.83,
+      "label": "REALITY CHECK"
+    },
+    {
+      "idx": 21,
+      "id": "v1",
+      "kind": "verdict",
+      "start": 409.23,
+      "dur": 13.33,
+      "label": ""
+    },
+    {
+      "idx": 22,
+      "id": "v2",
+      "kind": "verdict",
+      "start": 422.57,
+      "dur": 14.27,
+      "label": ""
+    },
+    {
+      "idx": 23,
+      "id": "v3",
+      "kind": "verdict",
+      "start": 436.83,
+      "dur": 18.9,
+      "label": ""
+    },
+    {
+      "idx": 24,
+      "id": "g01",
+      "kind": "photo",
+      "start": 455.73,
+      "dur": 24.5,
+      "label": "THE BOTTOM LINE"
+    },
+    {
+      "idx": 25,
+      "id": "out",
+      "kind": "outro",
+      "start": 480.23,
+      "dur": 23.43,
+      "label": ""
+    }
+  ]
+}
