@@ -1,0 +1,73 @@
+{
+  "slug": "2026-12-18_sony_ps6_delayed_no_rush_fake_or_fact_short",
+  "title": "PlayStation 6 delayed past 2027? Sony CEO responds",
+  "cta": "FOLLOW  ·  DAILY FAKE OR FACT",
+  "segments": [
+    {
+      "id": "hook",
+      "kind": "photo",
+      "img": "ps5",
+      "img2": "dualsense",
+      "big": "PS6 DELAYED TO 2029?",
+      "sub": "SONY CEO · PLAYSTATION · FAKE OR FACT?",
+      "text": "PlayStation 6 delayed until twenty twenty-nine? Fake or fact?"
+    },
+    {
+      "id": "intro",
+      "kind": "intro",
+      "text": "Welcome to Paravion X. Daily updates on what's happening around the world, and whether the news is real or fake."
+    },
+    {
+      "id": "s1",
+      "kind": "photo",
+      "img": "ps5set",
+      "img2": "sonyhq",
+      "big": "NO PS6 IN 2027?",
+      "sub": "PCMAG, GAMESPOT, TOM'S GUIDE · DEC 2026",
+      "text": "Gamers expected PlayStation 6 next year — until Sony's CEO spoke out on December seventeenth. Three facts."
+    },
+    {
+      "id": "f1",
+      "kind": "photo",
+      "img": "sonyhq",
+      "img2": "tokyo",
+      "big": "NO RUSH FOR PS6",
+      "sub": "1/3 · CONFIRMED · SONY IR, PCMAG",
+      "text": "Fact one. Confirmed: Sony CEO Hiroki Totoki said Sony sees no need to aggressively push a next-gen console transition. Here's why."
+    },
+    {
+      "id": "f2",
+      "kind": "photo",
+      "img": "dualwhite",
+      "img2": "gaming",
+      "big": "100M+ PS5S SOLD",
+      "sub": "2/3 · CONFIRMED · GAMESPOT, TOM'S GUIDE",
+      "text": "Fact two. Confirmed: PlayStation 5 just passed one hundred million units sold, and it's still selling out amid GTA 6 demand — even after price hikes. Now the twist."
+    },
+    {
+      "id": "f3",
+      "kind": "photo",
+      "img": "dram",
+      "img2": "dcenter",
+      "big": "AI MEMORY CRUNCH",
+      "sub": "3/3 · REPORTED · BLOOMBERG VIA PCMAG",
+      "text": "Fact three. An AI memory crunch is driving up DRAM and SSD costs — and Bloomberg sources report PS6 could wait until twenty twenty-eight or twenty twenty-nine."
+    },
+    {
+      "id": "verdict",
+      "kind": "verdict",
+      "bg": "wafer",
+      "claim": "PS6 is officially delayed to 2029",
+      "verdict": "UNCONFIRMED",
+      "why": "NO OFFICIAL DATE — CEO CONFIRMS NO RUSH · SONY IR",
+      "text": "Verdict: unconfirmed as an official date — but Sony's CEO confirmed there's no rush, and reports point to twenty twenty-eight or twenty twenty-nine."
+    },
+    {
+      "id": "outro",
+      "kind": "outro",
+      "photo": "ps5",
+      "q": "Should Sony wait until 2029 for PS6",
+      "text": "Should Sony wait until twenty twenty-nine for PlayStation 6? Yes or no? Comment below. Stay tuned for further updates. Subscribe to Paravion X, and follow Paravion X for more."
+    }
+  ]
+}
