@@ -1,0 +1,4 @@
+OpenAI's own study found its researchers often couldn't tell what its Codex AI agent decided. Quizzed on the choices they rated most important, they got just 51% right.
+
+Should AI agents run experiments unsupervised? Yes or no? Comment below 👇
+Follow @PARAVION_X for more

@@ -1,0 +1,11 @@
+Photo credits (all CC0 / CC BY / CC BY-SA / Public Domain, Wikimedia Commons; downloaded 19 Dec 2026, resized to max 1920 px wide):
+- code: Laptop coding programs (Unsplash).jpg — Tirza van Dijk tirzavandijk — CC0 — https://commons.wikimedia.org/wiki/File:Laptop_coding_programs_(Unsplash).jpg
+- codemacro: Macro laptop coding (Unsplash).jpg — Marc Mueller seven11nash — CC0 — https://commons.wikimedia.org/wiki/File:Macro_laptop_coding_(Unsplash).jpg
+- openai: OpenAI logo with magnifying glass (52916339167).jpg — Jernej Furman from Slovenia — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:OpenAI_logo_with_magnifying_glass_(52916339167).jpg
+- openaiicon: Person holding the OpenAI icon.jpg — FoxTPNL — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:Person_holding_the_OpenAI_icon.jpg
+- pioneer: Pioneer Building, San Francisco (2019) -1.jpg — HaeB — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Pioneer_Building,_San_Francisco_(2019)_-1.jpg
+- servers: NOIRLab HQ Server Racks (6V6A0402-CC).jpg — NOIRLab/NSF/AURA/T. Slovinský — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:NOIRLab_HQ_Server_Racks_(6V6A0402-CC).jpg
+- servers2: NOIRLab HQ Server Racks (6V6A0395-CC).jpg — NOIRLab/NSF/AURA/T. Slovinský — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:NOIRLab_HQ_Server_Racks_(6V6A0395-CC).jpg
+- sfaerial: San Francisco Downtown Aerial, August 2025.jpg — Spicypepper999 — CC0 — https://commons.wikimedia.org/wiki/File:San_Francisco_Downtown_Aerial,_August_2025.jpg
+- supercomp: Columbia Supercomputer - NASA Advanced Supercomputing Facility.jpg — Trower, NASA — Public domain — https://commons.wikimedia.org/wiki/File:Columbia_Supercomputer_-_NASA_Advanced_Supercomputing_Facility.jpg
+- vscode: VS Code Screenshot.png — Cycling2 — CC0 — https://commons.wikimedia.org/wiki/File:VS_Code_Screenshot.png
