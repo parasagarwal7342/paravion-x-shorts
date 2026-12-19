@@ -1,0 +1,73 @@
+{
+  "slug": "2026-12-19_eu_fines_tiktok_2b_infinite_scroll_fake_or_fact_short",
+  "title": "Did the EU just fine TikTok $2B for infinite scroll?",
+  "cta": "FOLLOW  ·  DAILY FAKE OR FACT",
+  "segments": [
+    {
+      "id": "hook",
+      "kind": "photo",
+      "img": "phone1",
+      "img2": "euflags",
+      "big": "TIKTOK FINED $2 BILLION?!",
+      "sub": "EU · REUTERS · AP · FAKE OR FACT?",
+      "text": "Did Europe just fine TikTok two billion dollars for infinite scroll?"
+    },
+    {
+      "id": "intro",
+      "kind": "intro",
+      "text": "Welcome to Paravion X. Daily updates on what's happening around the world, and whether the news is real or fake."
+    },
+    {
+      "id": "s1",
+      "kind": "photo",
+      "img": "berlaymont",
+      "img2": "euflags",
+      "big": "RECORD €1.91B EU FINE",
+      "sub": "EUROPEAN COMMISSION · DEC 17, 2026",
+      "text": "On December seventeenth, the European Commission hit TikTok with the biggest Digital Services Act penalty ever. Three facts."
+    },
+    {
+      "id": "f1",
+      "kind": "photo",
+      "img": "slot",
+      "img2": "euro",
+      "big": "SLOT MACHINE DESIGN",
+      "sub": "1/3 · CONFIRMED · EU, REUTERS, AP",
+      "text": "Fact one. Confirmed: Brussels fined TikTok one point nine one billion euros — about two billion dollars — calling infinite scroll and autoplay a twenty-four-seven slot machine. Now the youth numbers."
+    },
+    {
+      "id": "f2",
+      "kind": "photo",
+      "img": "phone2",
+      "img2": "phone3",
+      "big": "15% KIDS: 4+ HRS/DAY",
+      "sub": "2/3 · CONFIRMED · EU, GUARDIAN, VERGE",
+      "text": "Fact two. Confirmed: EU data covering one hundred eighty-nine million European users found fifteen percent of kids spend over four hours a day on TikTok, hurting sleep. Here's the catch."
+    },
+    {
+      "id": "f3",
+      "kind": "photo",
+      "img": "ecj",
+      "img2": "berlaymont2",
+      "big": "DEADLINE: MAY 2027",
+      "sub": "3/3 · CONFIRMED · REUTERS, THE VERGE",
+      "text": "Fact three. Brussels ordered TikTok to disable infinite scroll and curb late-night teen use — but gave it until May twenty twenty-seven for a plan, and TikTok says it will appeal."
+    },
+    {
+      "id": "verdict",
+      "kind": "verdict",
+      "bg": "euro2",
+      "claim": "EU fined TikTok $2B over infinite scroll",
+      "verdict": "FACT",
+      "why": "€1.91B DSA RECORD · MAY 2027 PLAN · APPEALING",
+      "text": "Verdict: fact — the record two billion dollar fine and redesign order are real, though infinite scroll won't vanish overnight while TikTok appeals."
+    },
+    {
+      "id": "outro",
+      "kind": "outro",
+      "photo": "phone1",
+      "q": "Should apps be forced to turn off infinite scroll",
+      "text": "Should apps be forced to turn off infinite scroll? Yes or no? Comment below. Stay tuned for further updates. Subscribe to Paravion X, and follow Paravion X for more."
+    }
+  ]
+}
