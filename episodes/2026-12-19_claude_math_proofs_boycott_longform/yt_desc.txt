@@ -1,0 +1,33 @@
+Subscribe to PARAVION X (free daily world explainers): https://www.youtube.com/@PARAVION_X?sub_confirmation=1
+On December 7, 2026, Anthropic mathematician Levent Alpöge announced that he and a colleague had used Claude to prove the abc conjecture and dozens of related results. Five days later the proofs arrived as 14.58 million lines of Lean code with every name scrambled — and by December 18, 380+ people had signed an open letter urging mathematicians to stop working with him. Then came an apology.
+
+We explain what Lean actually checks, what MIT's Andrew Sutherland found, why mathematicians objected to unreadable proofs, and what the apology revealed about cryptography concerns — plus a 3-claim Fake or Fact reality check.
+
+CHAPTERS
+0:00 Hook: 41 AI Math Proofs in Scrambled Code
+0:52 Chapter 1: The 41 Claims
+2:21 Chapter 2: The Scrambled Code
+3:45 Chapter 3: The MIT Check
+4:32 Chapter 4: The 380+ Letter
+5:45 Chapter 5: The Apology
+6:54 Chapter 6: Reality Check — Fake or Fact
+8:07 Your Verdict & Subscribe
+
+SOURCES (2+ independent sources per claim)
+- MIT — Andrew Sutherland, verification of the Alpöge–Anonymous–Claude Lean proofs: https://math.mit.edu/~drew/alpoge-anon-claude/
+- Clash Report (Dec 18, 2026): https://clashreport.com/world/articles/over-380-people-sign-open-letter-against-anthropic-mathematician-alpoge-akvcxkaw9bb
+- Türkiye Today (Dec 18, 2026): https://www.turkiyetoday.com/lifestyle/300-mathematicians-sign-petition-against-anthropics-levent-alpoge-over-ai-proofs-3234782
+- i10X News (Dec 18, 2026): https://i10x.ai/news/mathematicians-boycott-anthropic-levent-alpoge-obfuscated-lean-proofs
+- Business Insider (Dec 17, 2026): https://www.businessinsider.com/anthropic-math-levent-alpoge-mathematician-backlash-2026-12
+- Business Insider (Dec 18, 2026): https://www.businessinsider.com/levent-alpoge-anthropic-math-apology-2026-12
+- OfficeChai (Dec 19, 2026): https://officechai.com/ai/levent-alpoge-says-the-definition-behind-his-abc-proofs-was-held-back-over-cryptography-fears-apologizes-for-scrambled-lean-code/
+
+CREDITS
+Photos via Wikimedia Commons (Levent Alpöge: Marlene Ruf / MFO, CC BY-SA 2.0 de). Full per-image credits in credits.txt. Voiceover: Kokoro TTS. Some graphics are illustrative recreations.
+
+Should AI labs be required to release readable math proofs? Yes or no? Comment below 👇
+Stay tuned for further updates, and subscribe to PARAVION X for more: https://www.youtube.com/@PARAVION_X?sub_confirmation=1
+
+Keywords: Claude AI math proofs, abc conjecture proof, Levent Alpöge, Anthropic Claude math, Lean proof assistant, mathematicians open letter, AI generated math proofs, scrambled Lean code, AI and mathematics explained, PARAVION X
+
+#ClaudeAI #MathProofs #ABCConjecture #AINews #PARAVIONX

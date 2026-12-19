@@ -1,0 +1,266 @@
+{
+ "final_duration_s": 510.77,
+ "segments": [
+  {
+   "idx": 0,
+   "id": "hook",
+   "kind": "photo",
+   "start": 0,
+   "dur": 6.33,
+   "label": "41 AI MATH PROOFS",
+   "tc": "0:00"
+  },
+  {
+   "idx": 1,
+   "id": "i01",
+   "kind": "intro",
+   "start": 6.33,
+   "dur": 8.43,
+   "label": "",
+   "tc": "0:06"
+  },
+  {
+   "idx": 2,
+   "id": "h02",
+   "kind": "photo",
+   "start": 14.77,
+   "dur": 38.13,
+   "label": "PROOFS NO ONE COULD READ",
+   "tc": "0:14"
+  },
+  {
+   "idx": 3,
+   "id": "c1",
+   "kind": "chapter",
+   "start": 52.9,
+   "dur": 3.63,
+   "label": "THE 41 CLAIMS",
+   "tc": "0:52"
+  },
+  {
+   "idx": 4,
+   "id": "a01",
+   "kind": "photo",
+   "start": 56.53,
+   "dur": 23.73,
+   "label": "FROM RIEMANN TO ABC",
+   "tc": "0:56"
+  },
+  {
+   "idx": 5,
+   "id": "a02",
+   "kind": "photo",
+   "start": 80.27,
+   "dur": 35.63,
+   "label": "WHAT IS LEAN?",
+   "tc": "1:20"
+  },
+  {
+   "idx": 6,
+   "id": "a03",
+   "kind": "photo",
+   "start": 115.9,
+   "dur": 25.1,
+   "label": "FIVE DAYS OF WAITING",
+   "tc": "1:55"
+  },
+  {
+   "idx": 7,
+   "id": "c2",
+   "kind": "chapter",
+   "start": 141.0,
+   "dur": 3.47,
+   "label": "THE SCRAMBLED CODE",
+   "tc": "2:20"
+  },
+  {
+   "idx": 8,
+   "id": "b01",
+   "kind": "photo",
+   "start": 144.47,
+   "dur": 23.2,
+   "label": "14.58 MILLION LINES",
+   "tc": "2:24"
+  },
+  {
+   "idx": 9,
+   "id": "b02",
+   "kind": "photo",
+   "start": 167.67,
+   "dur": 23.9,
+   "label": "282,317 CODED NAMES",
+   "tc": "2:47"
+  },
+  {
+   "idx": 10,
+   "id": "q01",
+   "kind": "quote",
+   "start": 191.57,
+   "dur": 13.0,
+   "label": "",
+   "tc": "3:11"
+  },
+  {
+   "idx": 11,
+   "id": "b03",
+   "kind": "photo",
+   "start": 204.57,
+   "dur": 20.97,
+   "label": "\"EXTERNALIZABILITY ASAP\"",
+   "tc": "3:24"
+  },
+  {
+   "idx": 12,
+   "id": "c3",
+   "kind": "chapter",
+   "start": 225.53,
+   "dur": 3.43,
+   "label": "THE MIT CHECK",
+   "tc": "3:45"
+  },
+  {
+   "idx": 13,
+   "id": "d01",
+   "kind": "photo",
+   "start": 228.97,
+   "dur": 23.63,
+   "label": "ALL 41 STATEMENTS PASS",
+   "tc": "3:48"
+  },
+  {
+   "idx": 14,
+   "id": "d02",
+   "kind": "photo",
+   "start": 252.6,
+   "dur": 19.93,
+   "label": "62 MORE THEOREMS FOUND",
+   "tc": "4:12"
+  },
+  {
+   "idx": 15,
+   "id": "c4",
+   "kind": "chapter",
+   "start": 272.53,
+   "dur": 5.17,
+   "label": "THE 380+ LETTER",
+   "tc": "4:32"
+  },
+  {
+   "idx": 16,
+   "id": "e01",
+   "kind": "photo",
+   "start": 277.7,
+   "dur": 21.7,
+   "label": "\"STOP COLLABORATING\"",
+   "tc": "4:37"
+  },
+  {
+   "idx": 17,
+   "id": "e02",
+   "kind": "photo",
+   "start": 299.4,
+   "dur": 21.4,
+   "label": "380+ SIGNATURES",
+   "tc": "4:59"
+  },
+  {
+   "idx": 18,
+   "id": "e03",
+   "kind": "photo",
+   "start": 320.8,
+   "dur": 24.4,
+   "label": "MORE THAN ONE LETTER",
+   "tc": "5:20"
+  },
+  {
+   "idx": 19,
+   "id": "c5",
+   "kind": "chapter",
+   "start": 345.2,
+   "dur": 3.27,
+   "label": "THE APOLOGY",
+   "tc": "5:45"
+  },
+  {
+   "idx": 20,
+   "id": "f01",
+   "kind": "photo",
+   "start": 348.47,
+   "dur": 17.2,
+   "label": "\"SOMETHING UNDERSTANDABLE\"",
+   "tc": "5:48"
+  },
+  {
+   "idx": 21,
+   "id": "f02",
+   "kind": "photo",
+   "start": 365.67,
+   "dur": 25.23,
+   "label": "THE CRYPTOGRAPHY FEAR",
+   "tc": "6:05"
+  },
+  {
+   "idx": 22,
+   "id": "f03",
+   "kind": "photo",
+   "start": 390.9,
+   "dur": 23.63,
+   "label": "WHY THE CODE WAS SCRAMBLED",
+   "tc": "6:30"
+  },
+  {
+   "idx": 23,
+   "id": "c6",
+   "kind": "chapter",
+   "start": 414.53,
+   "dur": 5.8,
+   "label": "REALITY CHECK",
+   "tc": "6:54"
+  },
+  {
+   "idx": 24,
+   "id": "v1",
+   "kind": "verdict",
+   "start": 420.33,
+   "dur": 10.9,
+   "label": "",
+   "tc": "7:00"
+  },
+  {
+   "idx": 25,
+   "id": "v2",
+   "kind": "verdict",
+   "start": 431.23,
+   "dur": 15.77,
+   "label": "",
+   "tc": "7:11"
+  },
+  {
+   "idx": 26,
+   "id": "v3",
+   "kind": "verdict",
+   "start": 447.0,
+   "dur": 14.5,
+   "label": "",
+   "tc": "7:26"
+  },
+  {
+   "idx": 27,
+   "id": "g01",
+   "kind": "photo",
+   "start": 461.5,
+   "dur": 25.77,
+   "label": "THE REAL QUESTION",
+   "tc": "7:41"
+  },
+  {
+   "idx": 28,
+   "id": "out",
+   "kind": "outro",
+   "start": 487.27,
+   "dur": 23.5,
+   "label": "",
+   "tc": "8:07"
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "slug": "2026-12-19_claude_math_proofs_boycott_longform/teaser",
+ "title": "Claude's 41 AI math proofs and the mathematician revolt (X teaser)",
+ "cta": "FULL VIDEO ON YOUTUBE: PARAVION X",
+ "segments": [
+  {
+   "id": "hook",
+   "kind": "photo",
+   "img": "code_obf",
+   "img2": "code_split",
+   "big": "41 AI MATH PROOFS",
+   "sub": "SCRAMBLED CODE · WHY THE REVOLT?",
+   "text": "Forty-one A.I. math proofs, in scrambled code. Why did mathematicians revolt?"
+  },
+  {
+   "id": "intro",
+   "kind": "intro",
+   "text": "Welcome to PARAVION X. Daily updates on what's happening around the world, and whether the news is real or fake."
+  },
+  {
+   "id": "s1",
+   "kind": "photo",
+   "img": "alpoge",
+   "img2": "code_obf2",
+   "big": "NAMES SCRAMBLED",
+   "sub": "14.58 MILLION LINES OF LEAN · SENT 12 DEC",
+   "text": "On December seventh, Anthropic mathematician Levent Alpöge announced Claude proofs of the abc conjecture. The proofs arrived with every name scrambled."
+  },
+  {
+   "id": "s2",
+   "kind": "photo",
+   "img": "mit",
+   "img2": "signatures",
+   "big": "380+ SIGN THE LETTER",
+   "sub": "MIT CHECK: LEAN ACCEPTED ALL 41",
+   "text": "MIT found Lean accepted all forty-one. Yet over three hundred eighty people signed a letter urging mathematicians to stop working with him."
+  },
+  {
+   "id": "s3",
+   "kind": "photo",
+   "img": "crypto_lock",
+   "img2": "crypto_board",
+   "big": "THEN CAME AN APOLOGY",
+   "sub": "FULL VIDEO ON YOUTUBE: PARAVION X",
+   "text": "Then he apologized, citing cryptography concerns. Full video on YouTube: PARAVION X."
+  },
+  {
+   "id": "outro",
+   "kind": "outro",
+   "photo": "alpoge",
+   "q": "Should AI labs release readable math proofs",
+   "text": "Should A.I. labs release readable math proofs? Yes or no? Comment below. Stay tuned for further updates, and follow PARAVION X for more."
+  }
+ ]
+}

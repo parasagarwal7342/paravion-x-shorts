@@ -1,0 +1,26 @@
+Image & Media Credits — Claude's 41 AI Math Proofs & the 380+ Mathematician Letter (PARAVION X long-form, 19 Dec 2026)
+
+- alpoge: File:Levent Alpöge 2024 MFO.jpg — Marlene Ruf — CC BY-SA 2.0 de — https://commons.wikimedia.org/wiki/File:Levent_Alp%C3%B6ge_2024_MFO.jpg
+- alpoge2018: File:Levent Alpöge 2018 MFO.jpg — Petra Lein — CC BY-SA 2.0 de — https://commons.wikimedia.org/wiki/File:Levent_Alp%C3%B6ge_2018_MFO.jpg
+- riemann: File:Portrait of Bernhard Riemann (1826-1866), Mathematician (2551069295).jpg — Smithsonian Institution from United States — No restrictions — https://commons.wikimedia.org/wiki/File:Portrait_of_Bernhard_Riemann_(1826-1866),_Mathematician_(2551069295).jpg
+- lean_grh1: File:GrhLean ComparitorJson.png — Claude, produced in collaboration between Luke Sernau and his colleagues at Anthropic — Apache License 2.0 — https://commons.wikimedia.org/wiki/File:GrhLean_ComparitorJson.png
+- lean_grh2: File:GrhLean DirichletLNonvanishingRightOfHalf.png — Claude, produced in collaboration between Luke Sernau and his colleagues at Anthropic — Apache License 2.0 — https://commons.wikimedia.org/wiki/File:GrhLean_DirichletLNonvanishingRightOfHalf.png
+- server1: File:NOIRLab HQ Server Racks (6V6A0375-CC).jpg — NOIRLab/NSF/AURA/T. Slovinský — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:NOIRLab_HQ_Server_Racks_(6V6A0375-CC).jpg
+- server2: File:A view of the server room at The National Archives.jpg — The National Archives (UK) — CC BY 3.0 — https://commons.wikimedia.org/wiki/File:A_view_of_the_server_room_at_The_National_Archives.jpg
+- uconn: File:University of Connecticut (UConn) main campus, Storrs, Connecticut LCCN2012630542.tif — Carol M. Highsmith — Public domain — https://commons.wikimedia.org/wiki/File:University_of_Connecticut_(UConn)_main_campus,_Storrs,_Connecticut_LCCN2012630542.tif
+- crypto_board: File:Mathematics (cryptography) on a blackboard.jpg — David Malone — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:Mathematics_(cryptography)_on_a_blackboard.jpg
+- zeta: File:Complex zeta.jpg — Jan Homann — Public domain — https://commons.wikimedia.org/wiki/File:Complex_zeta.jpg
+- dario: File:Dario Amodei at TechCrunch Disrupt 2023 01 (cropped).jpg — TechCrunch — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Dario_Amodei_at_TechCrunch_Disrupt_2023_01_(cropped).jpg
+- dna: File:DNA sequencing.jpg — Linda Bartlett (Photographer) — Public domain — https://commons.wikimedia.org/wiki/File:DNA_sequencing.jpg
+- mit: File:MIT Building 10 and the Great Dome, Cambridge MA.jpg — John Phelan — CC BY 3.0 — https://commons.wikimedia.org/wiki/File:MIT_Building_10_and_the_Great_Dome,_Cambridge_MA.jpg
+- mit_night: File:MIT Dome night1 Edit.jpg — Fcb981, this edited version by Thermos — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:MIT_Dome_night1_Edit.jpg
+- board1: File:Pure-mathematics-formulæ-blackboard.jpg — Wallpoper — Public domain — https://commons.wikimedia.org/wiki/File:Pure-mathematics-formul%C3%A6-blackboard.jpg
+- board2: File:Classroom blackboard at Cornell University, Ithaca, NY 25.jpg — LBM1948 — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Classroom_blackboard_at_Cornell_University,_Ithaca,_NY_25.jpg
+- board3: File:Natalia Krizhanovskaya writes mathematical formulas on the blackboard 2021.jpg — English: Andrew Krizhanovsky Русский: Андрей Крижановский — Public domain — https://commons.wikimedia.org/wiki/File:Natalia_Krizhanovskaya_writes_mathematical_formulas_on_the_blackboard_2021.jpg
+- perimeter: File:Perimeter Institute, Waterloo, Ontario - 2025 - 5.jpg — Amakuha — CC BY 4.0 — https://commons.wikimedia.org/wiki/File:Perimeter_Institute,_Waterloo,_Ontario_-_2025_-_5.jpg
+- claude_logo: File:Claude AI logo.svg — Anthropic — Public domain — https://commons.wikimedia.org/wiki/File:Claude_AI_logo.svg
+
+Graphics: code windows, signature boards, lock and timeline graphics are PARAVION X illustrative recreations (not screenshots of the actual Lean release).
+Thumbnail: thumb_base.png cinematic math artwork with custom PARAVION X typography overlay.
+Voiceover: Kokoro TTS (bm_george, local open-weight model).
+Music/SFX: PARAVION X in-house library.
