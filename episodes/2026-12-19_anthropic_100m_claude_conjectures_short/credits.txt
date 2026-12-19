@@ -1,0 +1,12 @@
+PARAVION X: Anthropic $100M Claude Conjectures Short (19 Dec 2026): photo credits (Wikimedia Commons, all inspected visually)
+
+• dario: Dario Amodei at TechCrunch Disrupt 2023 01 (cropped).jpg — TechCrunch (CC BY 2.0): https://commons.wikimedia.org/wiki/File:Dario_Amodei_at_TechCrunch_Disrupt_2023_01_(cropped).jpg
+    used: hook (0:00) and loop ending: Anthropic CEO Dario Amodei
+• sequencer: Revolocity DNA sequencer.jpg — Scotted400 (CC BY 4.0): https://commons.wikimedia.org/wiki/File:Revolocity_DNA_sequencer.jpg
+    used: Fact 1 intro: automated DNA sequencer (illustrative of genomics research)
+• dna_lab: DNA sequencing.jpg — Linda Bartlett (Public domain): https://commons.wikimedia.org/wiki/File:DNA_sequencing.jpg
+    used: Fact 2 background: scientists reviewing DNA sequencing data (illustrative)
+• shark: Great White Shark (Carcharodon carcharias) (32872319266).jpg — Bernard DUPONT (CC BY-SA 2.0): https://commons.wikimedia.org/wiki/File:Great_White_Shark_(Carcharodon_carcharias)_(32872319266).jpg
+    used: Reality Check: great white shark (illustrative of shark smell-receptor gene conjecture)
+
+3D explainer animations (money3d $100M stacks, dna3d rotating double helix with 270 LEADS counter, cards3d, stampchip), captions, music and SFX: PARAVION X pipeline.

@@ -1,0 +1,9 @@
+PARAVION X: Anthropic $100M Claude Conjectures (19 Dec 2026) — Verified Sources
+
+1. BBC News, Dec 18, 2026: https://www.bbc.co.uk/news/articles/cq8e00j065nro
+2. The Verge, Dec 18, 2026: https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses
+3. Anthropic (Claude Conjectures), Dec 17-18, 2026: https://www.anthropic.com/conjectures
+
+Fact caveats:
+- Up to $100M total grant commitment; each accepted project receives $120,000 cash (including up to $20,000 indirect costs) plus $100,000 in Claude credits; application review starts first week of Jan 2027.
+- Only 4 findings have preliminary lab support in Anthropic's own San Francisco labs so far; Anthropic explicitly notes some theories "will undoubtedly prove false" or already be known.

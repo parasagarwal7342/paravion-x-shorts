@@ -1,0 +1,202 @@
+{
+  "title": "Anthropic Pays $100M to Test 270 AI Biology Ideas",
+  "cta": "FOLLOW · PART 2 WHEN LAB GRANTS START JAN 2027",
+  "hook_crop": {
+    "dario": [
+      0,
+      1
+    ]
+  },
+  "segments": [
+    {
+      "id": "hook01",
+      "kind": "photo",
+      "fx": "hookpx",
+      "img": "dario",
+      "big": "…$100 MILLION TO TEST 270 AI BIOLOGY DISCOVERIES.",
+      "hl": [
+        "$100",
+        "MILLION",
+        "270",
+        "AI"
+      ],
+      "nocap": true,
+      "nobug": true,
+      "near_top": 900,
+      "text": "…100 million dollars to test 270 AI biology discoveries.",
+      "say": "One hundred million dollars to test two hundred seventy A I biology discoveries.",
+      "dim": 0.84
+    },
+    {
+      "id": "s02",
+      "kind": "photo",
+      "fx": "money3d",
+      "img": "sequencer",
+      "big": "DEC 18, 2026",
+      "sub": "CLAUDE CONJECTURES LAUNCH",
+      "split_word": "offering",
+      "split_lead": 0.2,
+      "count_target": 100,
+      "count_prefix": "$",
+      "count_suffix": "M",
+      "tag": "FACT 1/3 · CONFIRMED GRANTS",
+      "chip": "$120K CASH PER LAB",
+      "chip_word": "cash",
+      "src": "SOURCE: BBC NEWS / ANTHROPIC",
+      "text": "Anthropic is offering up to 100 million dollars, including 120 thousand dollars cash per lab, to test Claude's ideas.",
+      "say": "Anthropic is offering up to one hundred million dollars, including one hundred twenty thousand dollars cash per lab, to test Claude's ideas.",
+      "caps": [
+        [
+          "Anthropic is offering up",
+          "Anthropic"
+        ],
+        [
+          "to $100 million, including",
+          "$100"
+        ],
+        [
+          "$120K cash per lab,",
+          "$120K"
+        ],
+        [
+          "to test Claude's ideas.",
+          "Claude's"
+        ]
+      ],
+      "dim": 0.48
+    },
+    {
+      "id": "s03",
+      "kind": "photo",
+      "fx": "dna3d",
+      "img": "dna_lab",
+      "count_target": 270,
+      "count_suffix": " LEADS",
+      "tag": "FACT 2/3 · HOW CLAUDE FOUND THEM",
+      "chip": "2 MONTHS · PUBLIC DNA",
+      "chip_word": "months",
+      "src": "SOURCE: BBC NEWS / THE VERGE",
+      "text": "For two months, thousands of Claude agents mined public DNA data and narrowed millions of patterns to 270 leads.",
+      "say": "For two months, thousands of Claude agents mined public D N A data and narrowed millions of patterns to two hundred seventy leads.",
+      "caps": [
+        [
+          "For two months, thousands",
+          "thousands"
+        ],
+        [
+          "of Claude agents mined",
+          "Claude"
+        ],
+        [
+          "public DNA data into",
+          "DNA"
+        ],
+        [
+          "270 biology leads.",
+          "270"
+        ]
+      ],
+      "dim": 0.48
+    },
+    {
+      "id": "s04",
+      "kind": "photo",
+      "fx": "cards3d",
+      "tag": "FACT 3/3 · WHAT AI SPOTTED",
+      "cards": [
+        [
+          "HUMAN BRAIN",
+          "NEW GENE",
+          "brain"
+        ],
+        [
+          "SHARKS",
+          "SMELL GENES",
+          "sharks"
+        ],
+        [
+          "RNA ENZYME",
+          "CUTS DNA",
+          "enzyme"
+        ]
+      ],
+      "chip": "APPLICATIONS OPEN JAN 2027",
+      "chip_word": "enzyme",
+      "teaser": "…NOW THE REALITY CHECK",
+      "src": "SOURCE: BBC NEWS / THE VERGE",
+      "text": "Leads include a hidden human brain gene, shark smell genes, and a new DNA-cutting enzyme.",
+      "say": "Leads include a hidden human brain gene, shark smell genes, and a new D N A cutting enzyme.",
+      "caps": [
+        [
+          "Leads include a hidden",
+          "hidden"
+        ],
+        [
+          "human brain gene, shark",
+          "brain"
+        ],
+        [
+          "smell genes, and a",
+          "shark"
+        ],
+        [
+          "new DNA-cutting enzyme.",
+          "enzyme."
+        ]
+      ]
+    },
+    {
+      "id": "s05",
+      "kind": "photo",
+      "fx": "stampchip",
+      "img": "shark",
+      "stamp": "ONLY 4 TESTED",
+      "tag": "THE REALITY CHECK",
+      "chip": "SOME WILL PROVE FALSE",
+      "chip_word": "false",
+      "chip_sub": "CONFIRMED · ANTHROPIC",
+      "src": "SOURCE: BBC NEWS / ANTHROPIC",
+      "text": "Only four leads have early lab support so far, and Anthropic admits some will prove false.",
+      "say": "Only four leads have early lab support so far, and Anthropic admits some will prove false.",
+      "caps": [
+        [
+          "Only four leads have",
+          "four"
+        ],
+        [
+          "early lab support, and",
+          "lab"
+        ],
+        [
+          "Anthropic admits some will",
+          "Anthropic"
+        ],
+        [
+          "prove false.",
+          "false."
+        ]
+      ],
+      "dim": 0.44
+    },
+    {
+      "id": "end06",
+      "kind": "photo",
+      "fx": "hookpx",
+      "img": "dario",
+      "reverse": true,
+      "big": "WILL REAL LABS PROVE AI WORTH…",
+      "hl": [
+        "REAL",
+        "LABS",
+        "AI"
+      ],
+      "nocap": true,
+      "nobug": true,
+      "near_top": 900,
+      "src": "SOURCE: BBC NEWS / THE VERGE / ANTHROPIC",
+      "text": "Will real labs prove AI worth…",
+      "say": "Will real labs prove A I worth",
+      "dim": 0.84
+    }
+  ]
+}

@@ -1,0 +1,201 @@
+{
+  "title": "Amazon 102M Records Hack Claim: What's Known Dec 19",
+  "cta": "FOLLOW · PART 2 WHEN COUNTDOWN ENDS",
+  "hook_crop": {
+    "spheres": [
+      0,
+      1
+    ]
+  },
+  "segments": [
+    {
+      "id": "hook01",
+      "kind": "photo",
+      "fx": "hookpx",
+      "img": "spheres",
+      "big": "…102 MILLION AMAZON RECORDS STOLEN. OR WERE THEY?",
+      "hl": [
+        "102",
+        "MILLION",
+        "AMAZON",
+        "STOLEN."
+      ],
+      "nocap": true,
+      "nobug": true,
+      "near_top": 900,
+      "text": "…102 million Amazon records stolen. Or were they?",
+      "say": "One hundred two million Amazon records stolen. Or were they?",
+      "dim": 0.84
+    },
+    {
+      "id": "s02",
+      "kind": "photo",
+      "fx": "servers3d",
+      "img": "amazon_logo",
+      "big": "DEC 18, 2026",
+      "sub": "N0N EXTORTION CLAIM",
+      "split_word": "claims",
+      "split_lead": 0.2,
+      "count_target": 102,
+      "count_suffix": "M RECORDS",
+      "tag": "FACT 1/3 · REPORTED CLAIM",
+      "chip": "23 COMPANIES LISTED",
+      "chip_word": "companies",
+      "src": "SOURCE: TECHRADAR / CYBERNEWS",
+      "text": "Ransomware group n0n claims it stole 102 million Amazon records, alongside 22 other major companies.",
+      "say": "Ransomware group N zero N claims it stole one hundred two million Amazon records, alongside twenty-two other major companies.",
+      "caps": [
+        [
+          "Ransomware group n0n claims",
+          "n0n"
+        ],
+        [
+          "it stole 102 million",
+          "102"
+        ],
+        [
+          "Amazon records, alongside 22",
+          "Amazon"
+        ],
+        [
+          "other major companies.",
+          "22"
+        ]
+      ],
+      "dim": 0.48
+    },
+    {
+      "id": "s03",
+      "kind": "photo",
+      "fx": "cards3d",
+      "tag": "FACT 2/3 · CLAIMED DATA",
+      "cards": [
+        [
+          "SHOPPING",
+          "96.3M ROWS",
+          "shopping"
+        ],
+        [
+          "MUSIC",
+          "5.2M ROWS",
+          "Music"
+        ],
+        [
+          "SELLERS",
+          "868K ROWS",
+          "seller"
+        ]
+      ],
+      "chip": "LABELED AS AUDIENCES",
+      "chip_word": "seller",
+      "teaser": "…HERE IS THE CATCH",
+      "src": "SOURCE: CYBERNEWS / PRIVACY AFFAIRS",
+      "text": "The listing cites 96 million shopping rows, 5.2 million Music rows, and 868 thousand seller rows.",
+      "say": "The listing cites ninety-six million shopping rows, five point two million Music rows, and eight hundred sixty-eight thousand seller rows.",
+      "caps": [
+        [
+          "The listing cites 96",
+          "96"
+        ],
+        [
+          "million shopping rows, 5.2",
+          "shopping"
+        ],
+        [
+          "million Music rows, and",
+          "Music"
+        ],
+        [
+          "868 thousand seller rows.",
+          "868"
+        ]
+      ]
+    },
+    {
+      "id": "s04",
+      "kind": "photo",
+      "fx": "stampchip",
+      "img": "server_rack",
+      "stamp": "NO SAMPLES",
+      "tag": "FACT 3/3 · THE TWIST",
+      "chip": "ZERO DATA PROVEN YET",
+      "chip_word": "samples",
+      "chip_sub": "REPORTED · UNVERIFIED",
+      "src": "SOURCE: TECHRADAR / CYBERNEWS",
+      "text": "Here is the catch. The gang posted zero samples, and researchers say audience files may not be customer logins.",
+      "say": "Here is the catch. The gang posted zero samples, and researchers say audience files may not be customer logins.",
+      "caps": [
+        [
+          "Here is the catch.",
+          "catch."
+        ],
+        [
+          "The gang posted zero",
+          "zero"
+        ],
+        [
+          "samples, and researchers say",
+          "samples,"
+        ],
+        [
+          "audience files may not",
+          "audience"
+        ],
+        [
+          "be customer logins.",
+          "logins."
+        ]
+      ],
+      "dim": 0.44
+    },
+    {
+      "id": "s05",
+      "kind": "photo",
+      "fx": "stampchip",
+      "img": "cyber_tech",
+      "stamp": "NO EVIDENCE",
+      "tag": "WHAT'S KNOWN SO FAR",
+      "chip": "AMAZON SYSTEMS SECURE",
+      "chip_word": "evidence",
+      "chip_sub": "CONFIRMED STATEMENT · DEC 18",
+      "src": "SOURCE: AMAZON VIA CYBERNEWS / TECHRADAR",
+      "text": "Amazon says it is investigating, with no evidence of any breach so far.",
+      "say": "Amazon says it is investigating, with no evidence of any breach so far.",
+      "caps": [
+        [
+          "Amazon says it is",
+          "Amazon"
+        ],
+        [
+          "investigating, with no evidence",
+          "evidence"
+        ],
+        [
+          "of any breach yet.",
+          "breach"
+        ]
+      ],
+      "dim": 0.44
+    },
+    {
+      "id": "end06",
+      "kind": "photo",
+      "fx": "hookpx",
+      "img": "spheres",
+      "reverse": true,
+      "big": "DO YOU BUY AN UNPROVEN LEAK CLAIMING…",
+      "hl": [
+        "UNPROVEN",
+        "LEAK",
+        "CLAIMING…"
+      ],
+      "nocap": true,
+      "nobug": true,
+      "near_top": 900,
+      "src": "SOURCE: TECHRADAR / CYBERNEWS / PRIVACY AFFAIRS",
+      "text": "Do you buy an unproven leak claiming…",
+      "say": "Do you buy an unproven leak claiming",
+      "dim": 0.84
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+PARAVION X: Amazon 102M Records Hack Claim Short (19 Dec 2026): photo credits (Wikimedia Commons, all inspected visually)
+
+• spheres: Amazon Spheres from 6th Avenue, April 2020.jpg — SounderBruce (CC BY-SA 4.0): https://commons.wikimedia.org/wiki/File:Amazon_Spheres_from_6th_Avenue,_April_2020.jpg
+    used: hook (0:00) and loop ending: Amazon Spheres in Seattle (illustrative of Amazon HQ)
+• amazon_logo: Amazon Logo at Amazon Fulfillment Center in Eastvale.jpeg — Sdogg7159 (CC BY-SA 4.0): https://commons.wikimedia.org/wiki/File:Amazon_Logo_at_Amazon_Fulfillment_Center_in_Eastvale.jpeg
+    used: Fact 1 intro: Amazon fulfillment center logo (illustrative of Amazon operations)
+• server_rack: Server Rack (54126210834).jpg — Tony Webster (CC BY 2.0): https://commons.wikimedia.org/wiki/File:Server_Rack_(54126210834).jpg
+    used: Fact 3: server rack (illustrative of data infrastructure, not an Amazon server)
+• cyber_tech: Technician with laptop working on server rack at NERSC.jpg — Derrick Coetzee (CC0): https://commons.wikimedia.org/wiki/File:Technician_with_laptop_working_on_server_rack_at_NERSC.jpg
+    used: What's Known So Far: technician inspecting server rack (illustrative of cybersecurity investigation)
+
+3D explainer animations (servers3d 102M counter, cards3d, stampchip), captions, music and SFX: PARAVION X pipeline.
